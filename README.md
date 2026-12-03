@@ -6,6 +6,8 @@
 [![Interactive Explorer](https://img.shields.io/badge/Interactive-L0%20Blueprint%20%26%20Explorer-2b6cb0?style=flat-square)](https://scientist42-lab.github.io/f2-short-product-schemes/)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0-1e3a5f?style=flat-square)](lean/lean-toolchain)
 [![Manuscript PDF](https://img.shields.io/badge/Manuscript-PDF-0f766e?style=flat-square)](paper/main.pdf)
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774918.svg)](https://doi.org/10.5281/zenodo.24774918)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774765.svg)](https://doi.org/10.5281/zenodo.24774765)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569?style=flat-square)](LICENSE)
 
 This repository accompanies [*Certified Bilinear Rank Bounds and Multiplication Schemes for Small Polynomial Products, Matrices, and Tensors over $\mathbb{F}_2$ and $\mathbb{F}_3$*](paper/main.pdf) (interactive L0 Blueprint & Explorer: [GitHub Pages](https://scientist42-lab.github.io/f2-short-product-schemes/) / [`docs/index.html`](docs/index.html); one-click Colab verification: [`reproduce.ipynb`](reproduce.ipynb)). It provides explicit bilinear multiplication schemes, zero-Mathlib Lean 4 kernel proofs, exact rational LP and SAT certificates, characteristic-0 lifted schemes over $\mathbb{Z}$, $\mathbb{Z}[1/2]$, and $\mathbb{Z}[1/5]$, and end-to-end verification scripts across 105 polynomial products ($n = 2 \dots 11$), small matrix multiplications, finite field extensions, quotient rings, and all 14 finite group algebras of order $\le 8$.
@@ -273,8 +275,9 @@ Every lower bound sits in one of four verification tiers (details in [`MATH_PROT
   author       = {Scientist42},
   title        = {Certified Bilinear Rank Bounds and Multiplication Schemes for Small Polynomial Products, Matrices, and Tensors over $\mathbb{F}_2$ and $\mathbb{F}_3$},
   year         = {2026},
-  month        = nov,
+  month        = dec,
+  doi          = {10.5281/zenodo.24774918},
   howpublished = {\url{https://github.com/scientist42-lab/f2-short-product-schemes}},
-  note         = {Version 2026.12.02; see CITATION.cff}
+  note         = {Preprint DOI 10.5281/zenodo.24774918; Software archive v2026.12.02 DOI 10.5281/zenodo.24774765; see CITATION.cff}
 }
 ```

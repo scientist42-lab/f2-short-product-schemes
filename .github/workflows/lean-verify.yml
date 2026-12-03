@@ -57,7 +57,7 @@ jobs:
           lake env leanchecker F3PolyIrredCore F3P7P9Bounds F3P10Bounds F3P11Bounds SolutionExtensions
 
   lean-comparator:
-    name: lake check & dual comparator audit (60 headline theorems: 16 frozen + 44 extension)
+    name: "lake check & dual comparator audit (60 headline theorems: 16 frozen + 44 extension)"
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

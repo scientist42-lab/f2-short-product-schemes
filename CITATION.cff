@@ -3,6 +3,14 @@ title: "Certified Bilinear Rank Bounds and Multiplication Schemes for Small Poly
 message: "If you use these schemes, lower-bound certificates, or Lean 4 kernel proofs, please cite this repository."
 type: software
 version: "2026.12.02"
+doi: "10.5281/zenodo.24774765"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24774765"
+    description: "Zenodo software archive (v2026.12.02)"
+  - type: doi
+    value: "10.5281/zenodo.24774918"
+    description: "Zenodo preprint monograph"
 authors:
   - alias: "Scientist42"
 repository-code: "https://github.com/scientist42-lab/f2-short-product-schemes"
