@@ -22,44 +22,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  lean-extensions:
-    name: Build 26 targets & leanchecker (14 extension modules + SolutionExtensions)
+  lean-verify:
+    name: "Build 26 targets, lake check, dual comparator & leanchecker"
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Install elan and pinned Lean 4 toolchain
-        run: |
-          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
-          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-          "$HOME/.elan/bin/elan" toolchain install "$(tr -d '\r\n' < lean/lean-toolchain)"
-          "$HOME/.elan/bin/lean" --version
-
-      - name: Cache Lake build artifacts
-        uses: actions/cache@v4
-        with:
-          path: lean/.lake/build
-          key: lean-build-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain', 'lean/lakefile.toml', 'lean/lake-manifest.json') }}-${{ hashFiles('lean/**/*.lean') }}
-          restore-keys: |
-            lean-build-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain', 'lean/lakefile.toml', 'lean/lake-manifest.json') }}-
-
-      - name: Build all 26 pure Lean 4 targets
-        working-directory: lean
-        run: lake build
-
-      - name: Run independent leanchecker across 14 extension modules and SolutionExtensions
-        working-directory: lean
-        run: |
-          lake env leanchecker F3Lemma23 F3M67Symmetry BilinearGeneralizations GroupAlgebraLadder DirectSumMatroid DivisionDirectSum MatMulKernel
-          lake env leanchecker F3AlgebraCascade F3Cneg6Symmetry F3F729Symmetry
-          lake env leanchecker F3PolyIrredCore F3P7P9Bounds F3P10Bounds F3P11Bounds SolutionExtensions
-
-  lean-comparator:
-    name: "lake check & dual comparator audit (60 headline theorems: 16 frozen + 44 extension)"
-    runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -88,5 +54,14 @@ jobs:
           restore-keys: |
             lean-build-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain', 'lean/lakefile.toml', 'lean/lake-manifest.json') }}-
 
-      - name: Run lake build, lake check, both comparators, and leanchecker via build.sh
+      - name: Build heavy Lean 4 modules sequentially (prevent runner OOM)
+        working-directory: lean
+        run: |
+          for target in F3P7P9Bounds F3P10Bounds F3P11Bounds DivisionDirectSum P6Kernel F3P6Kernel P7CheckS2A P7CheckS2B P7CheckS2C P7CheckS2D P7Kernel; do
+            echo "=== Building $target ==="
+            lake build "$target"
+          done
+          lake build
+
+      - name: "Run lake build, lake check, both comparators, and leanchecker via build.sh"
         run: bash lean/p4_p5_p6_kernel/build.sh
