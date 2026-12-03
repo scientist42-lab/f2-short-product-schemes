@@ -1,0 +1,233 @@
+{
+  "kind": "projective_farkas",
+  "q": 3,
+  "mode": 0,
+  "orig_dims": [
+    6,
+    6,
+    6
+  ],
+  "concise_dims": [
+    6,
+    6,
+    6
+  ],
+  "n_pg": 364,
+  "n_rows_total": 365,
+  "lb_q": "9",
+  "lb_int": 9,
+  "primal_float": 9.000000000000007,
+  "dual_support": [
+    {
+      "meta": {
+        "type": "subspace",
+        "subspace_basis": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "source": "4D_sub",
+        "proof": {
+          "kind": "projective_farkas",
+          "q": 3,
+          "mode": 0,
+          "orig_dims": [
+            4,
+            6,
+            6
+          ],
+          "concise_dims": [
+            4,
+            6,
+            6
+          ],
+          "n_pg": 40,
+          "n_rows_total": 19921,
+          "lb_q": "17/2",
+          "lb_int": 9,
+          "primal_float": 8.5,
+          "dual_support": [
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  0,
+                  10
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  0,
+                  19
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  1,
+                  22
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  1,
+                  31
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  4,
+                  13
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  4,
+                  16
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  7,
+                  13
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  7,
+                  16
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  10,
+                  19
+                ]
+              },
+              "rhs": 6,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  10,
+                  20
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  10,
+                  21
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  11,
+                  19
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            },
+            {
+              "meta": {
+                "type": "2D_kron",
+                "pts": [
+                  12,
+                  19
+                ]
+              },
+              "rhs": 8,
+              "lam": "1/12"
+            }
+          ]
+        }
+      },
+      "rhs": 9,
+      "lam": "1"
+    }
+  ],
+  "tensor_spec": {
+    "kind": "group_algebra",
+    "group": "S3"
+  }
+}

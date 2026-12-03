@@ -1,0 +1,1333 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper,hmargin=2.7cm,vmargin=2.5cm]{geometry}
+\usepackage{mathtools,amsthm}
+\usepackage[lining]{newtxtext}
+\usepackage{newtxmath}
+\usepackage[lining]{FiraSans}
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{flafter}
+\usepackage{placeins}
+\usepackage{needspace}
+\usepackage{ragged2e}
+\usepackage{cite}
+\usepackage[hyphens]{url}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[labelfont={sf,bf,small},textfont={rm,small},labelsep=colon]{caption}
+\usepackage{hyperref}
+
+\definecolor{sciblue}{HTML}{1A4D8F}
+\definecolor{tblhdr}{HTML}{E6ECF2}
+\definecolor{mutedtext}{HTML}{4A5568}
+
+\def\UrlBreaks{\do\/\do-\do.\do_\do:}
+\linespread{1.09}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\brokenpenalty=5000
+\emergencystretch=1.0em
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.75}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.68}
+\setcounter{topnumber}{2}
+\setcounter{totalnumber}{3}
+
+\setlength{\aboverulesep}{0pt}
+\setlength{\belowrulesep}{0pt}
+\setlength{\extrarowheight}{1.5pt}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=sciblue,
+  citecolor=sciblue,
+  urlcolor=sciblue
+}
+
+% --- Clean editorial typography & section hierarchy ---
+\renewcommand{\figurename}{FIGURE}
+\renewcommand{\tablename}{TABLE}
+
+\titleformat{\section}{\raggedright\sffamily\bfseries\normalsize\color{black!90}}{\thesection.\enspace}{0pt}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{2.4ex plus .5ex minus .2ex}{0.9ex plus .15ex}
+\titleformat{\subsection}{\raggedright\sffamily\bfseries\normalsize\color{black!82}}{\thesubsection\enspace}{0pt}{}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .4ex minus .2ex}{0.6ex plus .1ex}
+\titleformat{\paragraph}[runin]{\sffamily\bfseries\small\color{black!88}}{}{0pt}{}[.\enspace]
+\titlespacing*{\paragraph}{0pt}{1.1ex plus .2ex minus .1ex}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\sffamily\small\color{mutedtext}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}}
+
+\setlist[enumerate,1]{label=\textup{(\arabic*)}, leftmargin=1.6em}
+
+\newtheoremstyle{scithm}{7pt}{7pt}{\itshape}{}{\bfseries}{.}{0.5em}{\thmname{#1}\thmnumber{ #2}\thmnote{ \normalfont(#3)}}
+\newtheoremstyle{scidef}{7pt}{7pt}{\normalfont}{}{\bfseries}{.}{0.5em}{\thmname{#1}\thmnumber{ #2}\thmnote{ \normalfont(#3)}}
+
+\theoremstyle{scithm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{scidef}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}{Example}[section]
+\newtheorem{question}{Open Question}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\spanF}{\operatorname{span}}
+\newcommand{\kerF}{\ker}
+\newcommand{\imF}{\operatorname{im}}
+\newcommand{\ftag}[2]{\F_{#1}\colon #2}
+
+% Auto-generated summary macros from ../table.json
+\input{macros_generated}
+
+\begin{document}
+
+\thispagestyle{empty}
+\begin{center}
+  {\sffamily\firalight\Large CERTIFIED BILINEAR RANK BOUNDS AND MULTIPLICATION SCHEMES\\[4pt]
+  FOR SMALL POLYNOMIAL PRODUCTS,\\[4pt]
+  MATRICES, AND TENSORS OVER $\F_2$ AND $\F_3$\par}
+  \vspace{9pt}
+  {\small\normalfont\color{mutedtext}\textit{Preprint monograph \enspace$\cdot$\enspace December 1, 2026 \enspace$\cdot$\enspace MSC 2020: 15A69, 68Q17, 11T06, 68V15}\par}
+  \vspace{9pt}
+  {\normalsize\normalfont Scientist42\par}
+  \vspace{2pt}
+  {\footnotesize\color{mutedtext}\url{https://github.com/scientist42-lab/f2-short-product-schemes}\par}
+\end{center}
+\vspace{8pt}
+\begin{quote}\small
+  \noindent We determine and certify bilinear rank bounds over $\F_2$ and $\F_3$ for small polynomial products, finite group algebras, field extensions, and small matrix multiplications.
+  Our framework pairs symmetry orbit collapse and Jacobson-radical ideal peeling with exact subspace-cut Farkas certification, right-associativity symmetry breaking, and characteristic-$0$ lifting.
+  Across all \TotalCells{} polynomial products ($P_n, T_n, M(n,\ell), C_n, C_n^-$ for $n = 2,\dots,11$), our proofs establish:
+  (i.)~60 formally verified theorems in Lean~4, fixing the exact bilinear rank of \ExactCells/\TotalCells{} polynomial cells (\BelowPubCells{} below pre-November-2026 published upper bounds, and $23$ inclusive of concurrent November~2026 preprints), alongside $24/28$ group algebras of order at most~$8$ and $21/31$ generalized tensors;
+  (ii.)~atomic $2 \to 3$ flip graphs escaping zero-pair deadlocks on open upper-bound targets and a Mod-2 lifting obstruction ruling out division-free integer algorithms for $26/56$ $\F_3$ polynomial products; and
+  (iii.)~sparsity-guided Hensel lifting yielding 13 characteristic-$0$ schemes with arithmetic break-even cost ratios $\rho_{\min} \in [1.87, 14.00]$, explaining observed scalar integer CPU slowdowns ($0.18$--$0.63\times$).
+\end{quote}
+\vspace{10pt}
+
+% =============================================================================
+\section{Introduction}\label{sec:intro}
+% =============================================================================
+
+Minimizing the number of non-scalar multiplications needed to evaluate polynomial products, matrix products, or finite-dimensional associative algebras over a finite field $\F_q$ is a central problem at the intersection of algebraic complexity, coding theory, and finite-field arithmetic~\cite{Winograd1977,LempelWinograd1977,Montgomery2005,CenkOzbudak2010,CenkOzbudak2011}.
+A rank-$r$ bilinear algorithm corresponds directly to a rank-$r$ tensor decomposition of the structure tensor $T \in \F_q^{n_a \times n_b \times n_c}$.
+While upper bounds are verified immediately by expanding~\eqref{eq:tensor-decomp}, proving matching lower bounds over $\F_2$ or $\F_3$ remains difficult once the input dimension reaches~$6$: algebraic border-rank invariants saturate early, and direct completion search exceeds $10^{10}$ branches.
+
+Recent computational work by Wang~\cite{Wang2026} (orbit-based dynamic programming, establishing $\rk_{\F_2}(P_6)\ge 16$ and $\rk_{\F_2}(P_7)\ge 19$), Tomar~\cite{Tomar2026} (subspace enumeration paired with Lean~4 certificate checking for $\rk_{\F_2}(\langle 3,3,3\rangle)=23$), and Fawzi et al.~\cite{FawziEtAl2022} has substantially advanced this frontier.
+For computer-assisted lower bounds at this scale, however, the mathematical reduction must remain separated from solver-specific heuristics, with an explicit trusted computing base (TCB).
+Figure~\ref{fig:blueprint} summarizes our four-layer acyclic dependency structure: universal subspace-cut inequalities and algebraic reductions are proved once in Section~\ref{sec:prelim} (with $\rk_{\F_3}(\F_{81}) = 9$ re-certified ahead of its CRT consequences in Section~\ref{sec:f3-m67}), and machine-checked theorem statements and solver certificates are indexed in Appendix~\ref{app:repro}.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/proof_blueprint.pdf}
+  \caption{\textbf{Four-layer acyclic proof blueprint.} Dependency structure across Sections~\ref{sec:prelim}--\ref{sec:lifting-hw}, where every claim traces downward to Lean~4 kernels (Tier~1), certified LP/SAT/completion chains (Tiers~2--3), or exact recomputation (Tier~4; Table~\ref{tab:tiers}).}
+  \label{fig:blueprint}
+\end{figure}
+
+\needspace{7\baselineskip}
+\subsection{Main Results}
+
+All upper-bound comparisons below refer to the pre-November-2026 tables in~\cite{FanHasan2007,Cenk2009PhD,CenkOzbudak2011,Cenk2018,Rambaud2017PhD,Covanov2019,BalletEtAl2020}, reconciled in Section~\ref{sec:compendium} against the concurrent November~2026 preprints~\cite{DecompositionAI2026a,DecompositionAI2026b}.
+We separate new lower bounds from first formalizations of previously established results (Table~\ref{tab:generalizations} and Appendix~\ref{app:tables}), and mark the three cascading entries ($\ftag{2}{T_{10}}, T_{11}$ and $P_7|_{W_0^\perp \cap \ker(1)} = P(4,7)$) that rely on~\cite{Wang2026}.
+
+\begin{enumerate}
+  \item \emph{Algebraic reductions and Lean~4 lower bounds (Sections~\ref{sec:prelim}--\ref{sec:p6-lean}).}
+  We formalize substitution and the identity $T_n = M(n-1,n)+2$ (Lemma~\ref{lem:subst}), introduce a \emph{Radical-Ideal Elimination Ladder} for modular associative algebras (Proposition~\ref{prop:radical-ladder}), and formalize Edmonds' Matroid-Union theorem~\cite{Edmonds1970} over $\F_3$ for finite-dimensional division algebras $D/\F_3$, proving unconditional $+2d$ direct-sum additivity for all $d \ge 3$ (Theorem~\ref{thm:matroid-union}).
+  Inside the pure Lean~4 kernel, this establishes new exact and frontier bounds: $\rk_{\F_2}(P_6)=17$ (matching Montgomery~\cite{Montgomery2005}), $\rk_{\F_3}(P_6)=15$, $\rk_{\F_2}(M(5,6))=12$, $\rk_{\F_2}(T_6)=14$, $\rk_{\F_2}(P_7)\ge 20$ paired with a sharp rank-20 barrier on $W_0^\perp$ (Proposition~\ref{prop:w0perp-barrier}), $\rk_{\F_3}(P_7, P_9, P_{10}, P_{11}) \ge 17, 22, 25, 27$, and $\rk_{\F_3}(C_{11}, C_{11}^-)\ge 21$.
+  The same kernels also give first formalizations of $\langle 2,2,p\rangle$, $\ftag{3}{C_8}=11$, and all five group algebras of order~$8$ over $\F_3$.
+
+  \item \emph{Complete 105-cell polynomial compendium (Section~\ref{sec:p7-m68}, Table~\ref{tab:exec-summary}, Figure~\ref{fig:overview}).}
+  Combining formal symmetry and CRT reductions with certified Farkas branching, dual-checked LRAT, and independent completion solvers settles eight additional exact polynomial cells: $\F_2$ closures $M(6,7)=16$, $M(6,10)=17$, and independent re-certification of $T_7=18$~\cite{CenkOzbudak2011,Wang2026}, alongside $\F_3$ closures $M(5,7)=M(5,8)=12$, $M(6,7)=14$, $T_7=16$, and $C_6^-=14$, plus 32 cascading or tightened frontier bounds.
+  In total, \ExactCells/\TotalCells{} cells are exact ($25/49$ over $\F_2$, $28/56$ over $\F_3$), and \BelowPubCells{} schemes improve on pre-November-2026 published bounds ($23$ inclusive of~\cite{DecompositionAI2026a,DecompositionAI2026b}).
+
+  \item \emph{Group-algebra atlas of order at most~$8$ and generalized tensors (Section~\ref{sec:generalizations}, Figure~\ref{fig:generalized}).}
+  Pairing Wedderburn--Artin and Jordan-pencil decompositions with the Radical-Ideal Elimination Ladder and sound right-associativity symmetry breaking (Lemma~\ref{lem:vs3-sym}) classifies all 14 finite groups of order at most~$8$ over $\F_2$ and $\F_3$ ($24/28$ exact, including $\F_3[S_3]=12$ and $\F_2[Q_8]=\F_2[D_4]=20$), and settles $21/31$ generalized tensors to exact rank.
+
+  \item \emph{Flip-graph search, Mod-2 obstruction, and characteristic-$0$ lifting (Section~\ref{sec:lifting-hw}).}
+  Atomic $2\to 3$ flip-graph moves with distinct-state Bloom hashing escape zero-pair deadlocks on frontier instances and extend $\F_2$ short-product upper bounds to $\rk_{\F_2}(T_{12})\le 42$, $\rk_{\F_2}(T_{13})\le 50$, and $\rk_{\F_2}(T_{14})\le 57$.
+  Certified $\F_2$ lower bounds prove a Mod-2 lifting obstruction blocking $26/56$ $\F_3$ polynomial schemes over $\mathbb{Z}$ (Proposition~\ref{prop:mod2-obstruction}).
+  Sparsity-guided Hensel lifting then yields 13 schemes over $\mathbb{Z}$, $\mathbb{Z}[1/2]$, and $\mathbb{Z}[1/5]$ with exact break-even cost ratios $\rho_{\min} \in [1.87, 14.00]$ explaining scalar \texttt{int64\_t} CPU slowdowns ($0.18$--$0.63\times$).
+\end{enumerate}
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Global 105-cell rank summary.} Aggregate exact closed ranks ($\mathrm{Gap}=0$), open frontier intervals $[\mathrm{LB},\mathrm{Sch}]$, maximum remaining gap, and count of schemes strictly below pre-November-2026 published upper bounds across all \TotalCells{} polynomial multiplication cells ($n=2,\dots,11$) over $\F_2$ and $\F_3$ ($23$ inclusive of~\cite{DecompositionAI2026a,DecompositionAI2026b}; Section~\ref{sec:compendium}).}
+\label{tab:exec-summary}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabularx}{\textwidth}{l>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}Xrrr}
+\toprule
+\rowcolor{tblhdr} Field \& Family & Exact Closed Cells ($\mathrm{Gap}=0$) & Open Frontier $[\mathrm{LB}, \mathrm{Sch}]$ & Exact & Gap & $<$ UB \\
+\midrule
+$\ftag{2}{P_n}$ & $n=2,\dots,6$ ($3, 6, 9, 13, 17$) & $P_7 [20,22]$, $P_8 [21,26]$, $P_9 [26,30]$, $P_{10} [29,35]$, $P_{11} [31,39]$ & $5/10$ & 8 & 0 \\
+$\ftag{2}{T_n}$ & $n=2,\dots,7$ ($3, 5, 8, 11, 14, 18$) & $T_8 [20,22]$, $T_9 [22,25]$, $T_{10} [24,30]$, $T_{11} [27,34]$ & $6/10$ & 7 & 3 \\
+$\ftag{2}{C_n}$ & $n=2,\dots,7, 9$ ($3, 4, 8, 10, 12, 13, 19$) & $C_8 [20,22]$, $C_{10} [24,27]$, $C_{11} [28,36]$ & $7/10$ & 8 & 0 \\
+$\ftag{2}{M(n,\ell)}$ & $(4,5)=9$, $(4,6)=9$, $(5,6)=12$, $(5,7\text{--}8)=13$, $(6,7)=16$, $(6,10)=17$ & $M(6,8\text{--}9) [16,17]$, $M(7,8\text{--}11) [18,20\text{--}22]$, $n=8,\dots,10$ & $7/19$ & 7 & 9 \\
+\midrule
+$\ftag{3}{P_n}$ & $n=2,\dots,6$ ($3, 6, 9, 12, 15$) & $P_7 [17,19]$, $P_8 [19,23]$, $P_9 [22,27]$, $P_{10} [25,31]$, $P_{11} [27,35]$ & $5/10$ & 8 & 0 \\
+$\ftag{3}{T_n}$ & $n=2,\dots,7$ ($3, 5, 8, 10, 13, 16$) & $T_8 [18,19]$, $T_9 [20,23]$, $T_{10} [22,26]$, $T_{11} [24,30]$ & $6/10$ & 6 & 6 \\
+$\ftag{3}{C_n}$ & $n=2,\dots,6, 8$ ($2, 5, 5, 10, 10, 11$) & $C_7 [15,16]$, $C_9 [20,23]$, $C_{10} [19,20]$, $C_{11} [21,23]$ & $6/10$ & 3 & 1 \\
+$\ftag{3}{C_n^-}$ & $n=2,\dots,6$ ($3, 5, 6, 10, 14$) & $C_7^- [15,16]$, $C_8^- [17,18]$, $C_9^- [20,23]$, $C_{10}^- [20,21]$, $C_{11}^- [21,23]$ & $5/10$ & 3 & 2 \\
+$\ftag{3}{M(n,\ell)}$ & $(4,5)=8$, $(4,6)=9$, $(5,6)=11$, $(5,7\text{--}8)=12$, $(6,7)=14$ & $M(6,8\text{--}10) [14,15]$, $M(7,8\text{--}11) [16,17\text{--}19]$, $n=8,\dots,10$ & $6/16$ & 6 & 8 \\
+\midrule
+\textbf{Total} & \textbf{53 exact} ($25/49$ $\F_2$, $28/56$ $\F_3$) & \textbf{52 open} (12 gap-1 cells across $\F_2$ and $\F_3$) & \textbf{53/105} & \textbf{8} & \textbf{29} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/bounds_overview.pdf}
+  \caption{\textbf{Complete 105-cell bilinear rank atlas.} Bounds across all \TotalCells{} polynomial multiplication cells ($n = 2,\dots,11$) over \textbf{(A)}~$\F_2$ (49 cells) and \textbf{(B)}~$\F_3$ (56 cells). Exactly \ExactCells{} cells are tight (teal), \BelowPubCells{} schemes sit strictly below pre-November-2026 published upper bounds ($23$ inclusive of~\cite{DecompositionAI2026a,DecompositionAI2026b}), and the 52 cells newly closed, tightened, or formalized in Lean~4 kernels are marked with a heavy dark border.}
+  \label{fig:overview}
+\end{figure}
+
+\subsection{Verification Tiers and Paper Organization}
+
+Every result is assigned to one of four verification tiers (Table~\ref{tab:tiers}).
+Section~\ref{sec:prelim} sets notation, the subspace-cut hierarchy, and universal algebraic reductions (Lemmas~\ref{lem:s3}--\ref{lem:subst}, Proposition~\ref{prop:radical-ladder}, Theorem~\ref{thm:matroid-union}).
+Section~\ref{sec:p6-lean} presents the standalone Lean~4 lower-bound proofs and the rank-20 barrier on $P_7|_{W_0^\perp}$.
+Section~\ref{sec:p7-m68} settles the hybrid $\F_2$ and $\F_3$ polynomial frontiers and completes the 105-cell table.
+Section~\ref{sec:generalizations} resolves the group-algebra atlas of order at most~$8$ alongside field extensions and rectangular matrix multiplication.
+Section~\ref{sec:lifting-hw} treats flip-graph search, the Mod-2 obstruction, Hensel lifting, and the break-even cost analysis.
+Section~\ref{sec:limits} summarizes open problems, and Appendices~\ref{app:tables}--\ref{app:repro} list the full 105-cell ledger and formal and computational artifacts.
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Verification taxonomy.} Four-tier trust classification used across the paper and companion repository.}
+\label{tab:tiers}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{c>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}X}
+\toprule
+\rowcolor{tblhdr} Tier & Method & Trusted Computing Base & Scope Covered \\
+\midrule
+1 & Pure Lean~4 kernel (\texttt{v4.36.0}) & Lean~4 kernel + dual \texttt{lake comparator} + \texttt{leanchecker} + standard axioms & 60 formally verified theorems ($16$ frozen + $44$ extension) across 26 targets (Appendix~\ref{app:repro}): Section~\ref{sec:p6-lean}, Lemma~\ref{lem:subst}, Theorem~\ref{thm:matroid-union}, $\F_3[G]$ ($|G|\le 8$), $\F_2[V_4]$, $\F_2[S_3]$, $\langle 2,2,p\rangle$ \\
+2 & Dual-checked LRAT / exact LP & Two independent LRAT checkers; exact \texttt{Fraction} LP dual check & $\F_2$: $C_6, M(5,7\text{--}8), M(6,9), M(7,11)$, $\langle 2,3,4\rangle_2 \ge 18$; $\F_3$: $T_6, M(4,6), M(5,6)$; 21 base tensor LP certs \\
+3 & Hybrid Lean + dual C/C++ / SAT & Formal reductions + independent solver chains + positive/negative controls & Eight $\F_2/\F_3$ polynomial closures (Table~\ref{tab:hybrid-certs}), $\langle 2,3,3\rangle_2=15$, $\F_3[S_3]=12$, $\F_2[Q_8]=\F_2[D_4]=20$, abelian $\F_2[G]$ ($|G|=8$), $\F_{81}=9$, and 5 subsumed checks \\
+4 & Exact tensor recomputation & \texttt{verify.py} \& \texttt{verify\_lifted\_Z.py} self-tests & 105 polynomial + 3 extra $\F_2$ + 31 tensor schemes ($2{,}502$ perturbation controls) + 13 lifted $\mathbb{Z}/\mathbb{Z}[1/2]/\mathbb{Z}[1/5]$ schemes ($234$ perturbation controls) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =============================================================================
+\section{Preliminaries, Subspace Cuts, and Universal Reductions}\label{sec:prelim}
+% =============================================================================
+
+We establish all definitions, notation, subspace-cut inequalities, and universal algebraic reductions once before applying them in Sections~\ref{sec:p6-lean}--\ref{sec:lifting-hw}.
+
+\subsection{Bilinear Schemes, Tensor Families, and Notation}\label{sec:notation}
+
+Let $\F_q$ be a finite field ($q \in \{2,3\}$) and let $V_n = \{a \in \F_q[x] : \deg(a) < n\} \cong \F_q^n$.
+Over $\F_2$, we identify polynomials $a(x) = \sum_{i=0}^{n-1} a_i x^i \in V_n$ and linear functionals $u \in V_n^\vee \cong \F_2^n$ with integer bitmasks $\sum_{i=0}^{n-1} a_i 2^i \in \{0,\dots,2^n-1\}$, writing $u \cdot a = \sum_{i=0}^{n-1} u_i a_i \bmod 2$ (for example, $16 = x^4$, $63 = 1+x+\dots+x^5$, and $65 = 1+x^6$).
+Over $\F_3$, vectors are encoded in base~$3$ and projective classes $u \in \mathbb{P}(V_n^\vee)$ are normalized so that their highest-index nonzero coordinate equals $1$.
+
+A bilinear map $\phi : \F_q^{n_a} \times \F_q^{n_b} \to \F_q^{n_c}$ corresponds to a 3-tensor $T \in \F_q^{n_a \times n_b \times n_c}$ via $\phi(a,b)_k = \sum_{i,j} T_{i,j,k}\, a_i b_j$.
+
+\begin{definition}[Bilinear scheme and tensor rank]\label{def:scheme}
+A \emph{bilinear scheme of rank $r$} for $T \in \F_q^{n_a \times n_b \times n_c}$ is a family of triples $\{(u_t, v_t, w_t)\}_{t=1}^r$ with $u_t \in \F_q^{n_a}$, $v_t \in \F_q^{n_b}$, and $w_t \in \F_q^{n_c}$ satisfying
+\begin{equation}\label{eq:tensor-decomp}
+  \sum_{t=1}^r u_t[i]\, v_t[j]\, w_t[k] = T_{i,j,k} \quad \text{in } \F_q \qquad (0 \le i < n_a,\; 0 \le j < n_b,\; 0 \le k < n_c).
+\end{equation}
+Equivalently, $\phi(a,b)_k = \sum_{t=1}^r w_t[k]\,(u_t \cdot a)(v_t \cdot b)$.
+The \emph{bilinear rank} $\rk_{\F_q}(T)$ is the smallest $r$ admitting a rank-$r$ scheme.
+\end{definition}
+
+We study five polynomial multiplication families on $V_n \times V_n$ ($n = 2,\dots,11$) alongside rectangular matrix multiplication $\langle m,n,p\rangle_q$ ($n_a = mn$, $n_b = np$, $n_c = mp$), finite field extensions $\F_{q^d}/\F_q$, quotient rings $\F_q[x]/(f)$, and finite group algebras $\F_q[G]$:
+\begin{itemize}[leftmargin=1.6em]
+  \item $P_n$ (\emph{full product}): $a(x)b(x)$ with $n_c = 2n-1$ outputs ($T_{i,j,k} = \mathbf{1}_{i+j=k}$).
+  \item $T_n$ (\emph{truncated product}): $a(x)b(x) \bmod x^n$ with $n_c = n$ outputs.
+  \item $M(n,\ell)$ (\emph{partial product}, $n < \ell < 2n-1$, extended by $M(n,n)=T_n$ and $M(n,2n-1)=P_n$): the lowest $\ell$ coefficients of $a(x)b(x)$, matching $\widehat{M}(n,\ell)$ in~\cite{CenkOzbudak2011}.
+  \item $C_n$ (\emph{cyclic convolution}): $a(x)b(x) \bmod (x^n - 1)$ with $n_c = n$ outputs.
+  \item $C_n^-$ (\emph{negacyclic convolution}, $\F_3$ only): $a(x)b(x) \bmod (x^n + 1)$ (over $\F_2$, $C_n^- = C_n$).
+\end{itemize}
+
+For $a \in \F_q^{n_a}$, the \emph{slice matrix} $T(a) \in \F_q^{n_b \times n_c}$ has entries $T(a)_{j,k} = \sum_i a_i T_{i,j,k}$ and acts on row vectors $b \in \F_q^{n_b}$ from the right via $b \mapsto b\,T(a) \in \F_q^{n_c}$, so $\imF(T(a)) \subseteq \F_q^{n_c}$ denotes its row space.
+Given a subspace $E \subseteq \F_q^{n_a}$ with basis $\{e_1,\dots,e_d\}$, restricting the first input to $E$ produces the $d$-dimensional subtensor $T|_E$, whose \emph{mode-3 ($w$-) flattening} $T|_E^{\mathrm{flat}} \in \F_q^{(d n_b) \times n_c}$ vertically stacks $T(e_1),\dots,T(e_d)$ (so $\rk(T|_E^{\mathrm{flat}}) = \dim \sum_{a \in E} \imF(T(a))$).
+For any rank-$r$ scheme of $T$, we write $m_u = |\{t : u_t = u\}|$ for the multiplicity of a left functional $u$ (up to $\pm 1$ over $\F_3$), and $S_E = \{t \in \{1,\dots,r\} : u_t \notin E^\perp\}$ for the set of products active on $E$ (shortening $S_{\spanF\{a\}}$ to $S_a$).
+Throughout Sections~\ref{sec:p6-lean}--\ref{sec:generalizations}, Table~\ref{tab:notation} summarizes our recurring symbolic conventions.
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Recurring notation.} Summary of tensor, subtensor, and rank conventions used across Sections~\ref{sec:prelim}--\ref{sec:lifting-hw}.}
+\label{tab:notation}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}X}
+\toprule
+\rowcolor{tblhdr} Symbol & Meaning \\
+\midrule
+$V_n$, $\mathrm{bitmask}(a)$ & Space of polynomials of degree less than $n$ over $\F_q$; over $\F_2$, $\sum_{i=0}^{n-1} a_i 2^i \in \{0,\dots,2^n-1\}$; over $\F_3$, projective vectors normalized with highest-index nonzero entry $1$ \\
+$P_n, T_n, M(n,\ell), C_n, C_n^-$ & Full product, $a b \bmod x^n$, lowest $\ell$ outputs of $P_n$, cyclic $a b \bmod (x^n-1)$, negacyclic $a b \bmod (x^n+1)$ \\
+$T(a),\; T|_E,\; T|_E^{\mathrm{flat}}$ & Slice matrix $\sum_i a_i T_{i,\cdot,\cdot} \in \F_q^{n_b\times n_c}$ acting on rows $b \in \F_q^{n_b}$; $d$-dimensional subtensor on $E \subseteq \F_q^{n_a}$; vertical mode-3 flattening in $\F_q^{(d n_b)\times n_c}$ \\
+$m_u,\; S_E,\; S_a$ & Multiplicity of left functional $u$ (up to $\pm 1$ over $\F_3$); active index sets $\{t : u_t \notin E^\perp\}$ and $S_{\spanF\{a\}}$ \\
+$\mathrm{TH}$, $d\mathrm{D}@r$, $3\mathrm{D}\text{-}\mathrm{SAT}@r$ & Hyperplane subtensor $M(n,\ell)|_{a_{n-1}=0}$; $d$-dimensional subtensor tested at target rank $r$; precomputed satisfiable 3D $U$-codes at rank $r$ \\
+$U$-code, $a_{\mathrm{kill}}$, $\rk_{\F_q}^{\mathrm{rk1}}$ & Candidate left-factor multiset $\{u_1,\dots,u_r\}$; nonzero input orthogonal to all surviving $u_t$; matrix-multiplication rank restricted to matrix-rank-$1$ left functionals \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{The Four-Level Subspace-Cut Hierarchy}\label{sec:subspace-ladder}
+
+Because $\sum_{a \in E} \imF(T(a)) \subseteq \spanF\{w_t : t \in S_E\}$, every valid scheme obeys $|S_E| \ge \rk_{\F_q}(T|_E) \ge \rk(T|_E^{\mathrm{flat}})$.
+Our lower bounds organize these constraints into four escalating levels:
+\begin{enumerate}
+  \item \emph{Level 1 (1D slice rank and quotient-field coding cuts):}
+  Each nonzero vector $a$ forces $|S_a| \ge \rk(T(a))$.
+  For full products $P_n$ and any monic irreducible $f$ of degree $n-1$, write $\bar{w}_t = \mathrm{proj}_f(w_t) \in \F_q[x]/(f)$ and $K = \spanF\{\bar{w}_t : t \in S_f\}^\perp$.
+  The inactive terms $M_{\mathrm{in}} = \{1,\dots,r\} \setminus S_f$ then form the linear code $\{(\ell \cdot \bar{w}_t)_{t \in M_{\mathrm{in}}} : \ell \in K\}$ of dimension at least $2n - 1 - |S_f|$ and minimum distance at least $n-1$.
+  Applying Plotkin, Singleton, or Griesmer bounds gives a sharp activity threshold $|S_f| \ge s_f$ (detailed in Lemmas~\ref{lem:irred5} and~\ref{lem:sextic}).
+  \item \emph{Level 2 (2D planes, flattenings, and Kronecker pencils):}
+  In any 2-dimensional subspace $E \subseteq \F_q^{n_a}$, every functional $u \notin E^\perp$ is nonzero on exactly $q$ of the $q+1$ projective lines in $\mathbb{P}(E)$, giving the exact double-counting identity
+  \begin{equation}\label{eq:2d-plane}
+    \sum_{a \in \mathbb{P}(E)} |S_a|
+    \;=\; q\, |S_E| \;\ge\; q\, \rk_{\F_q}(T|_E)
+    \;\ge\; q\, \max\!\Bigl(\rk(T|_E^{\mathrm{flat}}),\; \rk_{\mathrm{Kron}}(T|_E)\Bigr),
+  \end{equation}
+  where $\rk_{\mathrm{Kron}}(T|_E)$ is the Kronecker-canonical-form lower bound of Ja'Ja'~\cite{JaJa1979} computed from column/row minimal indices and homogeneous Smith Normal Form invariant factors of the matrix pencil $(T(e_1), T(e_2))$ (exact over sufficiently large fields, and a lower bound over $\F_2$ and $\F_3$).
+  \item \emph{Level 3 ($k=3$ image-intersection cuts and 3D/4D subtensors):}
+  Consider three slices $a_1, a_2, a_3$ over $\F_2$ whose slice maps $b \mapsto b\,T(a_i)$ are injective on subspaces $B_i \subseteq \F_2^{n_b}$ of dimension $\rk T(a_i)$ (for example, $B_i = V_n$ when $n_b = n$ and $T(a_i)$ has rank~$n$) and satisfy $\imF(T(a_1)) \cap \imF(T(a_2)) \cap \imF(T(a_3)) = \{0\}$, certified by an explicit invertible $n_c \times n_c$ matrix $Y$ with rows in $\bigcup_{i=1}^3 \imF(T(a_i))^\perp$ and inverse $Y^{-1}$.
+  Writing $I = S_{a_1} \cap S_{a_2} \cap S_{a_3}$ and $D_i = S_{a_i} \setminus I$, define the linear map
+  \[
+    \Psi(b_1, b_2, b_3) \;=\; \Bigl(
+      (v_t \cdot b_i)_{t \in D_i,\, i=1,2,3},\;
+      (v_t \cdot (b_1+b_2))_{t \in I},\;
+      (v_t \cdot (b_1+b_3))_{t \in I}
+    \Bigr)
+  \]
+  on $B_1 \times B_2 \times B_3$.
+  If $(b_1, b_2, b_3) \in \kerF(\Psi)$, then $v_t \cdot b_i = 0$ for all $t \in D_i$ and $v_t \cdot b_1 = v_t \cdot b_2 = v_t \cdot b_3$ for all $t \in I$.
+  Evaluating~\eqref{eq:tensor-decomp} on $a_i$ shows that the common vector $b_1 T(a_1) = b_2 T(a_2) = b_3 T(a_3) = \sum_{t \in I} (v_t \cdot b_1) w_t$ lies in $\bigcap_{i=1}^3 \imF(T(a_i)) = \{0\}$, so injectivity forces $b_1 = b_2 = b_3 = 0$.
+  Comparing dimensions on $B_1 \times B_2 \times B_3$ yields
+  \begin{equation}\label{eq:k3-cut}
+    |D_1| + |D_2| + |D_3| + 2|I|
+    \;=\; \sum_{t=1}^r \Bigl(\mathbf{1}_{u_t\cdot a_1=1} + \mathbf{1}_{u_t\cdot a_2=1} + \mathbf{1}_{u_t\cdot a_3=1}
+    - \mathbf{1}_{u_t\cdot a_1 = u_t\cdot a_2 = u_t\cdot a_3 = 1}\Bigr)
+    \;\ge\; \sum_{i=1}^3 \rk T(a_i),
+  \end{equation}
+  which specializes to $3n$ when all three slices have full rank~$n$.
+  For wider tensors, exact 3D and 4D completion solvers supply exact rank lower bounds on subtensors $T|_E$ as linear rows or exact bitmask filters.
+  \item \emph{Level 4 (Exact rational LP and cascading $\mathbb{N}$-Farkas trees):}
+  Collecting Level~1--3 inequalities as $A x \ge b$ ($A_{i,j}, b_i \in \mathbb{N}$) on left-factor counts $x_j \in [\ell_j, h_j]$ ($\ell_j, h_j \in \mathbb{N}$) with $\sum_j x_j \le S$, any nonnegative integer multipliers $\lambda \in \mathbb{N}^M$ and integer $D \in \mathbb{N}$ (with $c_j = \sum_i \lambda_i A_{i,j}$) satisfying
+  \begin{equation}\label{eq:farkas-leaf}
+    S D + \sum_{j:\, c_j > D} (c_j - D)\, h_j
+    \;<\; \sum_i \lambda_i b_i + \sum_{j:\, c_j \le D} (D - c_j)\, \ell_j
+  \end{equation}
+  certify infeasibility by exact natural-number arithmetic.
+\end{enumerate}
+
+\needspace{6\baselineskip}
+\subsection{Universal Algebraic Reductions}\label{sec:reductions}
+
+Before invoking any LP or completion solver, four structural reductions collapse input dimensions and symmetry orbits.
+Lemmas~\ref{lem:s3} and~\ref{lem:subst} formalize polynomial symmetries and substitution identities.
+Proposition~\ref{prop:radical-ladder} and Theorem~\ref{thm:matroid-union} then establish our general algebraic peeling and direct-sum additivity reductions.
+
+\begin{lemma}[$\mathrm{PGL}_2(\F_q)$-symmetry of $P_n$]\label{lem:s3}
+For every $n \ge 2$ over any field $\F_q$, polynomial reversal $R(a)(x) = x^{n-1}a(x^{-1})$, shifts $\sigma_c(a)(x) = a(x+c)$, and variable scalings $a(x) \mapsto a(\lambda x)$ ($\lambda \in \F_q^\times$) correspond under homogenization $\tilde{a}(x,y) = y^{n-1}a(x/y)$ to fractional linear transformations preserving $\rk_{\F_q}(P_n)$ and generating $\mathrm{PGL}_2(\F_q)$ acting on $\mathbb{P}(V_n)$ and contragrediently on $\mathbb{P}(V_n^\vee)$: of order $6$ ($S_3$) over $\F_2$ and order $24$ ($S_4$) over $\F_3$.
+\end{lemma}
+
+\begin{proof}
+Homogenization $a(x) \mapsto \tilde{a}(x,y) = y^{n-1}a(x/y)$ identifies $V_n$ linearly with the space $\F_q[x,y]_{n-1}$ of homogeneous polynomials of degree $n-1$, turning $P_n$ into multiplication $\F_q[x,y]_{n-1} \times \F_q[x,y]_{n-1} \to \F_q[x,y]_{2n-2}$.
+Each $g = \bigl(\begin{smallmatrix}\alpha & \beta \\ \gamma & \delta\end{smallmatrix}\bigr) \in \mathrm{GL}_2(\F_q)$ defines a linear automorphism $\rho(g) \in \mathrm{GL}(V_n)$ via $(\rho(g)F)(x,y) = F((x,y)g) = F(\alpha x + \gamma y, \beta x + \delta y)$.
+Because $\rho(g_1 g_2) = \rho(g_1)\rho(g_2)$ and $(\rho(g)\tilde{a})(\rho(g)\tilde{b}) = \rho(g)(\tilde{a}\tilde{b})$, the triple $(\rho(g), \rho(g), \rho(g))$ is a rank-preserving isotopy on $P_n$ with induced contragredient left action $u \mapsto \rho(g)^{-T} u$ on $V_n^\vee$.
+Scalar matrices $\lambda I_2$ multiply $\F_q[x,y]_{n-1}$ by $\lambda^{n-1}$ and act trivially on both $\mathbb{P}(V_n)$ and $\mathbb{P}(V_n^\vee)$, so the projective action factors through $\mathrm{PGL}_2(\F_q) = \mathrm{GL}_2(\F_q)/\F_q^\times$ of order $q(q^2-1)$, giving $6$ ($S_3$) over $\F_2$ and $24$ ($S_4$) over $\F_3$.
+Under $(x,y) \mapsto (x,y)g$, reversal $R$, shifts $\sigma_c$, and variable scalings $x \mapsto \lambda x$ correspond to $\bigl(\begin{smallmatrix}0 & 1 \\ 1 & 0\end{smallmatrix}\bigr)$, $\bigl(\begin{smallmatrix}1 & 0 \\ c & 1\end{smallmatrix}\bigr)$, and $\bigl(\begin{smallmatrix}\lambda & 0 \\ 0 & 1\end{smallmatrix}\bigr)$, which generate all of $\mathrm{GL}_2(\F_q)$ by elementary row operations.
+\end{proof}
+
+\begin{lemma}[Substitution step and universal $T_n / M(n-1,n)$ identity]\label{lem:subst}
+Let $T$ be a bilinear map on $V_n \times V_n$ over a field $\F$ with $T(x^{n-1}) \neq 0$.
+Every rank-$r$ scheme of $T$ has at least one product with $u_t(x^{n-1}) \neq 0$, so restricting the first input to $\kerF(u_t)$ gives
+\begin{equation}\label{eq:subst}
+  \rk_{\F}(T) \;\ge\; 1 + \min_{u_0:\, u_0(x^{n-1})\neq 0} \rk_{\F}\!\left(T|_{\kerF(u_0) \times V_n}\right).
+\end{equation}
+In addition, over an arbitrary field $\F$ and for every $n \ge 3$ (with $M(2,3) = P_2$),
+\begin{equation}\label{eq:tn-mn}
+  \rk_{\F}(T_n) \;=\; \rk_{\F}(M(n-1,n)) + 2,
+\end{equation}
+and for partial products ($n \le \ell \le 2n-1$) output projection gives $\rk_{\F}(M(n,\ell)) \ge \rk_{\F}(M(n,\ell'))$ whenever $\ell \ge \ell'$, while combining~\eqref{eq:tn-mn} with output projection $M(n-1,n) \to M(n-1,n-1) = T_{n-1}$ implies $\rk_{\F}(T_n) \ge \rk_{\F}(T_{n-1}) + 2$.
+\end{lemma}
+
+\begin{proof}
+Setting $u_t(a) = 0$ eliminates product~$t$ in~\eqref{eq:tensor-decomp}, giving~\eqref{eq:subst}.
+For $T_n$ ($n \ge 3$), left multiplication by any unit $p \in (\F[x]/(x^n))^\times$ paired with output scaling by $p^{-1}$ preserves $T_n$ and acts transitively on functionals with $u(x^{n-1}) \neq 0$ up to scalar multiple.
+Mapping an active $u_{t_1}$ to $\tau(a) = a_{n-1}$ and setting $a_{n-1} = 0$ removes $t_1$.
+On the restricted map $V_{n-1} \times V_n$, the slice $b = x^{n-1}$ still produces $a_0 b_{n-1} x^{n-1} \neq 0$, so a second distinct product $t_2$ with $v_{t_2}(x^{n-1}) \neq 0$ can be mapped to $\tau$ on the $b$-side and removed by setting $b_{n-1} = 0$, leaving $M(n-1,n)$.
+Conversely, writing $a'(x) = \sum_{i=0}^{n-2} a_i x^i$ and $b'(x) = \sum_{i=0}^{n-2} b_i x^i$, the identity $a(x)b(x) \bmod x^n = a'(x)b'(x) \bmod x^n + (a_{n-1}b_0 + a_0 b_{n-1})x^{n-1}$ adds two products.
+\end{proof}
+
+Combining~\eqref{eq:tn-mn} and output monotonicity with Wang's published lower bounds~\cite[Appendix~A, Table~6]{Wang2026} ($\ftag{2}{T_{10}} \ge 24$, $T_{11} \ge 27$) yields $\ftag{2}{M(9,10)} \ge 22$, $M(9,11) \ge 22$, and $M(10,11) \ge 25$, leaving zero unverified derived lower bounds across all \TotalCells{} cells.
+In addition, ring isomorphisms $x \mapsto x+1$ over $\F_2$ and $x \mapsto x \pm 1$ over $\F_3$ identify $T_{2^k} \cong C_{2^k}$ over $\F_2$ and $T_{3^k} \cong C_{3^k} \cong C_{3^k}^-$ over $\F_3$.
+
+For non-commutative associative algebras with large Jacobson radicals, repeated substitution peels away an entire left (in particular, two-sided) ideal at once while keeping the identity element normalized:
+
+\begin{proposition}[Radical-Ideal Elimination Ladder]\label{prop:radical-ladder}
+Let $A$ be a finite-dimensional unital associative algebra over a field $\F$ with multiplication map $L : A \times A \to A$, $(a,b) \mapsto ab$, let $J = \operatorname{rad}(A)$ be its Jacobson radical, and let $K \subseteq J$ be any left ideal of dimension $d = \dim_\F K$.
+Then every bilinear scheme for $A$ admits $d$ successive substitutions eliminating $K$, yielding a subspace $W \subseteq A$ with $1 \in W$, $W \cap K = \{0\}$, and $\dim_\F W = \dim_\F A - d$ such that the left-restricted multiplication tensor $L|_W : W \times A \to A$ satisfies
+\begin{equation}\label{eq:radical-ladder}
+  \rk_\F(A) \;\ge\; d \;+\; \min_{\substack{1 \in W \subseteq A \\ W \cap K = \{0\},\; \dim W = \dim A - d}} \rk_\F\!\bigl(L|_W\bigr).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Initialize $V_0 = A$.
+While $V_i \cap K \neq \{0\}$, pick a nonzero $z \in V_i \cap K$.
+Because $1 \in A$, left multiplication satisfies $L_z(1) = z \neq 0$, so at least one active product $t_i$ obeys $u_{t_i}(z) \neq 0$.
+Restricting to $V_{i+1} = V_i \cap \kerF(u_{t_i})$ drops at least one product, lowers $\dim(V_i \cap K)$ by~$1$, and preserves $V_{i+1} + J = A$: for every $v \in V_i$, the shifted element $v - (u_{t_i}(v)/u_{t_i}(z))\,z$ lies in $V_{i+1}$ and remains in the same $J$-coset since $z \in K \subseteq J$.
+After $d$ steps, $V_d \cap K = \{0\}$ and $V_d + J = A$, so $V_d$ contains an element $u \equiv 1 \pmod J$.
+Since $J$ is nilpotent, $u$ is a unit in $A$.
+Because $K$ is a left ideal ($uK = K$), applying the rank-preserving isotopy $(L_u, I, L_{u^{-1}})$ (expressing $u^{-1}((ua)b) = ab$ and mapping left functionals $u_t$ on $V_d$ via $L_u^T$ to $W = u^{-1}V_d$) sends $V_d$ to $W$ with $1 \in W$ and $W \cap K = u^{-1}(V_d \cap K) = \{0\}$.
+\end{proof}
+
+\begin{example}[Peeling the socle of $\F_2{[V_4]}$]\label{ex:f2-v4-ladder}
+Consider the group algebra $A = \F_2[V_4] \cong \F_2[x,y]/(x^2, y^2)$ with 3-dimensional Jacobson radical $J = \langle x, y \rangle$ and 1-dimensional socle $K = J^2 = \F_2 \cdot xy$.
+Applying Proposition~\ref{prop:radical-ladder} with $d = 1$ eliminates one product $t_0$ satisfying $u_{t_0}(xy) = 1$, leaving $r - 1$ products on the 3-dimensional complement $W = \kerF(u_{t_0}) \subset A$ with $1 \in W$ and $W \cap J^2 = \{0\}$.
+Regardless of the choice of $u_{t_0}$, $W$ contains three distinct non-socle radical elements $r_1, r_2, r_3 \in (J \setminus J^2) \cap W$ (each left multiplication $L_{r_j}$ has rank~$2$, forcing at least $2$ active products) and four units $u_1, u_2, u_3, u_4 \in (1 + J) \cap W$ spanning six unit--radical planes $\spanF\{u_1,r_1\}$, $\spanF\{u_1,r_2\}$, $\spanF\{u_1,r_3\}$, $\spanF\{u_2,r_1\}$, $\spanF\{u_3,r_2\}$, and $\spanF\{u_4,r_3\}$.
+On each plane $\spanF\{u_i,r_j\}$, the nilpotent element $u_i^{-1}r_j$ satisfies $(u_i^{-1}r_j)^2 = 0$ and $\rk(u_i^{-1}r_j) = 2$, so Theorem~\ref{thm:m56-t6-exact} forces bilinear rank at least~$6$.
+Weighting the three 1D radical cuts by~$1$ and the six 2D plane cuts by~$2$ assigns total multiplicity at most~$12$ to every functional $f \in A^\vee$, yielding
+\[
+  12(r - 1) \;\ge\; 3 \cdot 2 + 6 \cdot (2 \cdot 6) \;=\; 78 \qquad\Longrightarrow\qquad r \;\ge\; 8,
+\]
+which matches an explicit rank-$8$ decomposition (Theorem~\ref{thm:ord8-atlas}).
+\end{example}
+
+Finally, when a semisimple or CRT-decomposed algebra splits as a direct sum $T \oplus D$, naive lower bounds lose rank to cross-terms shared between the summands.
+We formalize Edmonds' Matroid-Union Theorem inside Lean~4 and generalize direct-sum additivity to \emph{arbitrary} finite-dimensional division algebras $D/\F_3$ (requiring neither commutativity nor associativity):
+
+\begin{theorem}[Universal Division-Algebra Matroid-Union direct-sum additivity]\label{thm:matroid-union}
+Let $D = (\F_3^d, \cdot)$ be any finite-dimensional division algebra over $\F_3$, meaning $a \cdot b \neq 0$ for all $a, b \in \F_3^d \setminus \{0\}$ (neither commutativity nor associativity is assumed), and let $T$ be any bilinear 3-tensor over $\F_3$.
+Inside the pure Lean~4 kernel:
+\begin{enumerate}
+  \item \emph{Universal $+m$ additivity:} For every $m \le 2d$ with $\rk_{\F_3}(D) \ge m$,
+  \begin{equation}\label{eq:matroid-union}
+    \rk_{\F_3}(T \oplus D) \ge \rk_{\F_3}(T) + m.
+  \end{equation}
+  \item \emph{Unconditional $+2d$ for all $d \ge 3$:} Every division algebra $D/\F_3$ of dimension $d \ge 3$ satisfies $\rk_{\F_3}(D) \ge 2d$, and therefore
+  \begin{equation}\label{eq:divalg-add2d}
+    \rk_{\F_3}(T \oplus D) \ge \rk_{\F_3}(T) + 2d \qquad (d \ge 3)
+  \end{equation}
+  unconditionally, specializing to $+6$ for $\F_{27}$ ($\rk_{\F_3}(\F_{27})=6$ exact), $+8$ for $\F_{81}$ (unconditional $\rk_{\F_3}(C_8^-)\ge 16$, upgraded to $17$ via certified completion of $\rk_{\F_3}(\F_{81})=9$~\cite{LavrauwSheekey2022}), and $+10$ for $\F_{243}$ (upgrading both $\rk_{\F_3}(C_{11}) \ge 21$ and $\rk_{\F_3}(C_{11}^-) \ge 21$ to pure Lean~4).
+  \item \emph{Degree-2 unconditional $+3$ drops:} Over $\F_3$ and $\F_2$ respectively,
+  \[
+    \rk_{\F_3}(T \oplus \F_9) \ge \rk_{\F_3}(T) + 3, \qquad
+    \rk_{\F_2}(T \oplus T_2) \ge \rk_{\F_2}(T) + 3,
+  \]
+  which together with explicit CRT isomorphisms ($C_8^- \cong \F_{81}^2$, $C_{10} \cong C_8^- \oplus \F_3^2$, $C_{10}^- \cong C_8^- \oplus \F_9$, $C_{11} \cong \F_3 \oplus \F_{243}^2$, $C_{11}^- \cong \F_3 \oplus \F_{243}^2$ over $\F_3$, and $C_{10} \cong \F_{16}[y]/(y^2) \oplus T_2$ over $\F_2$) drive all direct-sum reductions in Sections~\ref{sec:p6-lean}--\ref{sec:generalizations}.
+\end{enumerate}
+\end{theorem}
+
+By Lavrauw and Sheekey~\cite{LavrauwSheekey2022}, non-associative semifields of order $81$ achieve exact tensor rank $8$ over $\F_3$, showing that the unconditional $+2d$ bound in Theorem~\ref{thm:matroid-union}(2) is sharp at $d = 4$ over all division algebras.
+
+\begin{proof}
+Given a rank-$r$ scheme of $T \oplus D$, split the $r$ products into $S = \{t : w_t|_T \neq 0\}$ and $A = \{t : w_t|_T = 0\}$.
+On $S$, define two linear matroids $M_1, M_2$ over $\F_3$ from the $D$-projections $(u_t|_D, v_t|_D)$.
+Edmonds' Matroid-Union Theorem~\cite{Edmonds1970} constructs disjoint independent sets $I \in \mathcal{I}(M_1)$ and $J \in \mathcal{I}(M_2)$ together with a minimizing subset $Y \subseteq S$ satisfying $|I| + |J| = \rk_{M_1}(Y) + \rk_{M_2}(Y) + |S \setminus Y|$.
+Because $(u_t|_D)_{t \in I}$ and $(v_t|_D)_{t \in J}$ are linearly independent in $D^\vee$, Gaussian elimination gives linear maps $A_1 : V_T \to D$ and $B_1 : V_T' \to D$ such that setting $a_D = -A_1 a_T$ and $b_D = -B_1 b_T$ makes $(u_t|_T, u_t|_D)\cdot(a_T, a_D) = 0$ for all $t \in I$ and $(v_t|_T, v_t|_D)\cdot(b_T, b_D) = 0$ for all $t \in J$.
+Because every $t \in A$ satisfies $w_t|_T = 0$, projecting out $D$ leaves a valid scheme for $T$ of rank at most $r - |A| - |I| - |J|$.
+
+We first verify by induction on $k \ge 1$ that every $k$-dimensional subspace $W \subseteq D$ forces at least $k + d - 1$ active products in any scheme of $D|_{W \times D}$ (and likewise in $D^{\mathrm{op}}|_{D \times W}$).
+For $k = 1$, every nonzero slice $L_w$ or $R_w$ is surjective of rank $d = 1 + d - 1$.
+For the step $k \to k + 1$, at least one product $t$ must be active on $W$, since otherwise every slice on $W$ would vanish identically.
+Restricting to the $k$-dimensional kernel $\kerF(u_t|_W) \subset W$ drops $t$ and leaves at least $1 + (k + d - 1)$ active products by induction.
+Now consider three exhaustive cases for $(\rk_{M_1}(Y), \rk_{M_2}(Y))$:
+(i) If $\rk_{M_1}(Y) = \rk_{M_2}(Y) = 0$, then $u|_Y = v|_Y = 0$ on $D$, so $A \cup (S \setminus Y)$ alone computes all of $D$, giving $|A| + |I| + |J| = |A| + |S \setminus Y| \ge \rk_{\F_3}(D) \ge m$.
+(ii) If $\rk_{M_1}(Y) = \rk_{M_2}(Y) = d$, then $|A| + |I| + |J| \ge \rk_{M_1}(Y) + \rk_{M_2}(Y) = 2d \ge m$ directly.
+(iii) Otherwise $\min(\rk_{M_1}(Y), \rk_{M_2}(Y)) < d$ and $\max(\rk_{M_1}(Y), \rk_{M_2}(Y)) \ge 1$.
+Choose $i \in \{1,2\}$ with $\rk_{M_i}(Y) < d$ and $\rk_{M_{3-i}}(Y) \ge 1$, and take $W$ to be the orthogonal complement of $u|_Y$ ($i=1$) or $v|_Y$ ($i=2$), of dimension $k = d - \rk_{M_i}(Y) \ge 1$.
+By the $k+d-1$ bound on $A \cup (S \setminus Y)$, $|A| + |S \setminus Y| \ge k + d - 1$, giving $|A| + |I| + |J| = (|A| + |S \setminus Y|) + \rk_{M_1}(Y) + \rk_{M_2}(Y) \ge 2d - 1 + \rk_{M_{3-i}}(Y) \ge 2d \ge m$.
+
+For Part~2 ($\rk_{\F_3}(D) \ge 2d$ whenever $d \ge 3$), suppose $D$ admits a scheme of rank $r \le 2d - 1$.
+For $d = 3$ ($r \le 5$), every nonzero $a \in \F_3^3$ has $\rk(L_a) = 3$, so the $r \times 3$ matrix $U$ would generate a $[5,3,\ge 3]_3$ linear code, ruled out by a $729$-case kernel check (or by the ternary Hamming sphere-packing bound $3^3(1 + 2\cdot 5) = 297 > 3^5 = 243$, equivalently non-existence of a $5$-arc in $\mathrm{PG}(2,3)$~\cite{MacWilliamsSloane1977}).
+For $d \ge 4$, choosing $a_0 \neq 0$ in the kernel of $d - 1$ rows of $U$ gives $d \le |\operatorname{supp}(u(a_0))| \le r - (d - 1) \le d$, forcing $r = 2d - 1$ and $|\operatorname{supp}(u(a_0))| = d$.
+Let $C = \{1,\dots,r\} \setminus \operatorname{supp}(u(a_0))$ ($|C| = d - 1$), and pick a subset $C_1 \subset C$ of size $d - 2$.
+The kernel of $u|_{C_1}$ has dimension at least $d - (d - 2) = 2$ and contains $a_0$, so there exists $a_1 \notin \F_3 a_0$ vanishing on all $d - 2$ coordinates of $C_1$ (with zero constraints imposed inside $\operatorname{supp}(u(a_0))$).
+On the $d \ge 4$ coordinates $t \in \operatorname{supp}(u(a_0))$, the ratios $u_t(a_1)/u_t(a_0)$ lie in $\F_3 = \{0,1,2\}$.
+By the pigeonhole principle, some $\lambda \in \F_3$ occurs at least twice, so $a_1 - \lambda a_0 \neq 0$ vanishes on at least $(d - 2) + 2 = d$ coordinates.
+It therefore has weight at most $(2d - 1) - d = d - 1 < d$, contradicting $\rk(L_{a_1 - \lambda a_0}) = d$.
+
+For Part~3 ($d = 2$), in $T \oplus \F_9$ every nonzero slice of $\F_9$ has rank~$2$ and $\rk_{\F_3}(\F_9) = 3$, so Cases~(i)--(iii) above apply unchanged ($k = 1 \implies 1 + 2 - 1 = 2$, yielding $\ge 3$).
+In $T \oplus T_2$ over $\F_2$, apply Matroid Union over $\F_2$ to $(S, M_1, M_2)$: Case~(i) gives $\rk_{\F_2}(T_2) = 3$, Case~(ii) gives $4 \ge 3$, and in Case~(iii) if $\rk_{M_1}(Y) + \rk_{M_2}(Y) \ge 3$ we are done immediately, while if $\rk_{M_i}(Y) < 2$ and either orthogonal complement $W_1 = \kerF(u|_Y)$ or $W_2 = \kerF(v|_Y)$ contains a unit of $T_2 = \F_2[x]/(x^2)$ (rank~$2$), then $|A| + |S \setminus Y| \ge 2$ gives $|A|+|I|+|J| \ge 3$.
+The sole remaining case has $\rk_{M_1}(Y) = \rk_{M_2}(Y) = 1$ with $W_1 = W_2 = \spanF\{x\}$, forcing every $t \in Y$ to vanish on~$x$.
+Because $u_t$ and $v_t$ depend solely on constant terms for $t \in Y$, the remaining products $A \cup (S \setminus Y)$ must compute the coefficient of $x$ in $a(x)b(x)$ up to a multiple of $a_0 b_0$, namely $a_0 b_1 + a_1 b_0 + \gamma a_0 b_0$ for some $\gamma \in \F_2$.
+The matrix $\bigl(\begin{smallmatrix}\gamma & 1 \\ 1 & 0\end{smallmatrix}\bigr)$ of this bilinear form has determinant $1 \neq 0$, so it still requires bilinear rank~$2$.
+Hence $|A| + |S \setminus Y| \ge 2$ and $|A| + |I| + |J| \ge 4 > 3$.
+\end{proof}
+
+\subsection{Related Work}\label{sec:related}
+
+Bilinear and tensor complexity originates with Strassen's sub-cubic $2\times 2$ algorithm~\cite{Strassen1969}, his division-avoidance theorem~\cite{Strassen1973}, and Winograd's $2\times 2$ seven-multiplication construction~\cite{Winograd1971}.
+For small matrix multiplication, Hopcroft and Kerr~\cite{HopcroftKerr1971} proved exact lower bounds $\lceil 7p/2\rceil$ for $\langle 2,2,p\rangle$ over $\F_2$ via case analysis, while Laderman~\cite{Laderman1976} constructed a $23$-product scheme for $3 \times 3$ matrices over $\mathbb{Q}$.
+Alekseyev~\cite{Alekseyev1985} and Bl\"aser~\cite{Blaeser2003} established the strongest general small-format bounds ($\langle 3,3,3\rangle \ge 19$ and $\langle 4,4,4\rangle \ge 44$).
+On the structural side, Shitov~\cite{Shitov2019} disproved Strassen's direct-sum additivity conjecture in full generality, explaining why finite-field direct-sum theorems such as Theorem~\ref{thm:matroid-union} require explicit algebraic hypotheses.
+B\"urgisser, Clausen, and Shokrollahi~\cite{BurgisserClausenShokrollahi1997} provide a standard textbook synthesis of this theory.
+
+For associative algebras, classical bounds by Fiduccia and Zalcstein~\cite{FiducciaZalcstein1977}, Winograd~\cite{Winograd1977}, Alder and Strassen~\cite{AlderStrassen1981}, and de~Groote~\cite{deGroote1983} establish $\rk(A) \ge 2\dim(A) - t$ whenever $A$ has $t$ maximal two-sided ideals.
+Winograd~\cite{Winograd1977} also demonstrated field-dependent non-liftability barriers distinguishing $\mathbb{Q}$ from finite extensions.
+Averbuch, Galil, and Winograd~\cite{AverbuchGalilWinograd1988,AverbuchGalilWinograd1991} and Bl\"aser~\cite{Blaeser2005} later characterized minimal-rank algebras completely.
+For $\F_q[u]/(u^n)$, minimal rank $2n - 1$ holds if and only if $q \ge 2n - 4$, so over $\F_2$ their classification yields only $\ge 2n$.
+More recently, Lavrauw and Sheekey~\cite{LavrauwSheekey2022} determined the tensor rank of all semifields of orders $16$ and $81$, proving $\rk_{\F_3}(\F_{81}) = 9$ and finding rank~$8$ for non-associative order-$81$ semifields outside the generalized twisted field family.
+For full polynomial multiplication $P_n$ over finite fields, Lempel and Winograd~\cite{LempelWinograd1977} and Brockett and Dobkin~\cite{BrockettDobkin1978} linked bilinear rank to linear codes via the Griesmer bound~\cite{Griesmer1960}, MacWilliams--Sloane bounds~\cite{MacWilliamsSloane1977}, and Grassl's tables~\cite{GrasslCodeTables}.
+Kaminski and Bshouty~\cite{KaminskiBshouty1989} then settled exact ranks for $n \le q + 2$, namely $P_2,\dots,P_4$ over $\F_2$ and $P_2,\dots,P_5$ over $\F_3$.
+
+On the upper-bound side, Toom~\cite{Toom1963}, Wagh and Morgera~\cite{WaghMorgera1983}, and Montgomery~\cite{Montgomery2005} developed division-free Karatsuba-like schemes ($P_5 \le 13, P_6 \le 17, P_7 \le 22$).
+Fan and Hasan~\cite{FanHasan2007}, Oseledets~\cite{Oseledets2008LAA,Oseledets2011}, and Cenk and \"Ozbudak~\cite{Cenk2009PhD,CenkOzbudak2010,CenkOzbudak2011,Cenk2018} tabulated full and partial products $\widehat{M}(n,\ell)$ (see also Pan's note~\cite{Pan2012}).
+In~\cite{Oseledets2008LAA}, Oseledets focused on symmetric $U = V$ schemes over $\F_2$, settling $P_2,\dots,P_5$ symmetrically without ruling out rank~$16$ for $P_6$, whereas Cenk and Hasan~\cite{CenkHasan2015} optimize total bit operations and gate depth rather than bilinear rank.
+Chudnovsky--Chudnovsky interpolation on algebraic curves yields upper bounds surveyed by Randriambololona~\cite{Randriambololona2012}, Rambaud~\cite{Rambaud2014,Rambaud2017PhD}, and Ballet et al.~\cite{BalletEtAl2020}.
+
+Exhaustive finite-field searches were pioneered by Barbulescu et al.~\cite{BarbulescuEtAl2012} and Covanov~\cite{Covanov2018PhD,Covanov2019}, settling up to $T_5 = 11$ and $C_5 = 10$ over $\F_2$.
+Kauers and Moosbauer~\cite{KauersMoosbauer2023} introduced flip graphs for tensor rank discovery.
+This line of work was extended to meta flip graphs~\cite{KauersWood2025} and structured matrix multiplication over $\F_2$ and $\F_3$ with rational lifting to $\mathbb{Z}$ and $\mathbb{Q}$~\cite{KhoruzhiiGelssPokutta2025}.
+Most directly adjacent to our lower-bound and formalization methods are Wang~\cite{Wang2026,Wang2026b}, whose orbit dynamic programming yields $\ftag{2}{P_6} \ge 16$, $P_7 \ge 19$, $T_6 \ge 13$, $T_7 = 18$, $C_7 = 13$ in~\cite{Wang2026}, alongside $\langle 3,3,3\rangle_2 \ge 21$ and $\rk_{\F_3}(\langle 2,3,3\rangle) = 15$ in~\cite{Wang2026b}.
+Complementing these bounds, several recent Lean~4 efforts formalize matrix and Boolean lower bounds: Rudich and Rousseau~\cite{RudichRousseau2026} certify $\langle 3,3,3\rangle_{\mathbb{Z}} \ge 22$, Tomar~\cite{Tomar2026} settles $\rk_{\F_2}(\langle 3,3,3\rangle) = 23$ over $\F_2$ and $\mathbb{Z}$, Tsyganov et al.~\cite{TsyganovEtAl2026} prove $\rk(\langle 3,2,m\rangle) > 24m/5$ and exact $\langle 3,2,5\rangle = 25$, and Morse~\cite{Morse2026} verifies unrestricted XOR--AND Boolean multiplicative complexity~$9$ for $\ftag{2}{P_4}$.
+For $4 \times 4$ matrices over $\F_2$, Fawzi et al.~\cite{FawziEtAl2022} discovered a rank-47 scheme via reinforcement learning.
+Concurrently in November~2026, \texttt{decomposition.ai}~\cite{DecompositionAI2026a,DecompositionAI2026b} posted explicit $\F_3[x]/(x^n)$ upper bounds of $13, 16, 19, 23, 27, 31$ for $T_6,\dots,T_{11}$, together with a $4n-13$ family for $9 \le n \le 24$.
+Section~\ref{sec:compendium} compares those preprints directly against our exact closures and lower-rank schemes for $T_{10}$ and $T_{11}$.
+
+% =============================================================================
+\section{Kernel-Certified Lower Bounds in Lean~4}\label{sec:p6-lean}
+% =============================================================================
+
+Every result in this section is formally verified in Lean~4~\cite{deMouraUllrich2021} directly against standalone tensor specifications (Table~\ref{tab:tiers}).
+Full module inventories and audit commands appear in Appendix~\ref{app:repro}.
+Table~\ref{tab:arch-summary} maps each Lean~4 kernel and hybrid solver chain onto the four-level subspace-cut hierarchy of Section~\ref{sec:subspace-ladder}.
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Reduction and proof architecture.} Mapping across all Tier-1 Lean~4 kernels, Tier-3 solver chains, and matrix/group-algebra proofs ($I_5, I_6$ denote monic irreducible quintics and sextics).}
+\label{tab:arch-summary}
+\scriptsize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.65cm}c>{\raggedright\arraybackslash}p{2.15cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.85cm}}
+\toprule
+\rowcolor{tblhdr} Problem & Dim & Symmetry & Cuts Used & Leaves / Cases & Tier \& Module \\
+\midrule
+$\ftag{2}{P_4} \ge 9$, $P_5 \ge 13$ & $4,5$ & Direct coding & 1D + $[8,4,4]_2$, $[12,5,5]_2$ & Algebraic & T1 \texttt{P4/P5Kernel} \\
+$\ftag{2}{P_6} = 17$ & $6\to 5$ & $S_3$ ($6$, $15$ orb.) & $I_5$, 52 2D, 792 $k=3$ & 518 $\mathbb{N}$ leaves & T1 \texttt{P6Kernel} \\
+$\ftag{3}{P_6} = 15$ & $6\to 5$ & $S_4$ ($24$, $23$ orb.) & $I_5(\F_3)$, 245 2D & 303 $\mathbb{N}$ leaves & T1 \texttt{F3P6Kernel} \\
+$\ftag{3}{P_7} \ge 17, P_9 \ge 22$ & $7,9\to 6$ & $S_4\times\{\pm 1\}$ ($30$ orb.) & 2D 3-irred, 3D 8-irred & 90 / 810 leaves + LP & T1 \texttt{F3P7P9Bounds} \\
+$\ftag{3}{P_{10}} \ge 25, P_{11} \ge 27$ & $10,11\to 6$ & $\mathrm{GL}_2$ / $S_4\times\{\pm 1\}$ ($27,30$) & 3D 9-irred + $a_{\mathrm{kill}}$ & $2{,}187$ / $7{,}290$ leaves & T1 \texttt{F3P10/P11Bounds} \\
+$\ftag{2}{M(5,6)}=12$, $T_6=14$ & $5\to 4$ & $\mathrm{Aut}_{16}$ ($16$, $1$) & 1D/2D + Jordan pencil & 6 identities & T1 \texttt{M56Kernel} \\
+$\ftag{2}{P_7} \ge 20$ & $7\to 5$ & $S_3$ ($6$, $13$ orb.) & $I_6$ ($\ge 12$), 392 rows & $2{,}342$ + 410 leaves & T1 \texttt{P7Kernel} \\
+$\langle 2,2,p\rangle_2$ ($p=2,3,4$) & $4\to 4$ & 9 Jordan pairs & 9-pair Kron.\ ($27p\le 8r$) & Algebraic & T1 \texttt{MatMulKernel} \\
+$\langle 2,2,2\rangle_3 = 7$ & $4\to 3$ & $10$ $\mathrm{GL}_2(\F_3)$ auts & rk-2 pigeonhole + rk-1 & 6 Farkas leaves & T1 \texttt{MatMulKernel} \\
+$\ftag{2}{M(6,7)}=16 \Rightarrow T_7=18$ & $6\to 5$ & $\mathrm{Aut}_{32}$ ($32$, $1$) & 372 subrec (1D--4D) & $404.2\mathrm{M}$ / $2.34\mathrm{M}$ & T1+T3 \texttt{M67Symmetry} \\
+$\ftag{2}{M(6,8)} \ge 16$ & $6\to 5$ & $32$ hyperplanes & 1D ($\Sigma = 182$), 2D ($\Sigma = 1{,}379$) & $108.1\mathrm{M}$ / $83{,}384$ & T3 \texttt{prove\_M68} \\
+$\ftag{2}{M(6,10)} = 17$ & $6\to 6$ & Borel ($16$ steps) & 651 2D, $1{,}395$ 3D, 295 4D & 44 $\mathbb{N}$ leaves & T3 \texttt{m610\_exact} \\
+$\ftag{3}{M(5,7\text{--}8)} = 12$ & $5\to 4$ & Borel ($18$ orb.) & 162 $2\mathrm{D}_{\mathrm{kron}}$, 720 3D & 17 UNSAT + $45.3\mathrm{M}$ lifts & T3 \texttt{f3\_m57\_exact} \\
+$\ftag{3}{M(6,7)} = 14 \Rightarrow T_7 = 16$ & $6\to 4$ & $\mathrm{Aut}_{243}$ ($1$), $\mathrm{Aut}_6$ ($18$) & 204 3D@9, 180 3D@10 & $139.2\mathrm{M} \to 0$ & T1+T3 \texttt{F3M67Symmetry} \\
+$\ftag{3}{C_6^-} = \F_9[y]/(y^3) = 14$ & $6\to 4$ & $A^\times$ ($648$), $H_{288}$ ($4$) & 19 3D@9, 4 Full-$G$ 3D & $71.3\mathrm{M} \to 2.83\mathrm{M}$ lifts & T1+T3 \texttt{F3Cneg6Symmetry} \\
+$\F_{729} \ge 14 \Rightarrow C_7,C_7^-\ge 15$ & $7\to 4$ & $G_{2184}$ ($9$ orb.) & 22 3D@9, 31.6k 3D@10 & $33.9\mathrm{M} \to 0$ & T1+T3 \texttt{F3F729Symmetry} \\
+$\ftag{3}{C_8^-}, C_{10}, C_{10}^-$ & $8,10\to 4$ & CRT + Matroid Union & Edmonds $+8$ / $+3$ $\F_9$ & $C_8^-\ge 17$, $19$, $20$ & T1+T3 \texttt{DirectSumMatroid} \\
+Div.\ alg.\ $+2d$, ord-8 $\F_3[G]$, $\F_2[V_4, S_3]$ & $3,\dots,11$ & Wedderburn / Jordan & $+2d$ ($d\ge 3$), $12(r-1)\ge 78$ & Zero search (61 thms) & T1 \texttt{DivisionDirectSum} \\
+$\ftag{2}{C_{10}} \ge 24$ & $10\to 4$ & $T_2$ ($+3$) + $J$-ladder & Lean $+3$ + 13 orb.\ 5D & $482{,}250$ lifts UNSAT & T1+T3 \texttt{DirectSumMatroid} \\
+$\F_3[S_3] = 12$ (exact) & $6\to 4$ & $J^2$-ladder ($5$ orb.) & $\dim J^2=2$, ternary completion $R=9$ & $5/5$ orb.\ UNSAT & T3 \texttt{f3\_s3\_exact} \\
+$\F_2[Q_8]=20, \F_2[D_4]=20$ & $8\to 5$ & $I^3$ ($148$ / $1$ orb.) & Lean $\ge 18,17$ + 5D completion / sym. & $Q_8$: $841\mathrm{k}$, $D_4$: $86\mathrm{k}$ UNSAT & T1+T3 \texttt{GroupAlgebraLadder} \\
+$\F_2[C_4\times C_2]\ge 20, \F_2[C_2^3]\ge 19$ & $8\to 5$ & $K_3$ ($1$ orb., $|\mathrm{Stab}|=8 / 384$) & 155 3D-SAT + sym.\ completion & $716$ / $0$ UNSAT & T3 \texttt{prove\_abelian\_ord8} \\
+$\F_{81}/\F_3 = 9$ (exact) & $4\to 4$ & $\F_{81}^\times \rtimes \mathrm{Gal}$ ($320$) & Orbit $u$-enum + ternary completion & $189{,}540$ codes UNSAT & T3 \texttt{f3\_f81\_exact} \\
+$\langle 2,3,4\rangle_2^{\mathrm{rk1}} \ge 18$ & $6\to 6$ & $\mathrm{GL}_2\times\mathrm{GL}_3$ & 3 row cuts ($2r \ge 36$) & Algebraic (kernel) & T1 \texttt{GroupAlgebraLadder} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{\texorpdfstring{Cascading $\mathbb{N}$-Farkas Elimination: $\rk_{\F_2}(P_6) = 17$ and $\rk_{\F_3}(P_6) = 15$}{Cascading N-Farkas Elimination: rk_F2(P6) = 17 and rk_F3(P6) = 15}}\label{sec:f2-p6}
+
+Rather than completing $(v,w)$ vectors over nearly one million candidate left-factor multisets, cascading orbit Farkas elimination refutes $P_6$ over both $\F_2$ and $\F_3$ using zero $v/w$ search.
+
+Consider first the six monic irreducible quintics over $\F_2$ as bitmasks in $\{32,\dots,63\}$:
+\[
+  I_5(\F_2) = \{37,\, 41,\, 47,\, 55,\, 59,\, 61\} \quad
+  \bigl(x^5+x^2+1,\;\dots,\;x^5+x^4+x^3+x^2+1\bigr).
+\]
+
+\begin{lemma}[Irreducible quintic activity bound]\label{lem:irred5}
+In any rank-$16$ scheme for $P_6$ over $\F_2$, every $f \in I_5(\F_2)$ satisfies $|S_f| \ge 10$.
+Analogously, in any rank-$14$ scheme for $P_6$ over $\F_3$, each of the $48$ monic irreducible quintics $f \in I_5(\F_3)$ satisfies $|S_f| \ge 11$.
+\end{lemma}
+
+\begin{proof}
+Over $\F_2$, multiplication by $f \in I_5(\F_2)$ is injective on $V_6$, so $|S_f| \ge 6$ and $b \mapsto (v_t \cdot b)_{t \in S_f}$ is injective on $V_6$.
+Because $\mathrm{proj}_f(f \cdot b) = 0$ in $\F_2[x]/(f) \cong \F_{32}$, the projected output vectors $\bar{w}_t = \mathrm{proj}_f(w_t) \in \F_2^5$ ($t \in S_f$) obey $\sum_{t \in S_f} (v_t \cdot b)\,\bar{w}_t = 0$.
+By rank--nullity, $\mathrm{Im} = \spanF\{\bar{w}_t : t \in S_f\}$ has $|\mathrm{Im}| \le 2^{|S_f|-6}$, so $K = \mathrm{Im}^\perp$ has $|K| \ge 2^{11-|S_f|}$.
+Every nonzero $\ell \in K$ yields a bilinear form $(a,b) \mapsto \ell(ab \bmod f)$ on $V_5 \times V_5$ computed solely by inactive terms $M_{\mathrm{in}}$ with $\ell \cdot \bar{w}_t = 1$, which has exact rank~$5$ because $\F_2[x]/(f)$ is a field.
+If $|S_f| = 6$, then $|M_{\mathrm{in}}| = 10$ gives a $[10,5,\ge 5]_2$ code, impossible by the Griesmer bound $5+3+2+1+1 = 12 > 10$.
+If instead $|S_f| \in \{7,8,9\}$, Plotkin double counting over $K$ forces $(10 - |M_{\mathrm{in}}|)|K| \le 10$, contradicting $(|S_f|,|M_{\mathrm{in}}|,|K|) \in \{(7,9,\ge 16),(8,8,\ge 8),(9,7,\ge 4)\}$.
+Over $\F_3$, the same projection modulo $f \in I_5(\F_3)$ ($\F_3[x]/(f) \cong \F_{243}$) gives $\sum_{t \in S_f} (u_t \cdot f)(v_t \cdot b)\,\bar{w}_t = 0$.
+Because each scalar $u_t \cdot f$ ($t \in S_f$) lies in $\F_3^\times$, the scaled evaluation $b \mapsto ((u_t \cdot f)(v_t \cdot b))_{t \in S_f}$ remains injective.
+Thus the ternary Singleton bound rules out $|S_f| = 6$ and the ternary Plotkin bound rules out $|S_f| \in \{7,8,9,10\}$, proving $|S_f| \ge 11$.
+\end{proof}
+
+\begin{theorem}[Ranks of $P_6$ over $\F_2$ and $\F_3$]\label{thm:p6-exact}
+Over $\F_2$ and $\F_3$, the bilinear ranks of $6$-term full polynomial multiplication are
+\[
+  \rk_{\F_2}(P_6) = 17, \qquad \rk_{\F_3}(P_6) = 15,
+\]
+together with kernel proofs of $\rk_{\F_2}(P_4) \ge 9$ and $\rk_{\F_2}(P_5) \ge 13$.
+\end{theorem}
+
+\begin{proof}[Kernel proof structure]
+For $\ftag{2}{P_6}$, we combine Lemma~\ref{lem:irred5}, the 63 single-slice ranks, 52 $S_3$-canonical 2D right-inverse witnesses ($A R = I_d$), and 792 $S_3$-canonical $k=3$ inverse witnesses~\eqref{eq:k3-cut}.
+Suppose a rank-$16$ scheme exists and choose an active functional $u_0$ in the first remaining $S_3$-orbit.
+Restricting to $\kerF(u_0)$ projects the remaining at most $15$ products onto active coset variables $x_j$ ($\sum x_j \le 15$).
+Once an orbit is proved infeasible ($m_u = 0$), every functional in its $S_3$-orbit is permanently deleted from the coset variables of all later orbits.
+As shown in Figure~\ref{fig:p6-cascade}, all 15 $S_3$-orbits collapse in $518$ exact $\mathbb{N}$-Farkas leaves~\eqref{eq:farkas-leaf} (with orbits 9--14 closing in a single leaf each).
+
+Over $\F_3$, the $364 = (3^6-1)/2$ projective functionals partition into $23$ orbits under $\mathrm{PGL}_2(\F_3) \cong S_4$.
+Combining the 48 quintic cuts of Lemma~\ref{lem:irred5} with 245 $S_4$-canonical 2D rank witnesses, cascading $S_4$-orbit elimination refutes all $23$ orbits in $303$ exact $\mathbb{N}$-Farkas leaves ($583$ B\&B nodes).
+Matching rank-$17$ and rank-$15$ schemes establish tightness.
+\end{proof}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/p6_lean_cascade.pdf}
+  \caption{\textbf{Cascading $S_3$-orbit Farkas elimination for $\rk_{\F_2}(P_6) = 17$.} \textbf{(A)}~Structural comparison against direct $(v,w)$ completion baseline and dual-comparator TCB audit. \textbf{(B)}~Leaf count across 15 orbits (518 $\mathbb{N}$-Farkas leaves total, without $(v,w)$ search; Appendix~\ref{app:repro}).}
+  \label{fig:p6-cascade}
+\end{figure}
+
+\subsection{\texorpdfstring{Higher-Degree Rank-6 Quotients over $\F_3$: $P_7, P_9, P_{10}, P_{11}$}{Higher-Degree Rank-6 Quotients over F3: P7, P9, P10, P11}}\label{sec:f3-pn-lean}
+
+For $n \ge 7$ over $\F_3$, enumerating all $(3^n-1)/2$ projective functionals directly is infeasible inside a proof-assistant kernel.
+We overcome this by combining generic $k$-irreducible subspace killing with $S_4$-invariant rank-6 quotients.
+
+\begin{theorem}[Higher-degree $\ftag{3}{P_n}$ lower bounds]\label{thm:f3-pn-lean}
+Over $\F_3$, full polynomial multiplication obeys
+\begin{equation*}
+\begin{aligned}
+  \rk_{\F_3}(P_7) &\ge 17, &
+  \rk_{\F_3}(P_9) &\ge 22, \\
+  \rk_{\F_3}(P_{10}) &\ge 25, &
+  \rk_{\F_3}(P_{11}) &\ge 27,
+\end{aligned}
+\end{equation*}
+narrowing $[16,19] \to [17,19]$, $[21,27] \to [22,27]$, $[24,31] \to [25,31]$, and $[26,35] \to [27,35]$, and cutting the maximum remaining gap across all \TotalCells{} cells from $9$ to $8$.
+\end{theorem}
+
+\begin{proof}[Kernel proof structure]
+Let $n \ge 6$ and suppose $P_n$ admits a rank-$r$ scheme over $\F_3$ with $r \le 3n - 5$ (the Singleton bound holds through $r \le 3n - 4$).
+Using Euclidean division, modular Hankel-rank bounds, RREF fiber-rank inequalities, and ternary Singleton/Plotkin bounds, we prove a universal activity threshold $|S_f| \ge s_{\mathrm{irred}}$ for every monic irreducible $f$ of degree $n-1$, giving $(n,r,s_{\mathrm{irred}}) = (7,16,13)$, $(9,21,17)$, $(10,24,19)$, and $(11,26,21)$.
+
+Next, suppose a projective functional $u \in \mathbb{P}(\F_3^n)$ annihilates a 2D plane $E$ containing $k = 3$ monic irreducibles of degree $n-1$, or a 3D subspace $E$ containing $k$ distinct monic irreducibles of degree $n-1$.
+Each remaining product active on $E$ hits exactly $3$ of the $4$ projective lines in $\mathbb{P}(E)$ (2D) or $9$ of the $13$ lines in $\mathbb{P}(E)$ (3D).
+If $m_u \ge 1$, then at most $r - 1$ products are active on $E$, while every non-irreducible line still satisfies $|S_a| \ge n$.
+Double counting over all $4$ (resp.\ $13$) projective lines gives $3(r-1) \ge \sum_{a \in \mathbb{P}(E)} |S_a| \ge k\, s_{\mathrm{irred}} + (4-k)n$ (2D) and $9(r-1) \ge k\, s_{\mathrm{irred}} + (13-k)n$ (3D), forcing $m_u = 0$ via the exact contradictions $3\cdot 13 + 1\cdot 7 = 46 > 3\cdot 15 = 45$ ($n=7$), $8\cdot 17 + 5\cdot 9 = 181 > 9\cdot 20 = 180$ ($n=9$), $9\cdot 19 + 4\cdot 10 = 211 > 9\cdot 23 = 207$ ($n=10$), and $9\cdot 21 + 4\cdot 11 = 233 > 9\cdot 25 = 225$ ($n=11$).
+Because the linear symmetry group ($\mathrm{PGL}_2(\F_3)\times\{\pm 1\}$ for odd $n$ and $\mathrm{GL}_2(\F_3)$ for even $n$, both of order~$48$ and inducing $\mathrm{PGL}_2(\F_3) \cong S_4$ on $\mathbb{P}(V_n^\vee)$) acts on $P_n$ by Lemma~\ref{lem:s3}, each witness kills an entire $S_4$-orbit of functionals.
+
+Finally, choosing a rank-6 $S_4$-invariant subspace $Q \subset \F_3^n$ factors exhaustion over $V_n^\vee / Q^\perp$ ($27$--$30$ canonical $S_4$-orbits lifted across $3^{n-6}$ fibers):
+\begin{itemize}[leftmargin=1.6em]
+  \item $P_7 \ge 17$: Four $S_4$-orbit 2D $3$-irred witnesses on $Q = \spanF(S_4(x+x^5))$ close in $90$ leaves. The $10$ surviving functionals fail $5$ unit-weight single-slice ($|S_a| \ge 7$) Farkas rows ($16 < 5 \cdot 7 = 35$), with each surviving functional active on at most one of the $5$ slices ($D = 1$).
+  \item $P_9 \ge 22$: Thirteen $S_4$-orbit 3D $8$-irred witnesses on $Q = \spanF(S_4(x^3+x^5))$ close in $810$ leaves. The $13$ survivors fail $5$ unit-weight single-slice ($|S_a| \ge 9$) Farkas rows ($21 < 5 \cdot 9 = 45$), again with $D = 1$.
+  \item $P_{10} \ge 25$: Twelve $S_4$-orbit 3D $9$-irred witnesses on $Q = \spanF(\{1,x^9\} \cup S_4(x^3-x))$ close in $2{,}187$ leaves, and all $8$ survivors vanish on $a_{\mathrm{kill}} = (0,0,1,0,1,0,1,0,0,0)$.
+  \item $P_{11} \ge 27$: Sixteen $S_4$-orbit 3D $9$-irred witnesses ($144$ degree-$10$ irreducibility proofs) on $Q = \spanF(S_4(x^5))$ close in $7{,}290$ leaves, and all $4$ evaluation survivors vanish on $a_{\mathrm{kill}} = (0,2,0,1,\allowbreak 0,0,0,0,0,0,0)$.\qedhere
+\end{itemize}
+\end{proof}
+
+\subsection{Jordan-Pencil and Structural Algebra Kernels}\label{sec:m56-t6}
+
+When a tensor has a rich automorphism group or a small Kronecker pencil core, algebraic subspace inequalities close exact ranks directly.
+
+\begin{theorem}[Jordan-pencil, matrix, and algebra bounds]\label{thm:m56-t6-exact}
+Inside the pure Lean~4 kernel, we certify new exact ranks and structural lower bounds:
+\begin{align*}
+  \rk_{\F_2}(M(5,6)) &= 12, &
+  \rk_{\F_2}(T_6) &= 14, \\
+  \rk_{\F_2}(\F_2[Q_8]) &\ge 18, &
+  \rk_{\F_2}(\F_2[D_4]) &\ge 17, \\
+  \rk_{\F_2}^{\mathrm{rk1}}(\langle 2,3,4\rangle) &\ge 18, &
+  \rk_{\F_3}(C_{11}),\, \rk_{\F_3}(C_{11}^-) &\ge 21,
+\end{align*}
+and provide first Lean~4 formalizations of the following previously established exact ranks and bounds:
+\begin{gather*}
+  \rk_{\F_2}(\langle 2,2,p\rangle) \ge \lceil 27p / 8 \rceil \;\;(p \ge 1), \\
+  \rk_{\F_2}(\langle 2,2,2\rangle) = \rk_{\F_3}(\langle 2,2,2\rangle) = 7, \\
+  \rk_{\F_2}(\langle 2,2,3\rangle) = 11, \qquad
+  \rk_{\F_2}(\langle 2,2,4\rangle) = 14, \\
+  \rk_{\F_2}(\F_2[V_4]) = 8, \qquad
+  \rk_{\F_2}(\F_2[S_3]) = 10, \\
+  \rk_{\F_3}(\F_{27}) = 6, \qquad
+  \rk_{\F_3}(\F_3[V_4]) = 4, \\
+  \rk_{\F_3}(\F_3[C_2^3]) = 8, \qquad
+  \rk_{\F_3}(\F_3[C_4\times C_2]) = 10, \\
+  \rk_{\F_3}(\F_3[C_8]) = \rk_{\F_3}(\F_3[D_4]) = \rk_{\F_3}(\F_3[Q_8]) = 11.
+\end{gather*}
+\end{theorem}
+
+\begin{proof}[Proof]
+We outline the exact pure-kernel derivations verified in Lean~4 (module cross-references in Table~\ref{tab:arch-summary} and Appendix~\ref{app:repro}).
+
+\emph{Cases $\ftag{2}{M(5,6)} = 12$ and $T_6 = 14$.}
+An explicit order-$16$ automorphism subgroup of $M(5,6)$ maps the active functional witnessing $(x^4, 1) \mapsto x^4$ to $e_4$, reducing any rank-$11$ scheme of $M(5,6)$ to a rank-$10$ scheme of $\mathrm{TH} = M(5,6)|_{a_4=0}$ ($4 \times 5 \times 6$).
+On $\mathrm{TH}$, the canonical $2 \times 5 \times 6$ Jordan pencil $(T(1), T(8))$ (acting on $V_5 \to V_6$) has $\rk(T(1)) = 5$, $\rk(T(8)) = 3$, and $\rk(T(1) + T(8)) = 5$.
+Analyzing the two-dimensional kernel $\kerF(T(8)) \subset V_5$ together with the left kernels on $V_6^\vee$ (of dimensions $3$ for $T(8)^T$ and $1$ each for $T(1)^T$ and $(T(1)+T(8))^T$) proves $\rk_{\F_2}(T(1), T(8)) \ge 8$, and four explicit strict matrix equivalences transport this bound to $\{a, 8, a \oplus 8\}$ for $a \in \{1,3,5,7\}$.
+Six $\mathbb{N}$-combinations of these 1D and 2D inequalities on $\mathrm{TH}$ eliminate all left functionals $u_t \in \{4,5,6,7\}$ and force $|S_4| = |S_{12}| = 4$ with disjoint index sets $S_{\{1,2,3\}}$, $S_4$, and $S_{12}$.
+Because $\imF(T(4)) \subseteq \spanF\{x^2,x^3,x^4,x^5\}$ and $\imF(T(12)) \subseteq \spanF\{x^2,x^3,x^4,x^5\}$ both have rank~$4$, slack-$0$ tightness forces $w_t[0] = w_t[1] = 0$ for every $t \in S_4 \cup S_{12}$.
+Hence $S_{\{1,2,3\}}$ alone computes the upper-left $2\times 2\times 2$ block $T_2$, giving $|S_{\{1,2,3\}}| \ge 3$ and the contradiction $3 + 4 + 4 \le 10$.
+Matching verified schemes and Lemma~\ref{lem:subst} conclude $\rk_{\F_2}(M(5,6)) = 12$ and $\rk_{\F_2}(T_6) = 14$.
+
+\emph{Cases $\langle 2,2,p\rangle_2$, $\langle 2,2,2\rangle_3$, and $\rk_{\F_2}^{\mathrm{rk1}}(\langle 2,3,4\rangle) \ge 18$.}
+For $\langle 2,2,p\rangle_2$, summing Kronecker pencil bounds over 9 Jordan pairs yields $27p \le 8r$.
+This bound is strictly weaker than Hopcroft--Kerr's classical $\lceil 7p/2\rceil$ bound~\cite{HopcroftKerr1971} for all $p \ge 5$, but yields a concise kernel proof closing $p \in \{2,3,4\}$ ($\langle 2,2,2\rangle_2 = 7$, $\langle 2,2,3\rangle_2 = 11$, $\langle 2,2,4\rangle_2 = 14$).
+Over $\F_3$, 10 explicit $\mathrm{GL}_2(\F_3)$ automorphisms, a rank-2 functional orbit pigeonhole bound ($16 \le 15$), and a 6-leaf rank-1 orbit Farkas tree formalize $\langle 2,2,2\rangle_3 = 7$.
+For $\langle 2,3,4\rangle_2$, consider the three 3-dimensional $A$-row subspaces corresponding to row~$1$, row~$2$, and their sum $R_1 + R_2$.
+Across each 3-dimensional $A$-row subspace, the induced mode-2 ($B$-) flattening has full rank~$12$ (matching the $12$ entries of $B \in \F_2^{3\times 4}$ recovered from the corresponding $A$-row and output-row pairs), forcing $\{v_t : t \in S_i\}$ to span $\F_2^{12}$ and hence $|S_i| \ge 12$.
+If every $A$-functional $u_t$ has $2\times 3$ matrix rank $\le 1$, then its rows vanish on row~$1$, vanish on row~$2$, or coincide, so $t$ misses at least one of $S_0, S_1, S_2$.
+Thus $2r \ge |S_0| + |S_1| + |S_2| \ge 36 \implies r \ge 18$.
+
+\emph{Order-$8$ non-abelian $\F_2[G]$ bounds and $\ftag{3}{C_{11}}, C_{11}^- \ge 21$.}
+Applying Proposition~\ref{prop:radical-ladder} to the 5-dimensional ideal $K = I^2 \subset I = \operatorname{rad}(\F_2[G])$ ($\F_2[G]/I^2 \cong \F_2^3$) yields a 3D complement $W$ with at most $r - 5$ remaining products.
+Every nonzero functional in $W^\vee$ activates exactly $4$ of the $7$ nonzero elements of $W$, so double counting gives $4(r-5) \ge \sum_{c \in (\F_2[G]/I^2)\setminus\{0\}} \min_{a \in c + I^2} \rk(L_a)$.
+For $Q_8$, all $4$ unit cosets have rank~$8$ and all $3$ non-unit cosets in $I \setminus I^2$ have minimum rank~$6$ (verified over all $32$ elements per coset), giving $4(r-5) \ge 4\cdot 8 + 3\cdot 6 = 50 \implies r \ge 18$.
+For $D_4$, the $4$ unit cosets have rank~$8$, one non-unit coset has minimum rank~$6$, and two non-unit cosets contain elements such as $1 + s$ for reflections $s \in D_4 \setminus I^2$ of rank~$4$, giving $4(r-5) \ge 4\cdot 8 + 6 + 2\cdot 4 = 46 \implies r \ge 17$.
+For $\ftag{3}{C_{11}}, C_{11}^- \ge 21$, Theorem~\ref{thm:matroid-union}(2) adds $+10$ unconditionally for each $\F_{243}$ block in $C_{11} \cong C_{11}^- \cong \F_3 \oplus \F_{243}^2$.
+
+\emph{Semisimple CRT/Wedderburn classifications and $\F_2[V_4]$.}
+Explicit isomorphisms over $\F_3$ decompose $\F_3[V_4] \cong \F_3^4$, $\F_3[C_2^3] \cong \F_3^8$, $\F_3[C_4\times C_2] \cong \F_3^4 \oplus \F_9^2$, $\F_3[C_8] \cong \F_3^2 \oplus \F_9^3$ (via $x^8-1 = (x-1)(x+1)(x^2+1)(x^2+x+2)(x^2+2x+2)$), and $\F_3[D_4] \cong \F_3[Q_8] \cong \F_3^4 \oplus M_2(\F_3)$.
+Repeated $+3$ and $+1$ drops from Theorem~\ref{thm:matroid-union} together with $\rk_{\F_3}(\langle 2,2,2\rangle)=7$ match explicit witnesses, and $\F_{27}/\F_3 = 6$ follows directly.
+Over $\F_2$, $\F_2[S_3] \cong T_2 \oplus M_2(\F_2)$ gives $3 + 7 = 10$ via Theorem~\ref{thm:matroid-union}.
+Finally, write $\F_2[V_4] \cong \F_2[x,y]/(x^2,y^2)$ with $x = 1+g$ and $y = 1+h$ for generators $g,h \in V_4$.
+Peeling the 1D socle $I^2 = \spanF\{xy\}$ drops one term.
+The three non-socle radical elements each force rank~$2$, while explicit $4\times 4$ conjugations map all $6$ unit-radical planes to the Jordan pencil of rank at least~$6$.
+This yields the exact Farkas bound $12(r-1) \ge 3\cdot 2 + 6\cdot(2\cdot 6) = 78 \implies r \ge 8$.
+\end{proof}
+
+\subsection{\texorpdfstring{Pure-Kernel Proof of $\rk_{\F_2}(P_7) \ge 20$ and the Rank-20 $W_0^\perp$ Barrier}{Pure-Kernel Proof of rk_F2(P7) >= 20 and the Rank-20 W0-perp Barrier}}\label{sec:p7}
+
+Over $\F_2$, the nine monic irreducible sextics as bitmasks in $\{64,\dots,127\}$ are
+\[
+  I_6 = \{67,\, 73,\, 87,\, 91,\, 97,\, 103,\, 109,\, 115,\, 117\} \subset V_7 \setminus \{0\}.
+\]
+Every $f \in I_6$ has constant term $1$, leading term $x^6$, and odd Hamming weight, so $f \cdot 63 = f \cdot 65 = 0$.
+Consequently, all nine irreducible sextics lie inside the 5-dimensional orthogonal complement of $W_0 = \{0, 63, 65, 126\}$:
+\[
+  W_0^\perp = \kerF(63) \cap \kerF(65) \cap \kerF(126) = \spanF\{6,\, 10,\, 18,\, 34,\, 67\} \subset V_7.
+\]
+
+\begin{lemma}[Sextic activity bound via Griesmer]\label{lem:sextic}
+In any rank-$r$ scheme for $P_7$ over $\F_2$ and every $f \in I_6$, if $r \le 19$ then $|S_f| \ge 12$, and if $r \le 20$ then $|S_f| \ge 11$.
+\end{lemma}
+
+\begin{proof}
+Because $\F_2[x]/(f) \cong \F_{64}$ is a field, every nonzero $\ell(ab \bmod f)$ has rank~$6$.
+Writing $|S_f| = 7 + \Delta$ ($\Delta \ge 0$), if $\Delta \ge 5$ then $|S_f| \ge 12$ already holds.
+For $0 \le \Delta \le 4$, the inactive products $M_{\mathrm{in}}$ form a binary linear code of length $r - 7 - \Delta$, dimension at least $6 - \Delta$, and minimum distance at least $6$.
+By the Griesmer bound~\cite{Griesmer1960}, $r \ge (7+\Delta) + \sum_{i=0}^{5-\Delta} \lceil 6/2^i \rceil$, which evaluates to $21$ for $\Delta \in \{0,1,2,3\}$ and $20$ for $\Delta = 4$, forcing $|S_f| \ge 11$ for $r \le 20$ and $|S_f| \ge 12$ for $r \le 19$.
+\end{proof}
+
+\begin{theorem}[Lower bound $\ftag{2}{P_7} \ge 20$]\label{thm:p7-lean}
+Over $\F_2$, the bilinear rank of $7$-term polynomial multiplication satisfies $\rk_{\F_2}(P_7) \ge 20$ (narrowing $[19,22]$ to $[20,22]$).
+\end{theorem}
+
+\begin{proof}[Proof structure]
+Restricting any rank-$19$ scheme of $P_7$ to $W_0^\perp$ yields a scheme of size $s = 19 - n_0 \le 19$ for the $5 \times 7 \times 13$ tensor $P_7|_{W_0^\perp}$, where $n_0 = \sum_{u \in W_0} m_u$.
+Inside the Lean~4 kernel, Stage~1 applies 392 linear cuts across the 31 nonzero vectors of $W_0^\perp$, combining 1D/2D ranks, Lemma~\ref{lem:sextic}, and $k$-slice image-intersection bounds.
+A box-bounded $\mathbb{N}$-Farkas branch-and-bound tree ($4{,}785$ nodes, $2{,}342$ Farkas leaves, and $51$ solution leaves across $70$ subboxes) proves $s \le 18$ infeasible ($n_0 = 0$) and reduces every valid $s = 19$ multiset modulo $S_3$ to $13$ canonical orbit representatives.
+Stage~2 then refutes all $13$ orbits via kernel-checked completion trees ($588$ nodes, $410$ dead leaves, $2{,}377$ linear-algebra pruning witnesses, max depth~$3$).
+Independently, two enumerators in distinct variable orders reproduce the exact unreduced list ($s \le 18 \implies 0$, $s = 19 \implies 915$ raw multisets), and independent completion solvers refute all $915$ cases without symmetry filtering (Appendix~\ref{app:repro}).
+\end{proof}
+
+Why does the same 5D projection not immediately yield $\rk_{\F_2}(P_7) \ge 21$?
+The next proposition identifies an exact geometric barrier on $W_0^\perp$ and rules out strengthening Lemma~\ref{lem:sextic} via 2D pencils alone.
+
+\begin{proposition}[Sharp rank-20 barrier on $W_0^\perp$ and 2D quotient-field pencil satisfiability]\label{prop:w0perp-barrier}
+For $P_7|_{W_0^\perp}$ coupled with Lemma~\ref{lem:sextic} at $r = 20$ ($|S_f| \ge 11$ for all $f \in I_6$; Figure~\ref{fig:solvers}b):
+\begin{enumerate}
+  \item Assuming $\rk_{\F_2}(P(4,7)) = 15$ (preprint~\cite{Wang2026}), every rank-$20$ scheme of $P_7$ obeys $n_0 = \sum_{u \in W_0} m_u \le 1$.
+  Indeed, restricting further to $\kerF(1) \cap W_0^\perp = \kerF(64) \cap W_0^\perp = x(x+1)V_4$ (bitmask~$16$ in the $5$-bit basis $\{6, 10, 18, 34, 67\}$) produces the $4 \times 7 \to 10$ rectangular product $P(4,7)$ of rank~$15$.
+  This forces at most $s - 15$ products to vanish on $x(x+1)V_4$.
+  At $s \le 18$, only $4$ raw 1D+2D multisets survive, and all $4$ fail $k=3$ cuts.
+  \item At $s = 20$ ($n_0 = 0$), $\rk_{\F_2}(P_7|_{W_0^\perp}) \le 20$: three distinct explicit rank-$20$ schemes of $P_7|_{W_0^\perp}$ satisfy~\eqref{eq:tensor-decomp} identically on all $35$ basis pairs and attain $\min_{f \in I_6} |S_f| = 11$.
+\end{enumerate}
+In addition, every one of the $651 = \binom{6}{2}_2$ 2D output-functional subspaces $K \subseteq \F_{64}^\vee$ of the quotient field $\F_{64} = \F_2[x]/(f)$ ($f \in I_6$, yielding $6\times 6\times 2$ pencils in four orbits of sizes $21, 63, 189, 378$ under $\F_{64}^\times \rtimes \mathrm{Gal}(\F_{64}/\F_2)$) is satisfiable at rank~$9$, ruling out strengthening Lemma~\ref{lem:sextic} from $|S_f| \ge 11$ to $\ge 12$ at $r = 20$ via 2D quotient-field pencils alone.
+\end{proposition}
+\begin{remark}[Diagnostic exhaustion on $W_0^\perp$ at $s = 19$ and 6D/7D LP probes]\label{rem:w0perp-diag}
+At $s = 19$ ($n_0 = 1$), exact completion refutes $43{,}195 / 43{,}215$ filtered candidates ($99.95\%$, $0$ SAT, $20$ ABORT).
+6D/7D LP/MILP probes using 1D--3D cuts stall at $\mathrm{LP} = 18.00\text{--}18.14$ and $\mathrm{MILP} = 19$, so proving $\rk_{\F_2}(P_7) \ge 21$ requires lifting higher-order image-intersection cuts to 6D or 7D.
+\end{remark}
+
+% =============================================================================
+\section{Exact Polynomial Closures and the 105-Cell Compendium}\label{sec:p7-m68}
+% =============================================================================
+
+Beyond the 12 standalone Lean~4 polynomial bounds of Section~\ref{sec:p6-lean}, pairing pure-Lean symmetry and CRT reductions with certified Farkas B\&B, dual-checked LRAT, and doubly independent completion solvers closes eight further exact polynomial cells and thirty-two cascading or tightened open bounds (accounting for all 52 newly certified or tightened cells in Figure~\ref{fig:overview}).
+Exact raw case counts, survivor counts, and dual-solver controls for every hybrid polynomial proof are consolidated in Table~\ref{tab:hybrid-certs}.
+
+\subsection{\texorpdfstring{Exact $\F_2$ Truncation and Cyclic Closures}{Exact F2 Truncation and Cyclic Closures}}\label{sec:m67}
+
+\begin{theorem}[$\F_2$ polynomial frontier closures and cascades]\label{thm:m67-exact}
+Over $\F_2$, certified search paired with Lemma~\ref{lem:subst} establishes the new bounds
+\begin{equation*}
+\begin{aligned}
+  \rk_{\F_2}(M(6,7)) &= 16, &
+  \rk_{\F_2}(M(6,10)) &= 17, \\
+  \rk_{\F_2}(M(6,8)) &\ge 16, &
+  \rk_{\F_2}(C_{10}) &\ge 24,
+\end{aligned}
+\end{equation*}
+and independently re-certifies the previously established exact rank $\rk_{\F_2}(T_7) = 18$ (upper bound~\cite{CenkOzbudak2011}, lower bound~\cite{Wang2026}) via $\rk_{\F_2}(M(6,7)) = 16$ and~\eqref{eq:tn-mn}.
+By Lemma~\ref{lem:subst}, output monotonicity, and $T_8 \cong C_8$, $\rk_{\F_2}(M(6,7)) = 16$ cascades immediately to nine further cells: $M(7,8\text{--}10) \ge 18$, $\rk_{\F_2}(T_8) = \rk_{\F_2}(C_8) \ge 20$, $M(8,9\text{--}11) \ge 20$, and $T_9 \ge 22$.
+\end{theorem}
+
+\begin{proof}[Proof structure]
+Each claim combines an algebraic reduction with exhaustive search certified by independent verifiers (full case counts and controls in Table~\ref{tab:hybrid-certs}):
+\begin{itemize}[leftmargin=1.6em]
+  \item \emph{$M(6,7) = 16 \Rightarrow T_7 = 18$ ($+9$ cascades):}
+  By Lemma~\ref{lem:subst}, a rank-$15$ scheme restricts on some $\kerF(u_0)$ ($u_0 \in \{32,\dots,63\}$) to size $s \le 14$.
+  An order-$32$ automorphism group collapses all $32$ hyperplanes to $\mathrm{TH} = M(6,7)|_{a_5=0}$.
+  Two independent enumerators and completion chains (operating either unfiltered across all $32$ hyperplanes or symmetrically on $\mathrm{TH}$ using $372$ dual recursive subspace bounds) refute every $s \in \{13,14\}$ candidate, while Lemma~\ref{lem:subst} implies $T_7 = 18$ and all nine cascades.
+
+  \item \emph{$M(6,10) = 17$:}
+  Working on the 63 left-factor multiplicities $m_u$ ($\sum m_u \le 16$) under the Borel symmetry group, bottom-up enumeration and dual completion certify all $651$ 2D, $1{,}395$ 3D, and $295$ 4D subspace bounds.
+  Over the resulting $446$ linear inequalities, cascading Borel-orbit $\mathbb{N}$-Farkas branching closes all $16$ orbit steps in $44$ Farkas leaves ($72$ nodes) without 6D $(v,w)$ search.
+
+  \item \emph{$M(6,8) \ge 16$:}
+  In the canonical basis $e_i(u_0) = x^i + (u_0)_i x^5$ ($0 \le i \le 4$), all 32 hyperplanes share identical 1D ranks ($\sum = 182$) and effective 2D bounds ($\sum = 1{,}379$, whereas raw 2D sums vary across $1{,}189\text{--}1{,}197$).
+  Two independent enumerators and completion pipelines doubly refute all $s=13$ ($125{,}440$ total) and $s=14$ ($108{,}070{,}912$ total, Table~\ref{tab:hybrid-certs}) candidates across all 32 hyperplanes.
+
+  \item \emph{$C_{10} \ge 24$:}
+  Theorem~\ref{thm:matroid-union}(3) splits $C_{10} \cong \F_{16}[y]/(y^2) \oplus T_2$ with $+3$ additivity, reducing $\rk_{\F_2}(C_{10}) \ge 24$ to $\rk_{\F_2}(\F_{16}[y]/(y^2)) \ge 21$.
+  Applying Proposition~\ref{prop:radical-ladder} via a $3+1$ ladder on the $4$-dimensional ideal $J = (y)$ first peels $3$ dimensions of $J$.
+  This yields a 5D complement $W_5 = W \oplus \spanF\{d y\}$ over a canonical 4D subspace $W \subset \F_{16}[y]/(y^2)$ ($15$ choices $d \in \F_{16}^\times$) at target rank $\le 17$.
+  A fourth substitution on $d y$ drops the target rank on $W$ to $\le 16$, and to $\le 15$ whenever $u_t(d y) = 0$ fails to remove all extra terms or a left functional repeats across the peeled coordinate.
+  Overall, all $4{,}096$ normalized linear maps collapse into $13$ isotopy orbits on $W$.
+  Lifting every surviving 4D code across all $15$ nonzero $d \in \F_{16}^\times$ leaves no valid 5D completion (Table~\ref{tab:hybrid-certs}).\qedhere
+\end{itemize}
+\end{proof}
+
+\paragraph{Zero-node pre-filter scaling}
+Evaluating a zero-node algebraic pre-filter (combining flattening, peeling, output-projection tightness, and row--column propagation) against direct backtracking on $M(6,7)$--$M(6,10)$ and $T_7$ reveals a sharp dependence on output width (Figure~\ref{fig:solvers}a, Table~\ref{tab:bottlenecks}).
+For wide partial products ($n_c > n_b + 1$, namely $M(6,8)$, $M(6,9)$, and $M(6,10)$), pre-filtering kills $97.66\%$--$99.92\%$ of candidates before branching and accelerates wide searches by $26$--$292\times$.
+On the narrow partial product $M(6,7)$, by contrast, pre-filtering eliminates only $41.46\%$ of candidates, so unfiltered completion search runs faster.
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Zero-node pre-filter scaling.} Comparison of zero-node algebraic pre-filtering against unfiltered direct search on 32 cores across $M(6,7\text{--}10)$ and $T_7$ ($5{,}000$-multiset samples for $M(6,9)$, $M(6,10)$, and $T_7$; full lists for $M(6,8)$ and $M(6,7)$ $\mathrm{TH}$; solver sources in Appendix~\ref{app:repro}).}
+\label{tab:bottlenecks}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{l>{\raggedright\arraybackslash}Xrrr>{\raggedright\arraybackslash}p{2.9cm}}
+\toprule
+\rowcolor{tblhdr} Cell & Instance & 0-node kill (surv.) & Pre-filter & Direct search (ABORT) & Status / Ratio \\
+\midrule
+$M(6,10)$, $s=15$ & $u_0=33$ (5k) & $4{,}980 / 5{,}000$ ($99.60\%$, $20$) & $0.059\,\mathrm{s}$ & $17.18\,\mathrm{s}$ & $292\times$ (Proved $=17$) \\
+$M(6,10)$, $s=15$ & $u_0=32$ (5k) & $4{,}984 / 5{,}000$ ($99.68\%$, $16$) & $0.079\,\mathrm{s}$ & $14.79\,\mathrm{s}$ ($16$) & $187\times$ (Proved $=17$) \\
+$M(6,9)$, $s=15$ & $u_0=32$ (5k) & $4{,}883 / 5{,}000$ ($97.66\%$, $117$) & $0.091\,\mathrm{s}$ & $2.38\,\mathrm{s}$ ($6$) & $26\times$ (Open $[16,17]$) \\
+$M(6,8)$, $s=14$ & all 32 ($108.1\mathrm{M}$) & $99.9228\%$ ($83{,}384$) & in $115.7\,\mathrm{s}$ (S2) & $25.04\,\mathrm{s}$ ($0$) & Proved $\ge 16$ \\
+$T_7$, $s=16$ & $u_0=64$ (5k) & $4{,}250 / 5{,}000$ ($85.00\%$, $750$) & $0.45\,\mathrm{s}$ & $1.40\,\mathrm{s}$ & $3.1\times$ (Proved $=18$) \\
+$M(6,7)$, $s=14$ & TH ($3.18\mathrm{M}$ 2D-filt.) & $41.46\%$ ($1.86\mathrm{M}$) & $15.68\,\mathrm{s}$ & $5.245\,\mathrm{s}$ ($0$) & Proved $=16$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/bottleneck_solvers.pdf}
+  \caption{\textbf{Pre-filter scaling law and the $P_7|_{W_0^\perp}$ rank-20 barrier.} \textbf{(A)}~Zero-node pre-filter kill rate as a function of output width excess $n_c - n_b$ across $T_7$ ($n_c = n_b = 6$) and partial products $M(6,7\text{--}10)$ ($n_c = 7,\dots,10$), marking the transition to the wide-tensor regime at $n_c - n_b \ge 2$ (Table~\ref{tab:bottlenecks}). \textbf{(B)}~$P_7 / W_0^\perp$ stage breakdown showing the Lean~4 kernel proof $P_7 \ge 20$, the exact rank-20 barrier on $W_0^\perp$, and 2D quotient-field pencil satisfiability.}
+  \label{fig:solvers}
+\end{figure}
+
+\subsection{\texorpdfstring{Exact $\F_3$ Polynomial Closures and Pure-Lean Cascades}{Exact F3 Polynomial Closures and Pure-Lean Cascades}}\label{sec:f3-m67}
+
+We first re-certify the finite field extension $\F_{81}/\F_3$ so that all subsequent direct-sum cascades over $\F_3$ remain strictly acyclic.
+
+\needspace{9\baselineskip}
+\begin{proposition}[Exact rank of $\F_{81}/\F_3$~\cite{LavrauwSheekey2022}]\label{prop:f81-exact9}
+Over $\F_3$, the degree-$4$ extension field $\F_{81} = \F_3[x]/(x^4 + x^2 + 2)$ has exact bilinear rank $\rk_{\F_3}(\F_{81}) = 9$, providing an independent computational re-certification of Lavrauw and Sheekey~\cite{LavrauwSheekey2022} and sharpening the unconditional bound $\ge 8$ of Theorem~\ref{thm:matroid-union}(2).
+\end{proposition}
+
+\begin{proof}
+Primitive-root multiplication and Frobenius generate a $320$-element isotopy group $\F_{81}^\times \rtimes \mathrm{Gal}(\F_{81}/\F_3)$ whose $189{,}540$ canonical rank-$8$ $U$-codes admit no completion, matching an explicit rank-$9$ scheme.
+\end{proof}
+
+\begin{theorem}[$\F_3$ polynomial frontier closures and cascades]\label{thm:f3-frontier}
+Over $\F_3$, the following new exact ranks and tightened lower bounds hold:
+\begin{gather*}
+  \rk_{\F_3}(M(5,7)) = \rk_{\F_3}(M(5,8)) = 12, \\
+  \rk_{\F_3}(M(6,7)) = 14, \qquad
+  \rk_{\F_3}(T_7) = 16, \\
+  \rk_{\F_3}(C_6^-) = \rk_{\F_3}(\F_9[y]/(y^3)) = 14, \\
+  \rk_{\F_3}(\F_{729}) \ge 14 \implies \rk_{\F_3}(C_7),\, \rk_{\F_3}(C_7^-) \ge 15, \\
+  \rk_{\F_3}(C_8^-) \ge 17, \qquad
+  \rk_{\F_3}(C_{10}) \ge 19, \qquad
+  \rk_{\F_3}(C_{10}^-) \ge 20.
+\end{gather*}
+Formal cascades from $M(6,7)=14$ and $T_7=16$ further establish 16 additional lower bounds: $M(6,8\text{--}10)\ge 14$, $M(7,8\text{--}11)\ge 16$, $T_8, M(8,9)\ge 18$, $T_9, C_9, C_9^-, M(9,10)\ge 20$, $T_{10}, M(10,11)\ge 22$, and $T_{11}\ge 24$.
+\end{theorem}
+
+\begin{proof}[Proof structure]
+Each proof combines a formal Lean~4 symmetry or CRT reduction with exact ternary search (full counts and controls in Table~\ref{tab:hybrid-certs}):
+\begin{itemize}[leftmargin=1.6em]
+  \item \emph{$M(5,7) = M(5,8) = 12$:}
+  Under the Borel group over $\F_3$, the $81 = 3^4$ normalized $u_4 = 1$ hyperplanes partition into $18$ orbits.
+  Orbits~$1\text{--}17$ are refuted at rank~$10$ over $720$ 3D UNSAT and $162$ 2D Kronecker cuts; Orbit~00 ($\mathrm{TH} = M(5,7)|_{a_4=0}$) has rank~$10$ ($48$ satisfiable $U$-codes), but none of its $45{,}349{,}632$ extensions lift to a rank-$11$ scheme for $M(5,7)$.
+  Output monotonicity gives $M(5,8)=12$.
+
+  \item \emph{$M(6,7) = 14 \Rightarrow T_7 = 16$ ($+16$ cascades):}
+  An order-$243$ unipotent subgroup collapses all $243 = 3^5$ Stage-1 hyperplanes into a single orbit $\mathrm{TH}$ ($5\times 6\times 7$), whose stabilizer $\mathrm{Aut}_6(\mathrm{TH})$ partitions Stage~2 into $18$ orbits ($4\times 6\times 7$ at target rank~$11$).
+  All $204$ 3D orbits are infeasible at rank~$9$ (forcing $m_u \in \{0,1\}$), all $180$ low-multiplicity 3D orbits are classified at rank~$10$ ($522{,}495$ codes), and 3D-compatibility filtering eliminates all $139{,}224{,}420$ raw 4D candidates with zero survivors.
+  Lemma~\ref{lem:subst} and truncation/isomorphism cascades establish $T_7=16$ and all 16 downstream bounds.
+
+  \item \emph{$C_6^- = \F_9[y]/(y^3) = 14$:}
+  The $648$ ring units collapse Stage~1 to the 5D hyperplane subtensor $H_5(C_6^-)$, and an order-$288$ subgroup $H$ partitions Stage~2 into $4$ orbits (sizes $72,1,4,4$).
+  All $19$ 3D $H$-orbits fail at rank~$9$; full-$G$ (order $46{,}656$) 3D-SAT filtering reduces $71{,}270{,}736$ raw 4D codes to $2{,}473$ canonical survivors, leaving only $8$ canonical 4D orbits ($64$ full) in Orbit~0.
+  All $2{,}834{,}352$ lifts to $H_5(C_6^-)$ fail at target rank~$12$ under two independent ternary completion solvers.
+
+  \item \emph{$\F_{729} \ge 14 \implies C_7, C_7^- \ge 15$:}
+  CRT splits $x^7 - 1 = (x-1)\Phi_7(x)$, dropping rank by~$1$ to $\F_{729}$, and $x \mapsto -x$ gives $C_7^- \cong C_7$.
+  Stage-1 ($364$ projective units) and Stage-2 ($|G| = 2{,}184$) collapse $\F_{729}@13$ to $9$ canonical 4D orbits, and all $22$ 3D orbits fail at rank~$9$.
+  3D-SAT filtering ($31{,}613$ canonical 3D codes) across all $33{,}928{,}992$ raw 4D codes, followed by 12 adaptive refinement rounds, isolates $97$ surviving 4D codes.
+  Direct 4D and projected 3D completion checks refute every survivor.
+
+  \item \emph{$C_8^- \ge 17$, $C_{10} \ge 19$, $C_{10}^- \ge 20$:}
+  Substituting Proposition~\ref{prop:f81-exact9} directly into Theorem~\ref{thm:matroid-union}(1) closes all three Gap-1 bounds without further search.\qedhere
+\end{itemize}
+\end{proof}
+
+\subsection{SAT/LRAT, Rank-Profile LP, and the Complete 105-Cell Ledger}\label{sec:compendium}
+
+Alongside the 12 standalone Lean~4 polynomial bounds of Section~\ref{sec:p6-lean} ($\ftag{2}{P_6}$, $T_6$, $P_7$, $M(5,6)$ and $\ftag{3}{P_6}$, $P_7$, $P_9$, $P_{10}$, $P_{11}$, $C_8$, $C_{11}$, $C_{11}^-$; plus classical $\ftag{2}{P_4}\ge 9$ and $P_5\ge 13$) and the 40 hybrid or cascading bounds (Sections~\ref{sec:m67}--\ref{sec:f3-m67}), 13 further bounds rest on exact auxiliary methods.
+Specifically, dual-checked SAT/LRAT proves direct closures ($\ftag{2}{C_6}=12$, $M(5,7)=M(5,8)=13$, $\ftag{3}{M(4,6)}=9$) and substitution-step closures ($\ftag{2}{M(6,9)}\ge 16$ via $32/32$ LRAT proofs, $\ftag{3}{M(5,6)}=11$, $T_6=13$), exact rational rank-profile LP establishes $\ftag{2}{M(7,11)}\ge 18$, and Grassl's code tables~\cite{GrasslCodeTables} yield $\ftag{2}{P_9}\ge 26$, $P_{10}\ge 29$, $P_{11}\ge 31$, $C_{11}\ge 28$, and $\ftag{3}{P_8}\ge 19$.
+The remaining 40 cells use published bounds (34, including $\ftag{2}{P_4}$ and $P_5$) or verified derivations from published values (6, including the $\ftag{2}{M(9,10)}$, $M(9,11)$, $M(10,11)$ cascades from~\cite{Wang2026}), completing all \TotalCells{} cells (Appendix~\ref{app:tables}, Tables~\ref{tab:all-f2}--\ref{tab:all-f3}).
+
+Across all \TotalCells{} cells, \ExactCells{} are exact ($25/49$ over $\F_2$, $28/56$ over $\F_3$), and \BelowPubCells{} of our schemes achieve strictly smaller rank than pre-November-2026 tables~\cite{FanHasan2007,Cenk2009PhD,CenkOzbudak2011,Cenk2018,Rambaud2017PhD,Covanov2019,BalletEtAl2020} ($12$ over $\F_2$, $17$ over $\F_3$).
+In concurrent November~2026 preprints, \texttt{decomposition.ai}~\cite{DecompositionAI2026a,DecompositionAI2026b} matched our $\F_3$ upper bounds on six cells ($T_6$--$T_9$, $C_9$, $C_9^-$: $13,16,19,23$; leaving $T_6 \in \{12,13\}$ open, whereas we prove exact $T_6=13$ and $T_7=16$) and gave $\rk_{\F_3}(T_{10})\le 27$ and $\rk_{\F_3}(T_{11})\le 31$.
+Even inclusive of~\cite{DecompositionAI2026a,DecompositionAI2026b}, $23$ of our schemes remain strictly below all prior upper bounds, including $\rk_{\F_3}(T_{10}) \le 26$ and $\rk_{\F_3}(T_{11}) \le 30$.
+In addition, for $\ftag{2}{T_{10}}$ (rank~$30$), Rambaud's WAIFI~2014 proceedings table~\cite{Rambaud2014} printed $30$ at $(1,10)$, but he retracted that placement in his thesis errata~\cite[Table~I.2.1, Remark~II.3.1]{Rambaud2017PhD}, reassigning it to $\F_4[x]/(x^5)$ and leaving $31$~\cite{CenkOzbudak2011} as the prior bound for $\ftag{2}{T_{10}}$.
+All 105 schemes pass exact tensor recomputation.
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Hybrid closure audit ledger.} Exact raw cases, survivor counts, independent verifiers, and positive controls for all hybrid polynomial closures in Section~\ref{sec:p7-m68} (exact executable paths in Appendix~\ref{app:repro}).}
+\label{tab:hybrid-certs}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{lrr@{\hspace{8pt}}>{\raggedright\arraybackslash}Xr@{\hspace{8pt}}>{\raggedright\arraybackslash}X}
+\toprule
+\rowcolor{tblhdr} Result & Raw Cases & Filtered / Lifts & Solver / Verifier Chain & Wall Time & Controls \& Audit \\
+\midrule
+$\ftag{2}{M(6,7)}=16$ & $404{,}180{,}480$ & $2{,}337{,}616$ & Dual binary completion (32 hyp) + Lean $\mathrm{TH}$ + indep.\ verifier & $2{,}228 + 2{,}975\,\mathrm{s}$ & 372 dual cuts; 3/3 pos.\ SAT \\
+$\ftag{2}{M(6,8)}\ge 16$ & $108{,}070{,}912$ & $83{,}384$ & Direct completion + pre-filter ($99.9228\%$) + indep.\ verifier & $25.0$ / $115.7\,\mathrm{s}$ & $3{,}377{,}216$/hyp dual; 32/32 pos. \\
+$\ftag{2}{M(6,10)}=17$ & $446$ rows & $44$ leaves & 6D Borel Farkas + $295$ dual 4D cuts & $86.8\,\mathrm{s}$ & 6 perturbation controls + rank-17 pos. \\
+$\ftag{2}{C_{10}}\ge 24$ & $4{,}096$ maps & $482{,}250$ & Lean $+3$ $T_2$ + 13-orb.\ $J$-ladder binary completion & $197.1\,\mathrm{s}$ & $1{,}530$ 5D@16 + $482\mathrm{k}$ 5D@17 UNSAT \\
+$\ftag{3}{M(5,7\text{--}8)}=12$ & $18$ orbits & $45{,}349{,}632$ & 17 dual LRAT / ternary completion + Orb~00 lift & $1.67\,\mathrm{s}$ (3D/Kron) & 720 3D + 162 Kron; Orb~00 r10 wit. \\
+$\ftag{3}{M(6,7)}=14$ & $139{,}224{,}420$ & $0$ surv. & Lean $\mathrm{Aut}_{243}$ + 18 orb.\ 3D-SAT@10 & $181.5\,\mathrm{s}$ & Clean-room C check (0 diff.); 18/18 orb. \\
+$\ftag{3}{C_6^-}=14$ & $71{,}270{,}736$ & $2{,}834{,}352$ & Lean $H_{288}$ + Full-$G$ 4D + 5D $H_5(C_6^-)@12$ & $47.9\,\mathrm{s}$ & 256/256 UNSAT (indep.\ ternary $0.04\,\mathrm{s}$); 72/72 pos.\ SAT \\
+$\F_{729}\ge 14$ & $33{,}928{,}992$ & $97 \to 0$ & Lean $G_{2184}$ + 12 rounds + 4D/3D close & $7{,}658.7 + 168.7\,\mathrm{s}$ & $31{,}613$ 3D codes; indep.\ ternary 7/7 rem.\ ($134.8\,\mathrm{s}$); 9/9 SAT \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =============================================================================
+\section{Group Algebras, Finite Fields, and Matrix Multiplication}\label{sec:generalizations}
+% =============================================================================
+
+Because Definition~\ref{def:scheme} models arbitrary rectangular 3-tensors $T \in \F_q^{n_a \times n_b \times n_c}$, the same algebraic peeling, symmetry orbit collapse, and exact LP/completion pipeline extends directly to finite group algebras, field extensions, and rectangular matrix multiplication.
+Across our 31 generalized bilinear tensor instances, we certify 21 exact ranks, 2 open group-algebra intervals of order~$8$, 5 strictly subsumed bounds on larger matrix formats, and 3 structural compositions (Figure~\ref{fig:generalized}, Table~\ref{tab:generalizations}).
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/generalized_groups_tensors.pdf}
+  \caption{\textbf{Generalized bilinear tensor atlas.} Combined overview across $31$ instances, polynomial cyclic families, and cited finite-field bounds: \textbf{(A)}~complete bilinear rank atlas of all 14 finite groups of order at most~$8$ over $\F_2$ and $\F_3$ ($24/28$ exact); \textbf{(B)}~small matrix multiplication tensors $\langle m,n,p\rangle_q$; and \textbf{(C)}~finite field extensions $\F_{q^d}/\F_q$ ($\F_4, \F_8, \F_9$ classical/polynomial; $\F_{16},\dots,\F_{81}$ certified here; $\F_{243}\le 11$~\cite{Rambaud2017PhD,BalletEtAl2020}, $\F_{729}\le 15$ via $C_7\le 16$).}
+  \label{fig:generalized}
+\end{figure}
+
+\subsection{\texorpdfstring{Group-Algebra Atlas ($|G| \le 8$) and the Radical-Ideal Ladder}{Group-Algebra Atlas (|G| <= 8) and the Radical-Ideal Ladder}}\label{sec:group-algebras}
+
+Applying Proposition~\ref{prop:radical-ladder} resolves all three small non-abelian group algebras over $\F_2$ and $\F_3$ to exact rank, and pairs with the Wedderburn--Artin and Jordan-pencil theorems of Section~\ref{sec:m56-t6} to classify every finite group algebra of order at most~$8$ over both fields.
+For $\F_2[D_4]$, $\F_2[C_4\times C_2]$, and $\F_2[C_2^3]$, the decisive reduction inside completion search is right-associativity symmetry breaking.
+
+\begin{lemma}[Soundness of right-associativity symmetry breaking]\label{lem:vs3-sym}
+Let $A$ be a finite-dimensional unital associative algebra over $\F_2$ with unit group $A^\times$, and let $L|_W$ be a left-restricted multiplication tensor for $W \subseteq A$.
+For every $r \in A^\times$, the isotopy $(I, R_r, R_{r^{-1}})$ arising from $a(br)r^{-1} = ab$ induces $(u_t, v_t, w_t) \mapsto (u_t, R_r^T v_t, R_{r^{-1}} w_t)$ on bilinear schemes of $L|_W$, leaving every left functional $u_t \in W^\vee$ fixed.
+In depth-first completion of a fixed left-factor multiset $U$:
+\begin{enumerate}
+  \item at depth $d$, let $\mathcal{A}_d$ be the set of already-assigned product indices ($|\mathcal{A}_d| = d$), and let $G_d \subseteq A^\times$ be the pointwise stabilizer of $\{(v_t, w_t)\}_{t \in \mathcal{A}_d}$;
+  \item if $|G_d| > 1$ and the next branch selects a multiplicity-$1$ functional $u_t$, pruning non-minimal $(v_t, w_t)$ pairs in their $G_d$-orbit preserves completeness provided no fixed-input propagation is active and all subspace-rank and linear-dependency pruning rules remain $G_d$-invariant;
+  \item once $|G_d| = 1$ or symmetry pruning is disabled before branching on repeated-$u$ classes, standard complete search preserves completeness.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We prove by induction on depth~$d$ the invariant that if any valid completion agrees with the partial assignment on $\mathcal{A}_d$, then some completion explored in the current subtree agrees with it.
+At depth~$0$ ($\mathcal{A}_0 = \emptyset$), $G_0 = A^\times$ fixes $U$ and acts on valid completions $(v,w)$ by $(v_t,w_t) \mapsto (R_r^T v_t, R_{r^{-1}} w_t)$.
+Suppose a valid completion $(v^*, w^*)$ agrees with all assignments on $\mathcal{A}_d$.
+Because $R_g^T$ and $R_{g^{-1}}$ are invertible $\F_2$-linear automorphisms of $A^\vee$ and $A$ for every $g \in A^\times$, they preserve all linear ranks, kernel spans, flattenings, and zero-slice conditions of the residual tensor.
+If $|G_d| > 1$ and a multiplicity-$1$ term $t$ is chosen under $G_d$-invariant pruning rules without fixed-input constraint propagation, pick $g \in G_d$ mapping $(v_t^*, w_t^*)$ to the lexicographically minimal pair in its $G_d$-orbit.
+Since $g \in G_d$ fixes all previously assigned pairs on $\mathcal{A}_d$, the transformed valid completion $g \cdot (v^*, w^*)$ lies in the canonical child branch at depth~$d+1$ and satisfies the exact same subspace-rank, flattening, kernel-span, and zero-slice pruning conditions.
+Once $|G_d| = 1$ or symmetry pruning is permanently disabled, completeness reduces to that of exhaustive search on the remaining coordinates.
+\end{proof}
+
+\begin{remark}\label{rem:vs3-sym-impl}
+In our symmetry-breaking completion implementation (Appendix~\ref{app:repro}), fixed-input constraint propagation is disabled globally whenever orbit symmetry breaking is enabled (a stricter guard than disabling it only while $|G_d| > 1$).
+Branching stays on multiplicity-$1$ terms while $|G_d| > 1$; once $|G_d| = 1$ or only repeated-$u$ groups remain, orbit pruning disables permanently and standard depth-first search canonicalizes within each equal-$u$ block.
+\end{remark}
+
+\begin{theorem}[Exact ranks of {$\F_3[S_3]$}, {$\F_2[Q_8]$}, and {$\F_2[D_4]$}]\label{thm:group-algebras}
+The bilinear ranks of the smallest non-abelian finite group algebras over $\F_2$ and $\F_3$ are
+\[
+  \rk_{\F_3}(\F_3[S_3]) = 12, \qquad
+  \rk_{\F_2}(\F_2[Q_8]) = 20, \qquad
+  \rk_{\F_2}(\F_2[D_4]) = 20.
+\]
+\end{theorem}
+
+\begin{proof}[Proof structure]
+Each lower bound instantiates Proposition~\ref{prop:radical-ladder} and matches an explicit verified scheme (verification parameters in Table~\ref{tab:generalizations} and Appendix~\ref{app:repro}):
+\begin{itemize}[leftmargin=1.6em]
+  \item \emph{$\F_3[S_3] = 12$:}
+  Taking $K = J^2$ ($\dim J = 4$, $\dim J^2 = 2$, $J^3 = 0$) drops $d = 2$ to $729$ normalized 4D complements $W \subseteq \F_3[S_3]$.
+  Automorphisms ($\mathrm{Aut}(S_3)$ of order~$6$), unit conjugations, and left/right unit shifts collapse all $729$ spaces into $5$ orbits of sizes $[162, 162, 162, 162, 81]$, none admitting a rank-$9$ completion, giving $\rk_{\F_3}(\F_3[S_3]) \ge 2 + 10 = 12$.
+
+  \item \emph{$\F_2[Q_8] = 20$:}
+  Let $I = \operatorname{rad}(\F_2[G])$ denote the augmentation ideal ($G \in \{Q_8, D_4\}$).
+  First, $K = I^2$ ($\dim I^2 = 5$) collapses all $1{,}024$ 3D complements into $10$ orbits (all infeasible at rank~$13$, proving $\ge 19$).
+  Stopping earlier at $K = I^3$ ($\dim I^3 = 3$) drops $d = 3$: writing each 4D intermediate subspace as $W_3 \oplus \spanF\{z\}$ for a 3D complement $W_3$ of $I^2$ and $z \in I^2 \setminus I^3$, all $24{,}576$ normalized pairs collapse into $148$ isotopy orbits.
+  Successive $3\mathrm{D}@14 \to 4\mathrm{D}@15 \to 5\mathrm{D}@16$ lifting refutes every candidate $U$-code at target rank~$16$.
+
+  \item \emph{$\F_2[D_4] = 20$:}
+  Stopping at $K = I^3$ ($d = 3$), the full $512$-element algebra automorphism group $\mathrm{Aut}_{\mathrm{alg}}(\F_2[D_4])$ together with $128$ left-units collapses all $4{,}096$ normalized 5D complements into a single canonical orbit $W_5^*$: because $W_5^*$ contains $16$ units allowing re-normalization $u^{-1}\phi(W_5^*) \ni 1$, orbit--stabilizer inside $A^\times \rtimes \mathrm{Aut}_{\mathrm{alg}}(\F_2[D_4])$ yields $|\operatorname{Stab}(W_5^*)| = 2$ and $512 \times 16 / 2 = 4{,}096$.
+  All $155$ 3D subspaces of $W_5^*$ partition into $35$ orbits solved by 3D completion; exact rational 4D Farkas branching ($31$ B\&B nodes, zero integrality gap) followed by 3D-SAT filtering isolates the surviving $R=16$ $U$-codes, all refuted via Lemma~\ref{lem:vs3-sym}.\qedhere
+\end{itemize}
+\end{proof}
+
+\begin{theorem}[Bilinear rank atlas for finite group algebras of order at most~$8$]\label{thm:ord8-atlas}
+Across all $14$ finite groups of order at most~$8$ ($28$ group-algebra instances over $\F_2$ and $\F_3$; Figure~\ref{fig:generalized}A), $24/28$ ranks are exact:
+\begin{itemize}[leftmargin=1.6em]
+  \item \emph{Over $\F_3$ ($13/14$ exact):} $C_1=1$, $C_2=2$, $C_3=5$, $C_4=5$, $V_4=4$, $C_5=10$, $C_6=10$, $S_3=12$, $C_7 \in [15,16]$ (via $\F_{729} \ge 14$), and all five order-$8$ groups exact in Lean~4: $C_2^3=8$, $C_4\times C_2=10$, and $C_8=D_4=Q_8=11$.
+  \item \emph{Over $\F_2$ ($11/14$ exact):} all nine groups of order at most~$7$ are exact ($C_1=1$, $C_2=3$, $C_3=4$, $C_4=8$, $V_4=8$, $C_5=10$, $C_6=12$, $S_3=10$, $C_7=13$), both non-abelian order-$8$ groups are exact ($Q_8 = D_4 = 20$), and the three modular abelian order-$8$ groups satisfy
+  \[
+    \rk_{\F_2}(\F_2[C_8]) \in [20, 22], \qquad
+    \rk_{\F_2}(\F_2[C_4 \times C_2]) \in [20, 21], \qquad
+    \rk_{\F_2}(\F_2[C_2^3]) \in [19, 21].
+  \]
+\end{itemize}
+\end{theorem}
+
+\begin{proof}[Proof structure for the abelian order-8 $\F_2$ bounds]
+The Lean~4 exact ranks ($V_4, S_3$ over $\F_2$ and $V_4, C_2^3, C_4\times C_2, C_8, D_4, Q_8$ over $\F_3$) follow from Theorem~\ref{thm:m56-t6-exact}, cyclic groups reside in Appendix~\ref{app:tables}, and $S_3, Q_8, D_4$ are settled in Theorem~\ref{thm:group-algebras}.
+For the remaining two modular abelian order-8 algebras over $\F_2$, Proposition~\ref{prop:radical-ladder} with a 3D ideal $K_3$ ($d=3$) collapses all $4{,}096$ normalized 5D complements into a single canonical orbit $V_5$:
+\begin{itemize}[leftmargin=1.6em]
+  \item \emph{$\F_2[C_4 \times C_2] \in [20, 21]$:} With $K_3 = I^3$, $|\mathrm{Aut}_{\mathrm{alg}}| = 2{,}048$ and $16$ units in $V_5$ yield a single orbit with full Schreier stabilizer $|\operatorname{Stab}(V_5)| = 8$ ($2{,}048 \times 16 / 8 = 4{,}096$). Across its $21$ 3D orbits ($155$ subspaces, conservatively retaining all $227$ aborted 3D queries as satisfiable), exact rational Farkas cuts leave $3{,}991$ raw codes collapsing to $716$ $\operatorname{Stab}(V_5)$-canonical $R_5 = 16$ codes. Refuting all $716$ via Lemma~\ref{lem:vs3-sym} gives $\rk \ge 3 + 17 = 20$.
+  \item \emph{$\F_2[C_2^3] \in [19, 21]$:} Identifying $\F_2[C_2^3] \cong \F_2[x,y,z]/\allowbreak(x^2,y^2,z^2)$ and taking $K_3 = zI = \spanF\{xz, yz, xyz\}$ collapses all $4{,}096$ complements into one canonical orbit $V_5 = \spanF\{1,x,\allowbreak y,z,xy\}$ with $|\operatorname{Stab}(V_5)| = 384$. Across its $9$ 3D orbits ($19$ aborted 3D queries conservatively retained), 3D cuts and exact rational Farkas bounds eliminate every $R_5 = 15$ code, proving $\rk \ge 3 + 16 = 19$. An explicit verified rank-$16$ scheme on $V_5$ ($5 \times 8 \times 8$) also shows $\rk_{\F_2}(V_5) = 16$, marking the exact limit of the 3-step $K_3$ ladder.
+\end{itemize}
+This reveals an order-$8$ contrast over $\F_2$ (Figure~\ref{fig:generalized}A): whereas all five order-$8$ group algebras over $\F_3$ are semisimple with ranks $8$--$11$, over $\F_2$ all five are modular and the non-abelian ranks ($20$) sit strictly below our best known schemes for the three abelian algebras ($\le 21, 22$).
+\end{proof}
+
+\subsection{Finite Fields and Rectangular Matrix Multiplication}\label{sec:general-tensors}
+
+The subspace-cut hierarchy and isotopy reductions extend directly to arbitrary 3-tensors, pairing the Kronecker pencil bound of Ja'Ja'~\cite{JaJa1979} and exact MacWilliams and projective Farkas LPs with 3D completion (Appendix~\ref{app:repro}).
+
+\begin{theorem}[Finite fields and small matrix-multiplication bounds]\label{thm:general-tensors}
+Alongside Proposition~\ref{prop:f81-exact9} ($\rk_{\F_3}(\F_{81}) = 9$~\cite{LavrauwSheekey2022}), Theorem~\ref{thm:m56-t6-exact}, and Theorem~\ref{thm:f3-frontier} ($\rk_{\F_3}(\F_9[y]/(y^3)) = 14$), isotopy reductions, exact Farkas LPs, and completion solvers verify the classical exact ranks
+\begin{gather*}
+  \rk_{\F_2}(\langle 2,3,3\rangle) = 15, \qquad
+  \rk_{\F_3}(\langle 2,2,3\rangle) = 11, \\
+  \rk_{\F_2}(\F_{16}) = 9, \qquad
+  \rk_{\F_2}(\F_{32}) = 13,
+\end{gather*}
+the open extension intervals $\rk_{\F_3}(\F_{243}) \in [10,11]$ (upper bound~\cite{Rambaud2017PhD,BalletEtAl2020}, consistent with $C_{11} \le 23$) and $\rk_{\F_3}(\F_{729}) \in [14,15]$ (from $\F_3[C_7] \cong \F_3 \oplus \F_{729}$ and $C_7 \le 16$), and verified upper bounds $\rk_{\F_3}(\langle 2,3,3\rangle) \le 15$, $\rk_{\F_2}(\langle 2,3,4\rangle) \le 20$, $\rk_{\F_3}(\langle 3,3,3\rangle) \le 23$~\cite{Laderman1976}, and $\rk_{\F_2}(\langle 4,4,4\rangle) \le 47$~\cite{FawziEtAl2022} (plus three composition schemes in Table~\ref{tab:generalizations}).
+Self-contained reference bounds on those five larger matrix formats, strictly subsumed by prior literature~\cite{AlderStrassen1981,Blaeser2003,TsyganovEtAl2026,Wang2026b,Tomar2026}, appear separately at the bottom of Table~\ref{tab:generalizations}.
+\end{theorem}
+
+\begin{proof}[Proof structure]
+Proposition~\ref{prop:f81-exact9} settles $\rk_{\F_3}(\F_{81}) = 9$, while Theorem~\ref{thm:m56-t6-exact} establishes the rank-$1$ restriction $\rk_{\F_2}^{\mathrm{rk1}}(\langle 2,3,4\rangle) \ge 18$.
+For $\langle 2,3,3\rangle_2 = 15$ (matching~\cite{Alekseyev1985,HopcroftKerr1971}), both $\mathrm{GL}_2 \times \mathrm{GL}_3$ orbits close by 3D completion.
+Both $\F_{16}/\F_2 = 9$ and $\F_{32}/\F_2 = 13$ close via MacWilliams bounds and $u$-enumeration plus completion, while $\langle 2,2,3\rangle_3 = 11$ closes via exact Farkas LP ($48/5$) and completion.
+
+For the self-contained bottom block of Table~\ref{tab:generalizations}, consider $\langle 2,3,3\rangle_3$ first.
+Under $\mathrm{GL}_2(\F_3) \times \mathrm{GL}_3(\F_3)$, all $11{,}011$ 2D planes partition into $7$ orbits of sizes $13$, $52$, $234$, $416$, $936$, $3{,}744$, and $5{,}616$.
+Orbit~$0$ cannot span $(\F_3^6)^\vee$, and Orbits~1 and~4 close algebraically ($\ge 12$).
+Orbits~2, 3, and~6 yield exact Farkas bounds $440/39$, $45/4$, and $100/9$ plus $110{,}473$ infeasible 3D codes, while Orbit~5 prunes to $133$ infeasible $R=11$ codes (giving $14$, one below Wang's~$15$~\cite{Wang2026b}).
+On $\langle 2,3,4\rangle_2$, $\mathrm{GL}_2(\F_2)\times\mathrm{GL}_3(\F_2)$ partitions the $63$ functionals into $21$ rank-1 (Orbit~A) and $42$ rank-2 (Orbit~B) vectors.
+Orbit~B yields $T^{(B)}_5$ with exact Farkas bound $8{,}650{,}788/524{,}291 > 16 \implies r \ge 18$, subsumed by~\cite{TsyganovEtAl2026}.
+On $\langle 3,3,3\rangle_3$, $\mathrm{GL}_3(\F_3)\times\mathrm{GL}_3(\F_3)$ gives MacWilliams $\ge 14 \implies r \ge 15$ on rank-2/3 functionals and $13$ row-cuts on rank-1 functionals ($15$, subsumed by Bl\"aser~\cite{Blaeser2003} $\ge 19$).
+Similarly, MacWilliams yields $16$ for $\langle 3,3,3\rangle_2$ (Tomar~\cite{Tomar2026} $= 23$, Wang~\cite{Wang2026b} $\ge 21$) and $28$ for $\langle 4,4,4\rangle_2$ (Bl\"aser~\cite{Blaeser2003} $\ge 44$).
+Finally, explicit schemes verify $\langle 2,2,2\rangle_2^{\oplus 2}$ ($14$), $\F_9 \otimes T_3$ ($15$), and $\langle 2,2,2\rangle_2^{\otimes 2}$ ($49$).
+\end{proof}
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Generalized bilinear tensor bounds.} Matrix-multiplication, finite-field, quotient, and group-algebra rank bounds across $28$ individual tensors plus $3$ structural compositions in Section~\ref{sec:general-tensors} (artifact paths in Appendix~\ref{app:repro}). \textbf{Bold LB} marks new mathematical lower bounds proved in this work; plain LB marks previously established ranks (including first Lean~4 formalizations and re-certifications); Sch gives our verified scheme rank (matching prior literature bounds in the strictly subsumed bottom block).}
+\label{tab:generalizations}
+\scriptsize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{lcccc>{\raggedright\arraybackslash}Xl}
+\toprule
+\rowcolor{tblhdr} Target Tensor & Field & Dims & LB & Sch & Proof / Lower-Bound Method & Status \\
+\midrule
+$\langle 2,2,2\rangle_2$ & $\F_2$ & $4\times 4\times 4$ & 7 & 7 & Lean~4 \texttt{MatMulKernel} + Farkas LP ($27/4$) + binary completion & Exact (T1; class.~\cite{Strassen1969,Winograd1971}) \\
+$\langle 2,2,2\rangle_3$ & $\F_3$ & $4\times 4\times 4$ & 7 & 7 & Lean~4 \texttt{MatMulKernel} + Farkas LP ($32/5$) + ternary completion & Exact (T1; class.) \\
+$\langle 2,2,3\rangle_2$ & $\F_2$ & $4\times 6\times 6$ & 11 & 11 & Lean~4 \texttt{MatMulKernel} + Farkas LP ($81/8$) + binary completion & Exact (T1; class.~\cite{HopcroftKerr1971}) \\
+$\langle 2,2,3\rangle_3$ & $\F_3$ & $4\times 6\times 6$ & 11 & 11 & Ternary completion UNSAT + Farkas LP ($48/5$) & Exact (T2/T3; class.~\cite{HopcroftKerr1971}) \\
+$\langle 2,2,4\rangle_2$ & $\F_2$ & $4\times 8\times 8$ & 14 & 14 & Lean~4 \texttt{MatMulKernel} + sharp Farkas LP ($27/2$) & Exact (T1/T2; class.~\cite{HopcroftKerr1971}) \\
+$\langle 2,3,3\rangle_2$ & $\F_2$ & $6\times 9\times 6$ & 15 & 15 & 2 $\mathrm{GL}_2 \times \mathrm{GL}_3$ orbits + binary completion UNSAT & Exact (T3; class.~\cite{Alekseyev1985}) \\
+$\F_{16}/\F_2$ & $\F_2$ & $4\times 4\times 4$ & 9 & 9 & Binary completion UNSAT + MacWilliams ($8$) & Exact (T2/T3; class.) \\
+$\F_{27}/\F_3$ & $\F_3$ & $3\times 3\times 3$ & 6 & 6 & Lean~4 \texttt{DivisionDirectSum} ($[5,3,3]_3$ + witness) & Exact (T1; class.) \\
+$\F_{81}/\F_3$ & $\F_3$ & $4\times 4\times 4$ & 9 & 9 & 320-elem $\F_{81}^\times\rtimes\mathrm{Gal}(\F_{81}/\F_3)$ + ternary compl.\ ($189{,}540$; Lean $\ge 8$) & Exact (T3;~\cite{LavrauwSheekey2022}) \\
+$\F_{32}/\F_2$ & $\F_2$ & $5\times 5\times 5$ & 13 & 13 & Binary completion UNSAT + MacWilliams ($12$) & Exact (T2/T3; class.) \\
+$\F_3[V_4]$ & $\F_3$ & $4\times 4\times 4$ & 4 & 4 & Lean~4 \texttt{DivisionDirectSum} ($\cong \F_3^4$, zero search) & Exact (T1; class.) \\
+$\F_2[V_4]$ & $\F_2$ & $4\times 4\times 4$ & 8 & 8 & Lean~4 \texttt{DivisionDirectSum} ($I^2$ peel + 6 Jordan, $12(r-1)\ge 78$) & Exact (T1; class.~\cite{Blaeser2005}) \\
+$\F_2[S_3]$ & $\F_2$ & $6\times 6\times 6$ & 10 & 10 & Lean~4 \texttt{DivisionDirectSum} ($\cong T_2 \oplus M_2(\F_2)$, $+3$ + $7$) & Exact (T1; class.) \\
+$\F_3[S_3]$ & $\F_3$ & $6\times 6\times 6$ & \textbf{12} & 12 & $J^2$ Radical-Ideal Ladder ($5$ orb., all ternary $R=9$ UNSAT) & Exact (T3) \\
+$\F_9[y]/(y^3)$ & $\F_3$ & $6\times 6\times 6$ & \textbf{14} & 14 & Lean~4 \texttt{F3Cneg6Symmetry} + 4D + 5D lift ($\cong \ftag{3}{C_6^-}$) & Exact (T1+T3) \\
+$\F_3[C_2^3]$ & $\F_3$ & $8\times 8\times 8$ & 8 & 8 & Lean~4 \texttt{DivisionDirectSum} ($\cong \F_3^8$, zero search) & Exact (T1; class.) \\
+$\F_3[C_4\times C_2]$ & $\F_3$ & $8\times 8\times 8$ & 10 & 10 & Lean~4 \texttt{DivisionDirectSum} ($\cong \F_3^4 \oplus \F_9^2$, $+3$ drops) & Exact (T1; class.) \\
+$\F_3[D_4]$ & $\F_3$ & $8\times 8\times 8$ & 11 & 11 & Lean~4 \texttt{DivisionDirectSum} ($\cong \F_3^4 \oplus M_2(\F_3)$, $4+7$) & Exact (T1; class.) \\
+$\F_3[Q_8]$ & $\F_3$ & $8\times 8\times 8$ & 11 & 11 & Lean~4 \texttt{DivisionDirectSum} ($\cong \F_3^4 \oplus M_2(\F_3)$, $4+7$) & Exact (T1; class.) \\
+$\F_2[Q_8]$ & $\F_2$ & $8\times 8\times 8$ & \textbf{20} & 20 & $I^3$ Ladder ($148$ orb.): $840{,}576$ 5D compl.@16 UNSAT & Exact (T1+T3) \\
+$\F_2[D_4]$ & $\F_2$ & $8\times 8\times 8$ & \textbf{20} & 20 & $I^3$ Ladder + $\mathrm{Aut}_{\mathrm{alg}}(512)$ ($1$ 5D orb.\ $W_5^*$): $85{,}955$ sym.@16 & Exact (T1+T3) \\
+$\F_2[C_4\times C_2]$ & $\F_2$ & $8\times 8\times 8$ & \textbf{20} & 21 & $I^3$ Ladder ($1$ 5D orb., $|\mathrm{Stab}|=8$): $716$ sym.@16 UNSAT & Open $[20,21]$ \\
+$\F_2[C_2^3]$ & $\F_2$ & $8\times 8\times 8$ & \textbf{19} & 21 & $zI$ Ladder ($1$ 5D orb., $|\mathrm{Stab}|=384$): $0$ codes@15 ($V_5@16$ witness) & Open $[19,21]$ \\
+\midrule
+\multicolumn{7}{l}{\emph{Generic LP and completion checks on larger matrix formats (strictly subsumed by prior literature)}} \\
+\midrule
+$\langle 2,3,3\rangle_3$ & $\F_3$ & $6\times 9\times 6$ & 14 & 15 & 7 $\mathrm{GL}_2\times\mathrm{GL}_3$ orb.: $440/39, 45/4, 100/9$ Farkas + $110\mathrm{k}$ 3D + $133$ indep.\ ternary & Subsumed: \cite{Wang2026b} $=15$, \cite{Blaeser2003} \\
+$\langle 2,3,4\rangle_2$ & $\F_2$ & $6\times 12\times 8$ & 18 & 20 & 2 $\mathrm{GL}_2\times\mathrm{GL}_3$ orb.: $T^{(B)}_5$ Farkas ($8{,}650{,}788/524{,}291$) + Lean rk1 & Subsumed: \cite{TsyganovEtAl2026} $\ge 20$ \\
+$\langle 3,3,3\rangle_2$ & $\F_2$ & $9\times 9\times 9$ & 16 & 23 & MacWilliams ($16$) + 6D $\langle 2,3,3\rangle$ cut & Subsumed: \cite{Tomar2026} $=23$, \cite{Wang2026b} $\ge 21$ \\
+$\langle 3,3,3\rangle_3$ & $\F_3$ & $9\times 9\times 9$ & 15 & 23 & 3 $\mathrm{GL}_3\times\mathrm{GL}_3$ orb.: rk2/3 MacW.\ ($\ge 14$) + 13 row-cuts & Subsumed: \cite{Blaeser2003} $\ge 19$, \cite{AlderStrassen1981} \\
+$\langle 4,4,4\rangle_2$ & $\F_2$ & $16\times 16\times 16$ & 28 & 47 & MacWilliams ($28$); Apache-2.0 AlphaTensor UB~\cite{FawziEtAl2022} & Subsumed: \cite{Blaeser2003} $\ge 44$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =============================================================================
+\section{Upper Bounds, Mod-2 Obstruction, and Characteristic-0 Evaluation}\label{sec:lifting-hw}
+% =============================================================================
+
+Our certified lower bounds interact with upper-bound search and practical arithmetic in two ways: atomic $2\to 3$ flip graphs test whether open intervals are already tight, while certified $\F_2$ ranks directly govern which $\F_3$ schemes can lift division-free to $\mathbb{Z}$.
+
+\subsection{\texorpdfstring{Atomic $2 \to 3$ Flip Graphs and Zero-Pair Rigidity}{Atomic 2 -> 3 Flip Graphs and Zero-Pair Rigidity}}\label{sec:flip}
+
+Standard flip-graph search~\cite{KauersMoosbauer2023} alternates $2 \to 2$ flips on pairs sharing a factor with rank-lowering $k \to k-1$ reductions.
+On rigid frontier schemes such as $\ftag{2}{M(6,8\text{--}10)}_{r=17}$ and $\ftag{3}{M(6,7)}_{r=14}$, however, no two products share a factor, trapping pure $2 \to 2$ search immediately (naive single-axis splits are reversed at once by standard reduction).
+
+Our flip solvers escape such zero-pair deadlocks through three mechanisms:
+(i)~\emph{atomic $2 \to 3$ plus-transitions} across all six axis permutations, rewriting
+\[
+  a_1 b_1 c_1 + a_2 b_2 c_2
+  = a_1 b_1 (c_1 - \alpha c_2) + a_1 (\alpha b_1 - \beta b_2) c_2
+  + (\beta a_1 + a_2) b_2 c_2 \qquad (\alpha,\beta \in \F_q^\times);
+\]
+(ii)~\emph{full Gaussian reduction} along shared $u,v,w$ factors without reverting the split; and
+(iii)~\emph{distinct-state hashing} via an order-independent three-word signature inside an atomic Bloom filter ($2^{26}$-bit shared in our primary search, $2^{22}$-bit per thread in comparison runs).
+
+\begin{example}[Escaping a zero-pair deadlock via an atomic $2 \to 3$ move]\label{ex:flip-escape}
+Over $\F_2$, consider the three-term sub-tensor
+\[
+  t_1 + t_2 + t_3 \;=\; x_0 \otimes y_0 \otimes z_0 \;+\; x_1 \otimes y_1 \otimes z_1 \;+\; (x_0 + x_1) \otimes (y_0 + y_1) \otimes (z_0 + z_1).
+\]
+No two of $\{t_1, t_2, t_3\}$ share any factor in any coordinate, so every $2 \to 2$ flip fails on this triple.
+Applying the atomic $2 \to 3$ plus-transition ($\alpha = \beta = 1$) to $(t_1, t_2)$ rewrites the sub-tensor as
+\[
+  \underbrace{x_0 \otimes y_0 \otimes (z_0 + z_1)}_{t_1'} \;+\;
+  \underbrace{x_0 \otimes (y_0 + y_1) \otimes z_1}_{t_2'} \;+\;
+  \underbrace{(x_0 + x_1) \otimes y_1 \otimes z_1}_{t_3'} \;+\; t_3,
+\]
+which immediately creates shared factors along every coordinate: $z_0 + z_1$ between $(t_1', t_3)$, $y_0 + y_1$ between $(t_2', t_3)$, and $x_0 + x_1$ between $(t_3', t_3)$.
+A single $2 \to 2$ flip on $(t_3', t_3)$ along $x_0 + x_1$ then produces $(x_0 + x_1) \otimes y_0 \otimes z_1 + (x_0 + x_1) \otimes (y_0 + y_1) \otimes z_0$, unlocking fresh pairs across neighboring products of a rigid frontier scheme without collapsing the split.
+\end{example}
+
+In a controlled 15-second, 16-thread benchmark starting from the rigid rank-$17$ scheme for $\ftag{2}{M(6,9)}$ (Figure~\ref{fig:flip}a), pure $2\to 2$ search stalls immediately on $1$ scheme ($93.6\mathrm{M}$ steps, $0$ flips), and baseline $2\to 2$ rules explore only $16$ states across $293.8\mathrm{M}$ steps.
+By contrast, atomic $2\to 3$ search explores $3{,}656{,}911$ distinct schemes ($459.4\mathrm{M}$ steps, $31.1\mathrm{M}$ plus-moves), matching $3{,}417{,}810$ distinct states across $423.4\mathrm{M}$ steps in our secondary implementation.
+We also ran a 30-run CPU sweep ($7.57\mathrm{M}\text{--}50.32\mathrm{M}$ distinct-state hits per run across 13 frontier cells) and a 61-run NVIDIA~L4 CUDA sweep ($4{,}096$ walkers, roughly $91.3$ billion steps).
+Because the shared $2^{26}$-bit 3-hash Bloom filter saturates near $50.3\mathrm{M}$ insertions, the recorded CPU hits lower-bound true distinct-state counts, whereas summed per-thread $2^{22}$-bit counts can include cross-thread duplicates.
+Across all CPU and GPU runs, zero rank drops occurred on open targets.
+Beyond $n = 11$, verified short-product schemes establish $\rk_{\F_2}(T_{12}) \le 42$ (below the published upper bound $\rk_{\F_2}(P_{12}) \le 44$), $\rk_{\F_2}(T_{13}) \le 50$, and $\rk_{\F_2}(T_{14}) \le 57$ (Figure~\ref{fig:flip}b).
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/flip_graph_o1.pdf}
+  \caption{\textbf{Atomic $2 \to 3$ flip-graph search vs.\ $2 \to 2$ baselines.} \textbf{(A)}~Controlled $15\,\mathrm{s}$ / 16-thread distinct-state test on $\ftag{2}{M(6,9)}$ ($r=17$, zero shared pairs) comparing $2 \to 2$ baseline runs ($1$ and $16$ distinct states) against atomic $2 \to 3$ search ($3{,}417{,}810$ and $3{,}656{,}911$ states), alongside the 30-run CPU and 91.3B CUDA L4 sweeps. \textbf{(B)}~Verified $T_n$ schemes ($n=4,\dots,14$) over $\F_2$ against published upper bounds and certified lower bounds.}
+  \label{fig:flip}
+\end{figure}
+
+\subsection{Mod-2 Rational-Lifting Obstruction and Sparsity-Guided Hensel Lifting}\label{sec:mod2-lifting}
+
+Which certified $\F_3$ schemes lift to characteristic zero ($\mathbb{Z}$, $\mathbb{Z}[1/2]$, or $\mathbb{Q}$)?
+Our $\F_2$ lower-bound compendium yields an immediate arithmetic obstruction.
+
+\begin{proposition}[Mod-2 Rational-Lifting Obstruction]\label{prop:mod2-obstruction}
+Let $T_{\mathbb{Z}} \in \mathbb{Z}^{n_a \times n_b \times n_c}$ be an integer 3-tensor.
+Then
+\begin{equation}\label{eq:mod2-obstruction}
+  \rk_{\mathbb{Z}}(T_{\mathbb{Z}}) \;\ge\; \rk_{\mathbb{Z}_{(2)}}(T_{\mathbb{Z}}) \;\ge\; \rk_{\F_2}(T_{\mathbb{Z}} \bmod 2),
+\end{equation}
+where $\mathbb{Z}_{(2)} \subset \mathbb{Q}$ is the localization of $\mathbb{Z}$ at $(2)$.
+In particular, since $x^n + 1 \equiv x^n - 1 \pmod 2$ identifies $C_n^-$ with $C_n$ modulo~$2$, any $\F_3$ scheme of rank $r < \rk_{\F_2}(T_{\mathbb{Z}} \bmod 2)$ admits no lift over $\mathbb{Z}$; any lift over a subring of $\mathbb{Q}$ at rank $r$ must invert~$2$.
+\end{proposition}
+
+\begin{proof}
+The ring inclusion $\mathbb{Z} \hookrightarrow \mathbb{Z}_{(2)}$ gives $\rk_{\mathbb{Z}}(T_{\mathbb{Z}}) \ge \rk_{\mathbb{Z}_{(2)}}(T_{\mathbb{Z}})$, and reduction $\mathbb{Z}_{(2)} \to \mathbb{Z}_{(2)}/(2) \cong \F_2$ maps every rank-$r$ tensor decomposition~\eqref{eq:tensor-decomp} over $\mathbb{Z}_{(2)}$ entrywise to a rank-$r$ scheme for $T_{\mathbb{Z}} \bmod 2$ over $\F_2$.
+If a lift over a subring $R \subseteq \mathbb{Q}$ had $2 \notin R^\times$, then $R \subseteq \mathbb{Z}_{(2)}$, contradicting $r < \rk_{\F_2}(T_{\mathbb{Z}} \bmod 2)$.
+\end{proof}
+
+Applying Proposition~\ref{prop:mod2-obstruction} to the $56$ ternary polynomial tensors in Appendix~\ref{app:tables} identifies $26$ cells obeying $\rk_{\F_3} \le \mathrm{Sch}_{\F_3} < \mathrm{LB}_{\F_2}$, none of which admit a division-free lift over $\mathbb{Z}$.
+Specifically, these consist of $13$ bolded new $\F_2$ walls ($P_6$, $P_7$, $T_6$, $T_8$, $M(5,6)$, $M(6,7\text{--}8)$, $M(6,10)$, $M(7,8)$, $C_8$, $C_{10}$, $C_8^-$, $C_{10}^-$), $4$ SAT/LRAT-verified walls ($C_6$, $M(5,7\text{--}8)$, $M(6,9)$), and $9$ prior, coding-table, or classically derived walls ($C_2$, $C_4$, $C_4^-$, $P_5$, $T_5$, $T_7$, $C_{11}$, $C_{11}^-$, $M(4,5)$).
+Notice that this obstruction is specific to subrings of $\mathbb{Q}$.
+Over $\mathbb{Z}[\zeta_3, 1/3]$, for example, reducing modulo $(2)$ lands in $\F_4$, permitting $\rk_{\mathbb{Z}[\zeta_3,1/3]}(P_3) = 5 < \rk_{\F_2}(P_3) = 6$.
+In a structured-matrix setting, Khoruzhii, Gel\ss, and Pokutta~\cite{KhoruzhiiGelssPokutta2025} similarly observed $\F_3$ flip-graph schemes whose rational lifts must invert~$2$.
+
+On $\ftag{3}{C_4^-}$ (exact $\F_3$-rank~$6$), our heuristic Hensel search found no rational lift among $48$ sparse candidates within $|\mathrm{num}|, |\mathrm{den}| < \sqrt{3^{16}/2} \approx 4.64\times 10^3$.
+Independently of our search, Winograd's algebraic non-liftability proof~\cite{Winograd1977} shows $\rk_{\mathbb{Q}}(C_4^-) = 7 > \rk_{\F_3}(C_4^-) = 6$ because $x^4+1$ splits over $\F_3$ via $\sqrt{-2} \in \mathbb{Q}_3 \setminus \mathbb{Q}$.
+
+Naive 3-adic Hensel lifting on dense randomized $\F_3$ schemes typically produces large denominators.
+For example, an unoptimized rank-$23$ $\langle 3,3,3\rangle_3$ scheme has $\mathrm{nnz}=302$, $120$ additions after common-subexpression elimination, and lifts with denominator~$40$.
+Combining sparsity-guided flips with $\mathrm{SL}_m(\F_3) \times \mathrm{SL}_n(\F_3) \times \mathrm{SL}_p(\F_3)$ sandwiching and gauge-fixed Hensel lifting to $\mathbb{Z}/3^{16}\mathbb{Z}$ under rational reconstruction ($|\mathrm{num}|, |\mathrm{den}| < \sqrt{3^{16}/2} \approx 4.64\times 10^3$) yields $13$ characteristic-$0$ schemes verified over exact $\mathbb{Q}$ (Table~\ref{tab:lifted-schemes}).
+Of these, $7$ are exact $\mathbb{Z}$ schemes ($\Delta = 1$) valid over every commutative ring, including a pure $\{-1,0,+1\}$ $\langle 3,3,3\rangle$ factorization compressed from $\mathrm{nnz}=302$ ($120$ CSE additions) to $\mathrm{nnz}=142$ ($66$ CSE additions), alongside pure $\{-1,0,+1\}$ schemes for $\langle 2,2,2\rangle$, $\langle 2,2,3\rangle$, $P_3$, $T_4$, plus $C_3^-$ and $M(4,6)$.
+Another $5$ are exact dyadic $\mathbb{Z}[1/2]$ schemes ($\Delta \in \{2,4\}$), where division is strictly by powers of~$2$; here $T_5$ ($\Delta=2$), $T_6$ ($\Delta=4$), and $M(4,5)$ ($\Delta=2$) beat their proved $\F_2$ ranks ($11$, $14$, $9$), realizing Proposition~\ref{prop:mod2-obstruction} sharply.
+The final scheme lifts $C_5^-$ to $\mathbb{Z}[1/5]$ ($\Delta=5$), computing $a(x)b(x) \bmod (x^5+1)$ in $10$ non-scalar multiplications versus $25$ schoolbook products ($-60.0\%$).
+
+\begin{table}[tbp]
+\centering
+\caption{\textbf{Characteristic-$0$ lifted schemes.} All 13 schemes lifted from $\F_3$ with target ring, denominator $\Delta$, multiplication ratio $r / M_{\mathrm{SB}}$, nonzero reduction ($\mathrm{nnz}$), schoolbook vs.\ CSE addition counts ($A_{\mathrm{SB}} \to A_{\mathrm{CSE}}$), break-even ratio $\rho_{\min} = (A_{\mathrm{CSE}} - A_{\mathrm{SB}})/(M_{\mathrm{SB}} - r)$, and observed pure signed 64-bit C99 speedup vs.\ schoolbook (GCC 16.2.1 \texttt{-O3 -march=native} on AMD Ryzen AI MAX+ 395, Appendix~\ref{app:repro}).}
+\label{tab:lifted-schemes}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llccccrr}
+\toprule
+\rowcolor{tblhdr} Target & Ring & $\Delta$ & $r / M_{\mathrm{SB}}$ & $\mathrm{nnz}$ reduction & $A_{\mathrm{SB}} \to A_{\mathrm{CSE}}$ & $\rho_{\min}$ & Scalar \texttt{int64\_t} \\
+\midrule
+$C_5^-$ & $\mathbb{Z}[1/5]$ & 5 & $10/25$ & $90 \to 86$ & $20 \to 48$ & 1.87 & $0.36\times$ \\
+$P_4$ & $\mathbb{Z}[1/2]$ & 2 & $9/16$ & $90 \to 55$ & $9 \to 24$ & 2.14 & $0.60\times$ \\
+$P_3$ & $\mathbb{Z}$ & 1 & $6/9$ & $46 \to 30$ & $4 \to 12$ & 2.67 & $0.61\times$ \\
+$C_3^-$ & $\mathbb{Z}$ & 1 & $5/9$ & $34 \to 34$ & $6 \to 18$ & 3.00 & $0.26\times$ \\
+$M(4,6)$ & $\mathbb{Z}$ & 1 & $9/15$ & $83 \to 56$ & $9 \to 28$ & 3.17 & $0.55\times$ \\
+$M(4,5)$ & $\mathbb{Z}[1/2]$ & 2 & $8/13$ & $63 \to 54$ & $8 \to 24$ & 3.20 & $0.52\times$ \\
+$T_4$ & $\mathbb{Z}$ & 1 & $8/10$ & $54 \to 34$ & $6 \to 13$ & 3.50 & $0.63\times$ \\
+$T_5$ & $\mathbb{Z}[1/2]$ & 2 & $10/15$ & $84 \to 68$ & $10 \to 31$ & 4.20 & $0.32\times$ \\
+$T_6$ & $\mathbb{Z}[1/2]$ & 4 & $13/21$ & $117 \to 107$ & $15 \to 51$ & 4.50 & $0.31\times$ \\
+$\langle 3,3,3\rangle$ & $\mathbb{Z}$ & 1 & $23/27$ & $302 \to 142$ & $18 \to 66$ & 12.00 & $0.40\times$ \\
+$\langle 2,2,2\rangle$ & $\mathbb{Z}$ & 1 & $7/8$ & $54 \to 36$ & $4 \to 18$ & 14.00 & $0.18\times$ \\
+$\langle 2,2,3\rangle$ & $\mathbb{Z}$ & 1 & $11/12$ & $84 \to 48$ & $6 \to 20$ & 14.00 & $0.21\times$ \\
+$\langle 2,3,3\rangle$ & $\mathbb{Z}[1/2]$ & 2 & $15/18$ & $159 \to 98$ & $12 \to 54$ & 14.00 & $0.27\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Because reducing non-scalar multiplications typically increases pre- and post-addition counts from schoolbook $A_{\mathrm{SB}}$ to $A_{\mathrm{CSE}}$, each lifted scheme carries an exact arithmetic break-even cost ratio
+\begin{equation}\label{eq:rho-min}
+  \rho_{\min} \;=\; \frac{A_{\mathrm{CSE}} - A_{\mathrm{SB}}}{M_{\mathrm{SB}} - r},
+\end{equation}
+measuring how many scalar additions one non-scalar multiplication must cost before total arithmetic cost $r\rho + A_{\mathrm{CSE}}$ improves on schoolbook $M_{\mathrm{SB}}\rho + A_{\mathrm{SB}}$ (Table~\ref{tab:lifted-schemes}).
+To evaluate this directly in pure signed 64-bit integer arithmetic, we compiled standalone C99 kernels for all 13 lifted schemes (benchmark details and compiler settings in Table~\ref{tab:lifted-schemes} and Appendix~\ref{app:repro}).
+Each kernel verified bit-for-bit equality against schoolbook multiplication across 256 random inputs, including exact integer division by $\Delta$ at output.
+All 13 lifted schemes run at $0.18$--$0.63\times$ of schoolbook speed.
+This negative result follows directly from hardware cost balance: single-cycle pipelined integer \texttt{imul} instructions keep $\rho \approx 1 \ll \rho_{\min} \in [1.87, 14.00]$, so larger irregular addition DAGs ($A_{\mathrm{CSE}} > A_{\mathrm{SB}}$) and extra scalar division by $\Delta$ when $\Delta > 1$ dominate execution time.
+Conversely, bilinear rank reduction pays off when multiplications dominate cost ($\rho \gg \rho_{\min}$, such as multiprecision integer arithmetic or high-latency multiplier fabrics).
+Joint fixed-$\rho$ rank-plus-addition optimization therefore remains a natural direction for future work.
+
+% =============================================================================
+\section{Scope, Open Frontier, and Concluding Remarks}\label{sec:limits}
+% =============================================================================
+
+All derived lower bounds in Appendix~\ref{app:tables} are verified, and every upper-bound comparison is relative to the pre-November-2026 published baseline tables cited in Section~\ref{sec:related} ($29$ schemes strictly below, or $23$ inclusive of~\cite{DecompositionAI2026a,DecompositionAI2026b}).
+The verification boundary between pure Lean~4 proofs (Tables~\ref{tab:tiers} and~\ref{tab:arch-summary}) and certified solver closures (Tables~\ref{tab:hybrid-certs} and~\ref{tab:generalizations}) is recorded explicitly in Appendix~\ref{app:repro}.
+Three principal mathematical problems emerge directly from our lower-bound barriers and frontier schemes.
+
+\begin{question}[High-dimensional image-intersection cuts on $P_7$]\label{q:p7}
+Proposition~\ref{prop:w0perp-barrier} proves that $\rk_{\F_2}(P_7|_{W_0^\perp}) \le 20$ and that every $2$-dimensional quotient-field pencil of $\F_{64}/\F_2$ has rank~$9$, while 1D--3D LP probes stall at $18.14$.
+Can $6$- or $7$-dimensional image-intersection cuts separating $W_0^\perp$ from complements of $W_0$ raise the lower bound from $\rk_{\F_2}(P_7) \ge 20$ to $21$ or $22$, or does a rank-$20$ or rank-$21$ scheme exist for $\ftag{2}{P_7}$ (and similarly for $\ftag{2}{C_{10}} \in [24,27]$)?
+\end{question}
+
+\begin{question}[Rigid gap-1 polynomial cells and $\mathbb{Z}$-liftability]\label{q:gap1}
+Twelve polynomial cells remain open with a unit gap: $\ftag{2}{M(6,8)}, \ftag{2}{M(6,9)} \in [16,17]$ (where clean 4D root LPs sit at $14.53$ and $14.70$ and CUDA flip sweeps find no rank-$16$ scheme) and ten $\F_3$ cells $\ftag{3}{C_7}, C_7^- \in [15,16]$, $C_8^- \in [17,18]$, $C_{10} \in [19,20]$, $C_{10}^- \in [20,21]$, $M(6,8\text{--}10) \in [14,15]$, $M(7,8) \in [16,17]$, and $T_8 \in [18,19]$.
+Which of these twelve frontiers hide rank-lowering schemes unreachable by $2\to 3$ flip trajectories, and which $\F_3$ upper bounds not ruled out by Proposition~\ref{prop:mod2-obstruction} lift via sparse Hensel lifting to $\mathbb{Z}$ or $\mathbb{Q}$?
+\end{question}
+
+\begin{question}[Elementary abelian group algebras of order~$8$ and joint additive cost]\label{q:group8}
+Among all $28$ group-algebra instances of order at most~$8$ over $\F_2$ and $\F_3$, only $\F_2[C_4 \times C_2] \in [20,21]$ and $\F_2[C_2^3] \in [19,21]$ remain open.
+Do deeper iterated radical-ideal peels (Proposition~\ref{prop:radical-ladder}) settle $\rk_{\F_2}(\F_2[C_4 \times C_2])$ and $\rk_{\F_2}(\F_2[C_2^3])$ (and admit standalone Lean~4 formalizations alongside $M(6,10)=17$, $\F_3[S_3]=12$, and $\langle 2,3,3\rangle_2=15$, as well as comparisons with Laderman~\cite{Laderman1976} and AlphaTensor~\cite{FawziEtAl2022} in Table~\ref{tab:generalizations}), and what are the exact additive-complexity minima among rank-optimal short-product schemes under~\eqref{eq:rho-min}?
+\end{question}
+
+\paragraph{Data availability and licenses}
+All schemes, Lean~4 proofs, solver certificates, and verification scripts are archived at \url{https://github.com/scientist42-lab/f2-short-product-schemes}.
+Scripts, formalizations, and manuscript preparation were developed with AI coding assistance under human direction; all mathematical claims rest strictly on the machine-checked kernels, rational/SAT certificates, and deterministic verification scripts referenced in Section~\ref{sec:intro} and Appendix~\ref{app:repro}.
+Code and manuscript text are released under the MIT license, and the scheme datasets under CC0~1.0 (except the rank-47 $\langle 4,4,4\rangle_2$ tensor from~\cite{FawziEtAl2022}, Apache-2.0).
+
+% =============================================================================
+\FloatBarrier
+\begingroup
+\small
+\setlength{\RaggedRightRightskip}{0pt plus 2.5em}
+\RaggedRight
+\let\oldthebibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{1.2pt plus 0.3pt}}
+\bibliographystyle{amsplain}
+\bibliography{references}
+\endgroup
+
+% =============================================================================
+\clearpage
+\appendix
+\section{Complete 105-Cell Bounds Tables}\label{app:tables}
+
+Tables~\ref{tab:all-f2} and~\ref{tab:all-f3} are programmatically generated in \path{paper/} via \mbox{\texttt{gen\_tables\_tex.py}} from \path{table.json}.
+Across all \TotalCells{} polynomial cells, \ExactCells{} are exact ($\mathrm{Gap} = 0$), \BelowPubCells{} hold schemes strictly below the previously published upper bound, and the maximum gap is \MaxGap{}.
+
+\input{tables_generated}
+
+\clearpage
+\section{Reproducibility and Artifact Manifest}\label{app:repro}
+
+Scheme datasets, pure Lean~4 proof sources, solver certificates, and replay scripts are archived at \url{https://github.com/scientist42-lab/f2-short-product-schemes} (see \path{REPRODUCE.md} and \path{reproduce.ipynb}).
+Table~\ref{tab:artifact-map} maps every major theorem and proposition to its machine-checked Lean~4 module or certified solver artifact.
+
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Artifact traceability ledger.} Mapping from paper results to Lean~4 modules (26 Lake targets under \texttt{leanprover/lean4:v4.36.0}: 60 comparator-audited headline theorems backed by 1,033 public extension theorems and 2,279 total proof-module theorems/lemmas, compiled standalone without Mathlib or unproven assumptions) and certified Tier-3 solver audits.}
+\label{tab:artifact-map}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}X}
+\toprule
+\rowcolor{tblhdr} Result / Component & Formal Module(s) & Key Artifacts, Certificates \& Audit Controls \\
+\midrule
+Tensor specs \& frozen audit & \texttt{Meaning}, \texttt{Spec}, \texttt{Challenge}, \texttt{Solution} & 16 frozen headline theorems audited by \texttt{comparator.json} \\
+Extension specs \& audit & \texttt{SpecExtensions}, \texttt{ChallengeExtensions}, \texttt{SolutionExtensions} & 44 extension headline theorems audited by \texttt{comparator\_extensions.json}; \texttt{lake check} \& \texttt{leanchecker} \\
+Substitution \& symmetry & \texttt{Lemma23}, \texttt{F3Lemma23}, \texttt{BilinearGeneralizations} & Universal $T_n = M(n-1,n)+2$ and $T_{2^k}/T_{3^k}$ ring isomorphisms \\
+$\ftag{2}{P_4}, P_5, P_6$ & \texttt{P4Kernel}, \texttt{P5Kernel}, \texttt{P6Core}, \texttt{P6Kernel}, \texttt{P6Controls} & 518 $\mathbb{N}$-Farkas leaves (\texttt{p6\_farkas\_cert.json}); 3 negative controls \\
+$\ftag{3}{P_6}, P_7, P_9\text{--}P_{11}$ & \texttt{F3P6Kernel}, \texttt{F3PolyIrredCore}, \texttt{F3P7P9Bounds}, \texttt{F3P10Bounds}, \texttt{F3P11Bounds} & 303 $\mathbb{N}$-Farkas leaves on $P_6$; 572 theorems across $P_7,\dots,P_{11}$ \\
+$\ftag{2}{P_7}\ge 20$ & \texttt{P7Irred6}, \texttt{P7Core}, \texttt{P7CheckS1}, \texttt{P7CheckS2A--D}, \texttt{P7Kernel} & 915 raw multisets cross-checked in \texttt{vs3.cc}/\texttt{cs2m32.c}; \texttt{verify\_p7\_ge20\_python.py} \\
+$\ftag{2}{M(5,6)}, T_6, \langle 2,2,p\rangle$ & \texttt{M56Kernel}, \texttt{MatMulKernel}, \texttt{BilinearGeneralizations} & 87 \texttt{MatMulKernel} theorems ($\langle 2,2,2\rangle_{2,3}=7$, $\langle 2,2,3\rangle_2, \langle 2,2,4\rangle_2$); 195 gen.\ thms \\
+Radical ladder \& $\langle 2,3,4\rangle$ & \texttt{GroupAlgebraLadder} & 42 exported theorems ($\F_2[Q_8]\ge 18$, $\F_2[D_4]\ge 17$, rk1 $\langle 2,3,4\rangle_2\ge 18$) \\
+Matroid Union \& Div.\ Alg. & \texttt{DirectSumMatroid}, \texttt{DivisionDirectSum} & 14 + 61 theorems ($+2d$ for $d\ge 3$, $\F_{27}=6$, $\ftag{3}{C_8}=11$, ord-8 $\F_3[G]$, $\F_2[V_4, S_3]$) \\
+$\F_2$ polynomial closures & \texttt{M67Symmetry}, \texttt{DirectSumMatroid} & $M(6,7\text{--}10), C_{10}\ge 24$: Table~\ref{tab:hybrid-certs}; \texttt{cert\_f2\_c10\_ge24.json} \\
+$\F_3$ polynomial closures & \texttt{F3M67Symmetry}, \texttt{F3AlgebraCascade}, \texttt{F3Cneg6Symmetry}, \texttt{F3F729Symmetry} & Table~\ref{tab:hybrid-certs} ($M(6,7)$ on $243$ hyp., $C_6^-$ in \texttt{f3\_cs10} $0.04\,\mathrm{s}$, $\F_{729}$ $134.8\,\mathrm{s}$) \\
+Group algebras ($|G|\le 8$) & \texttt{GroupAlgebraLadder}, \texttt{vs3\_sym.cc} & $\F_2[Q_8]$ ($840{,}576$ lifts); $\F_2[D_4]$ ($145{,}635 \to 85{,}955$ UNSAT, $200/200$ vanilla); $\F_2[C_4\times C_2]$ ($716$ UNSAT); $\F_2[C_2^3]$ ($|\mathrm{Stab}|=384$, $V_5@16$ wit.) \\
+Fields, MatMul \& Char-0 & \texttt{tensor\_lp.py}, \texttt{aut\_tensor.py}, \texttt{general\_3d\_unsat.py}, \texttt{lift\_f3\_pool.py} & $\F_{81}=9$ ($189{,}540$ UNSAT); 21 base LP certs; 13 schemes in \texttt{schemes/lifted\_Z/} ($234$ perturbation controls) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\vspace{-4pt}
+{\scriptsize
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt, topsep=1pt, parsep=0pt]\raggedright
+  \item \emph{Scheme and integrity self-tests:} \texttt{python3 -I verify.py {-}{-}selftest} across \path{schemes/F2/}, \path{schemes/F3/}, \path{schemes/F2_extra/}, and \path{schemes/tensors/} ($139$ schemes, $2{,}502/2{,}502$ single-entry perturbation negative controls rejected); \texttt{upper\_bounds/verify\_lifted\_Z.py {-}{-}selftest} ($13$ schemes, $234/234$ perturbation controls rejected); \path{check_repo_consistency.py} and \path{paper/check_paper_integrity.py} (verifying all tables, figures, BibTeX entries, and $187$ SHA-256 manifest digests).
+  \item \emph{Lean~4 build and dual comparator audit:} \texttt{bash lean/p4\_p5\_p6\_kernel/build.sh} builds all $26$ Lake targets, runs \texttt{lake check}, executes \texttt{lake comparator} on both \path{comparator.json} ($16$ frozen theorems) and \path{comparator_extensions.json} ($44$ extension theorems), and runs \texttt{lake env leanchecker} across all $26$ targets.
+  \item \emph{Tier-3 closures and benchmarks:} Self-contained verifiers replay all Table~\ref{tab:hybrid-certs} and Table~\ref{tab:generalizations} closures directly from the repository root: \texttt{prove\_d4\_exact20.py}, \texttt{prove\_abelian\_ord8\_f2.py}, \texttt{prove\_q8\_exact20.py}, \texttt{prove\_f2\_c10\_ge24.py}, \texttt{prove\_f81\_exact9.py}, \texttt{prove\_group\_s3\_f3\_exact12.py}, \texttt{prove\_mm234\_f2\_ge18.py}, \texttt{prove\_mm333\_f3\_ge15.py}, \texttt{prove\_mm233\_f3.py}, \texttt{verify\_m610\_cert.py}, \texttt{verify\_all\_3d\_and\_kron.py}, \texttt{prove\_M68\_ge16.py}, and \texttt{benchmarks/scalar\_int64\_bench.py} (exact directory paths in \path{REPRODUCE.md}).
+\end{itemize}
+}
+
+\end{document}

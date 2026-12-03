@@ -1,0 +1,86 @@
+{"cell": "F2_M5_7", "l": "0100", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:52:37", "status": "SAT", "cpu_s": 1.44, "model_valid": true}
+{"cell": "F2_M5_7", "l": "0000", "r": 11, "vars": 17641, "clauses": 61885, "cap": 300, "time": "19:52:37", "status": "SAT", "cpu_s": 7.73, "model_valid": true}
+{"cell": "F2_M5_7", "l": "1000", "r": 11, "vars": 17597, "clauses": 61753, "cap": 300, "time": "19:52:37", "status": "UNSAT", "cpu_s": 29.71}
+{"cell": "F2_M5_7", "l": "0010", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:52:39", "status": "UNSAT", "cpu_s": 29.12}
+{"cell": "F2_M5_7", "l": "0110", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:07", "status": "SAT", "cpu_s": 1.43, "model_valid": true}
+{"cell": "F2_M5_7", "l": "1010", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:52:45", "status": "UNSAT", "cpu_s": 29.44}
+{"cell": "F2_M5_7", "l": "1100", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:52:37", "status": "UNSAT", "cpu_s": 45.43}
+{"cell": "F2_M5_7", "l": "0001", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:09", "status": "UNSAT", "cpu_s": 36.59}
+{"cell": "F2_M5_7", "l": "1101", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:46", "status": "SAT", "cpu_s": 3.29, "model_valid": true}
+{"cell": "F2_M5_7", "l": "1001", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:15", "status": "UNSAT", "cpu_s": 34.08}
+{"cell": "F2_M5_7", "l": "1110", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:08", "status": "UNSAT", "cpu_s": 41.01}
+{"cell": "F2_M5_7", "l": "0101", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:23", "status": "UNSAT", "cpu_s": 31.23}
+{"cell": "F2_M5_7", "l": "1011", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:49", "status": "SAT", "cpu_s": 7.06, "model_valid": true}
+{"cell": "F2_M5_7", "l": "1111", "r": 11, "vars": 17641, "clauses": 61885, "cap": 300, "time": "19:53:55", "status": "SAT", "cpu_s": 2.53, "model_valid": true}
+{"cell": "F2_M5_7", "l": "0011", "r": 11, "vars": 17619, "clauses": 61819, "cap": 300, "time": "19:53:49", "status": "UNSAT", "cpu_s": 33.35}
+{"cell": "F2_M5_7", "l": "0111", "r": 11, "vars": 17597, "clauses": 61753, "cap": 300, "time": "19:53:50", "status": "UNSAT", "cpu_s": 34.37}
+{"cell": "F2_P5", "l": "1000", "r": 11, "vars": 49125, "clauses": 181339, "cap": 300, "time": "19:54:26", "status": "UNSAT", "cpu_s": 3.46}
+{"cell": "F2_P5", "l": "0100", "r": 11, "vars": 49167, "clauses": 181465, "cap": 300, "time": "19:54:26", "status": "UNSAT", "cpu_s": 3.58}
+{"cell": "F2_P5", "l": "1100", "r": 11, "vars": 49178, "clauses": 181498, "cap": 300, "time": "19:54:26", "status": "UNSAT", "cpu_s": 3.74}
+{"cell": "F2_P5", "l": "0000", "r": 11, "vars": 49426, "clauses": 181735, "cap": 300, "time": "19:54:26", "status": "UNSAT", "cpu_s": 4.33}
+{"cell": "F2_P5", "l": "0010", "r": 11, "vars": 49178, "clauses": 181498, "cap": 300, "time": "19:54:30", "status": "UNSAT", "cpu_s": 2.61}
+{"cell": "F2_P5", "l": "0110", "r": 11, "vars": 49239, "clauses": 181681, "cap": 300, "time": "19:54:30", "status": "UNSAT", "cpu_s": 2.77}
+{"cell": "F2_P5", "l": "1010", "r": 11, "vars": 49193, "clauses": 181543, "cap": 300, "time": "19:54:30", "status": "UNSAT", "cpu_s": 3.25}
+{"cell": "F2_P5", "l": "1110", "r": 11, "vars": 49167, "clauses": 181465, "cap": 300, "time": "19:54:31", "status": "UNSAT", "cpu_s": 2.9}
+{"cell": "F2_P5", "l": "0001", "r": 11, "vars": 49193, "clauses": 181543, "cap": 300, "time": "19:54:33", "status": "UNSAT", "cpu_s": 2.05}
+{"cell": "F2_P5", "l": "1001", "r": 11, "vars": 49178, "clauses": 181498, "cap": 300, "time": "19:54:33", "status": "UNSAT", "cpu_s": 2.97}
+{"cell": "F2_P5", "l": "1101", "r": 11, "vars": 49239, "clauses": 181681, "cap": 300, "time": "19:54:34", "status": "UNSAT", "cpu_s": 2.97}
+{"cell": "F2_P5", "l": "0101", "r": 11, "vars": 49167, "clauses": 181465, "cap": 300, "time": "19:54:34", "status": "UNSAT", "cpu_s": 3.08}
+{"cell": "F2_P5", "l": "0011", "r": 11, "vars": 49178, "clauses": 181498, "cap": 300, "time": "19:54:36", "status": "UNSAT", "cpu_s": 2.64}
+{"cell": "F2_P5", "l": "1011", "r": 11, "vars": 49167, "clauses": 181465, "cap": 300, "time": "19:54:37", "status": "UNSAT", "cpu_s": 2.5}
+{"cell": "F2_P5", "l": "0111", "r": 11, "vars": 49125, "clauses": 181339, "cap": 300, "time": "19:54:38", "status": "UNSAT", "cpu_s": 2.41}
+{"cell": "F2_P5", "l": "1111", "r": 11, "vars": 49426, "clauses": 181735, "cap": 300, "time": "19:54:38", "status": "UNSAT", "cpu_s": 2.77}
+{"cell": "F2_T5", "l": "0000", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:41", "status": "UNSAT", "cpu_s": 0.4}
+{"cell": "F2_T5", "l": "0100", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:41", "status": "UNSAT", "cpu_s": 0.41}
+{"cell": "F2_T5", "l": "1000", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:41", "status": "UNSAT", "cpu_s": 0.5}
+{"cell": "F2_T5", "l": "1100", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:41", "status": "UNSAT", "cpu_s": 0.58}
+{"cell": "F2_T5", "l": "0010", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:41", "status": "UNSAT", "cpu_s": 0.38}
+{"cell": "F2_T5", "l": "0110", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:41", "status": "UNSAT", "cpu_s": 0.42}
+{"cell": "F2_T5", "l": "1010", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:41", "status": "UNSAT", "cpu_s": 0.65}
+{"cell": "F2_T5", "l": "1110", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:42", "status": "UNSAT", "cpu_s": 0.58}
+{"cell": "F2_T5", "l": "0001", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:42", "status": "UNSAT", "cpu_s": 0.42}
+{"cell": "F2_T5", "l": "1001", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:42", "status": "UNSAT", "cpu_s": 0.48}
+{"cell": "F2_T5", "l": "0101", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:42", "status": "UNSAT", "cpu_s": 0.5}
+{"cell": "F2_T5", "l": "0011", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:42", "status": "UNSAT", "cpu_s": 0.45}
+{"cell": "F2_T5", "l": "1101", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:42", "status": "UNSAT", "cpu_s": 0.64}
+{"cell": "F2_T5", "l": "1011", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:42", "status": "UNSAT", "cpu_s": 0.51}
+{"cell": "F2_T5", "l": "1111", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:43", "status": "UNSAT", "cpu_s": 0.35}
+{"cell": "F2_T5", "l": "0111", "r": 9, "vars": 6797, "clauses": 23339, "cap": 300, "time": "19:54:43", "status": "UNSAT", "cpu_s": 0.51}
+{"cell": "F2_C6", "l": "00000", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 0.09}
+{"cell": "F2_C6", "l": "11000", "r": 10, "vars": 15948, "clauses": 59071, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 0.1}
+{"cell": "F2_C6", "l": "10000", "r": 10, "vars": 15868, "clauses": 58831, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 0.13}
+{"cell": "F2_C6", "l": "00100", "r": 10, "vars": 15634, "clauses": 60049, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 0.12}
+{"cell": "F2_C6", "l": "10100", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 0.12}
+{"cell": "F2_C6", "l": "01100", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 0.34}
+{"cell": "F2_C6", "l": "10010", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 0.3}
+{"cell": "F2_C6", "l": "01000", "r": 10, "vars": 15556, "clauses": 59815, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 6.93}
+{"cell": "F2_C6", "l": "11010", "r": 10, "vars": 15868, "clauses": 58831, "cap": 300, "time": "19:54:51", "status": "UNSAT", "cpu_s": 0.11}
+{"cell": "F2_C6", "l": "00110", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:51", "status": "UNSAT", "cpu_s": 0.35}
+{"cell": "F2_C6", "l": "11100", "r": 10, "vars": 15556, "clauses": 59815, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 9.45}
+{"cell": "F2_C6", "l": "01110", "r": 10, "vars": 15868, "clauses": 58831, "cap": 300, "time": "19:54:54", "status": "UNSAT", "cpu_s": 0.51}
+{"cell": "F2_C6", "l": "10110", "r": 10, "vars": 15104, "clauses": 62299, "cap": 300, "time": "19:54:51", "status": "SAT", "cpu_s": 3.43, "model_valid": true}
+{"cell": "F2_C6", "l": "11110", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:55", "status": "UNSAT", "cpu_s": 0.35}
+{"cell": "F2_C6", "l": "10001", "r": 10, "vars": 15948, "clauses": 59071, "cap": 300, "time": "19:54:55", "status": "UNSAT", "cpu_s": 0.09}
+{"cell": "F2_C6", "l": "00001", "r": 10, "vars": 15868, "clauses": 58831, "cap": 300, "time": "19:54:55", "status": "UNSAT", "cpu_s": 0.11}
+{"cell": "F2_C6", "l": "01001", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:55", "status": "UNSAT", "cpu_s": 0.3}
+{"cell": "F2_C6", "l": "00101", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:56", "status": "UNSAT", "cpu_s": 0.1}
+{"cell": "F2_C6", "l": "10101", "r": 10, "vars": 15868, "clauses": 58831, "cap": 300, "time": "19:54:56", "status": "UNSAT", "cpu_s": 0.13}
+{"cell": "F2_C6", "l": "01101", "r": 10, "vars": 15104, "clauses": 62299, "cap": 300, "time": "19:54:56", "status": "SAT", "cpu_s": 1.12, "model_valid": true}
+{"cell": "F2_C6", "l": "11101", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:57", "status": "UNSAT", "cpu_s": 0.28}
+{"cell": "F2_C6", "l": "00011", "r": 10, "vars": 15948, "clauses": 59071, "cap": 300, "time": "19:54:58", "status": "UNSAT", "cpu_s": 0.11}
+{"cell": "F2_C6", "l": "00010", "r": 10, "vars": 15556, "clauses": 59815, "cap": 300, "time": "19:54:44", "status": "UNSAT", "cpu_s": 14.08}
+{"cell": "F2_C6", "l": "01011", "r": 10, "vars": 15868, "clauses": 58831, "cap": 300, "time": "19:54:59", "status": "UNSAT", "cpu_s": 0.2}
+{"cell": "F2_C6", "l": "11011", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:54:59", "status": "UNSAT", "cpu_s": 0.12}
+{"cell": "F2_C6", "l": "10011", "r": 10, "vars": 15556, "clauses": 59815, "cap": 300, "time": "19:54:58", "status": "UNSAT", "cpu_s": 7.23}
+{"cell": "F2_C6", "l": "10111", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:55:05", "status": "UNSAT", "cpu_s": 0.26}
+{"cell": "F2_C6", "l": "01111", "r": 10, "vars": 16088, "clauses": 58531, "cap": 300, "time": "19:55:06", "status": "UNSAT", "cpu_s": 0.12}
+{"cell": "F2_C6", "l": "11001", "r": 10, "vars": 15556, "clauses": 59815, "cap": 300, "time": "19:54:55", "status": "UNSAT", "cpu_s": 10.9}
+{"cell": "F2_C6", "l": "00111", "r": 10, "vars": 15556, "clauses": 59815, "cap": 300, "time": "19:54:59", "status": "UNSAT", "cpu_s": 9.5}
+{"cell": "F2_C6", "l": "11111", "r": 10, "vars": 15338, "clauses": 59839, "cap": 300, "time": "19:55:06", "status": "SAT", "cpu_s": 5.85, "model_valid": true}
+{"cell": "F2_C6", "l": "01010", "r": 10, "vars": 15816, "clauses": 59955, "cap": 300, "time": "19:54:45", "status": "UNSAT", "cpu_s": 30.81}
+{"cell": "F2_P5", "l": "0000", "r": 12, "vars": 55091, "clauses": 201721, "cap": 300, "time": "19:55:27", "status": "SAT", "cpu_s": 0.82, "model_valid": true}
+{"cell": "F2_P5", "l": "1111", "r": 12, "vars": 55091, "clauses": 201721, "cap": 300, "time": "19:55:27", "status": "SAT", "cpu_s": 12.48, "model_valid": true}
+{"cell": "F2_P5", "l": "1000", "r": 12, "vars": 54737, "clauses": 201212, "cap": 300, "time": "19:55:27", "status": "SAT", "cpu_s": 55.09, "model_valid": true}
+{"cell": "F2_T5", "l": "0000", "r": 10, "vars": 7765, "clauses": 26562, "cap": 300, "time": "19:56:23", "status": "SAT", "cpu_s": 0.73, "model_valid": true}
+{"cell": "F2_T5", "l": "1111", "r": 10, "vars": 7765, "clauses": 26562, "cap": 300, "time": "19:56:23", "status": "SAT", "cpu_s": 0.9, "model_valid": true}
+{"cell": "F2_T5", "l": "1000", "r": 10, "vars": 7765, "clauses": 26562, "cap": 300, "time": "19:56:23", "status": "SAT", "cpu_s": 1.83, "model_valid": true}

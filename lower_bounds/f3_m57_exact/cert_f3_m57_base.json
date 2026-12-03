@@ -1,0 +1,2620 @@
+{
+  "problem": "F3: M(5,7) >= 12 (closing F3: M(5,7) = 12 and by output monotonicity F3: M(5,8) = 12)",
+  "status": "PROBED_OVER_120S_OFFLOAD_TO_COLAB",
+  "proof_complete": false,
+  "orbits_closed": 0,
+  "orbits_total": 18,
+  "positive_control_input": "F3_M5_7_r12.json",
+  "positive_control_sha256": "66fa8509712af2af587a0922391155ed82a3e0fa73c40a9fe47c53a9251995f8",
+  "algebra": {
+    "field": 3,
+    "tensor_dims": [
+      5,
+      5,
+      7
+    ],
+    "restricted_dims": [
+      4,
+      5,
+      7
+    ],
+    "target_refute_rank_full": 11,
+    "target_refute_rank_restricted": 10,
+    "a_slice_ranks": [
+      5,
+      5,
+      5,
+      4,
+      3
+    ],
+    "slice_x4_rank": 3,
+    "scaling_reduction": {
+      "nonzero_u4_vectors": 162,
+      "normalized_u4_eq_1_hyperplanes": 81,
+      "soundness": "For u_0[4] = 2, scaling (u_0, v_0, w_0) -> (2*u_0, 2*v_0, w_0) preserves u_0 x v_0 x w_0 (since 2*2=1 mod 3) and ker(2*u_0)=ker(u_0)."
+    },
+    "borel_group_order": 6,
+    "borel_group_isomorphism": "B_2(F_3) <= PGL_2(F_3) ~= S_3 (x -> alpha*x, y -> gamma*x + y, alpha in {1,2}, gamma in {0,1,2})",
+    "orbit_count": 18,
+    "orbit_size_histogram": {
+      "3": 9,
+      "6": 9
+    },
+    "orbit_size_sum": 81,
+    "restricted_isomorphisms_verified": {
+      "all_invertible_A_res": 486,
+      "explicit_tensor_checks": 108
+    }
+  },
+  "borel_group_B2_F3": [
+    {
+      "alpha": 1,
+      "gamma": 0,
+      "A": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "C": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "alpha": 1,
+      "gamma": 1,
+      "A": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "C": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "alpha": 1,
+      "gamma": 2,
+      "A": [
+        [
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B": [
+        [
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "C": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "alpha": 2,
+      "gamma": 0,
+      "A": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "C": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "alpha": 2,
+      "gamma": 1,
+      "A": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B": [
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "C": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "alpha": 2,
+      "gamma": 2,
+      "A": [
+        [
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B": [
+        [
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "C": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "encoder": {
+    "file": "enc_f3.py",
+    "sha256": "c33df9c9129f323d01814f16e07091b46679470409dfcf567bba4f7dde35b8e2",
+    "canonical_encoding": "nz_sgn",
+    "canonical_slice_mode": "basis",
+    "use_symbreak": true
+  },
+  "lrat_verifier": {
+    "file": "check_lrat.py",
+    "sha256": "f02494702ae783e6a98d6e421beda5432a86cd7fb632c3bf94ccc819d25db2b3"
+  },
+  "controls": {
+    "positive_controls": [
+      {
+        "name": "projected_r11_orbit_00_uv_pinned_free_W",
+        "drop_product_idx": 11,
+        "u0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "orbit_id": 0,
+        "solver": "cadical",
+        "status": "SAT",
+        "time_sec": 0.0211,
+        "decoded_errors": 0
+      },
+      {
+        "name": "projected_r11_orbit_00_uv_pinned_free_W",
+        "drop_product_idx": 11,
+        "u0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "orbit_id": 0,
+        "solver": "cms5",
+        "status": "SAT",
+        "time_sec": 0.2266,
+        "decoded_errors": 0
+      },
+      {
+        "name": "projected_r11_orbit_14_uv_pinned_free_W",
+        "drop_product_idx": 5,
+        "u0": [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        "orbit_id": 14,
+        "solver": "cadical",
+        "status": "SAT",
+        "time_sec": 0.0116,
+        "decoded_errors": 0
+      },
+      {
+        "name": "projected_r11_orbit_14_uv_pinned_free_W",
+        "drop_product_idx": 5,
+        "u0": [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        "orbit_id": 14,
+        "solver": "cms5",
+        "status": "SAT",
+        "time_sec": 0.0355,
+        "decoded_errors": 0
+      },
+      {
+        "name": "projected_r11_orbit_17_uv_pinned_free_W",
+        "drop_product_idx": 7,
+        "u0": [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "orbit_id": 17,
+        "solver": "cadical",
+        "status": "SAT",
+        "time_sec": 0.0165,
+        "decoded_errors": 0
+      },
+      {
+        "name": "projected_r11_orbit_17_uv_pinned_free_W",
+        "drop_product_idx": 7,
+        "u0": [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "orbit_id": 17,
+        "solver": "cms5",
+        "status": "SAT",
+        "time_sec": 0.0375,
+        "decoded_errors": 0
+      },
+      {
+        "name": "unconstrained_2x5x7_r7",
+        "solver": "cadical",
+        "status": "SAT",
+        "time_sec": 0.1695,
+        "decoded_errors": 0
+      },
+      {
+        "name": "unconstrained_2x5x7_r7",
+        "solver": "cms5",
+        "status": "SAT",
+        "time_sec": 0.685,
+        "decoded_errors": 0
+      }
+    ],
+    "subtensor_2x5x7_r6_unsat": {
+      "cnf_file": "controls/unconstrained_2x5x7_r6_unsat.cnf",
+      "cnf_sha256": "dbc1e1c620d01288c6a3bc7acd2cb3f3ebcd8112659f8b2dc2be7f59ea9d232a",
+      "lrat_file": "controls/unconstrained_2x5x7_r6_unsat.lrat",
+      "lrat_sha256": "0a285d9df5ae6ab3bdd6ca2f13039e65273f99b273e77713d11ba54a4c6c3acf",
+      "cadical_sec": 0.0069,
+      "cms5_sec": 0.0935,
+      "lrat_verified": true,
+      "lrat_info": {
+        "nvars": 1968,
+        "orig_clauses": 10315,
+        "add_steps": 230,
+        "rup_steps": 230,
+        "rat_steps": 0,
+        "del_steps": 183,
+        "verify_sec": 0.0048
+      }
+    },
+    "negative_controls": [
+      {
+        "mutant": "semantic_1bit_flip_final_hint",
+        "detail": "offset=11645, digit 9->8",
+        "rejected": true,
+        "error": "Line 413 (cid 10545): RUP failed: hints exhausted without conflict"
+      },
+      {
+        "mutant": "semantic_1bit_flip_mid_clause_lit",
+        "detail": "offset=5804, digit 1->0",
+        "rejected": true,
+        "error": "Line 370 (cid 10503): RUP failed: hints exhausted without conflict"
+      },
+      {
+        "mutant": "semantic_1bit_flip_mid_hint",
+        "detail": "offset=5820, digit 6->7",
+        "rejected": true,
+        "error": "Line 228 (cid 10431): RUP failed: hints exhausted without conflict"
+      },
+      {
+        "mutant": "truncated_missing_empty_clause",
+        "detail": "last line removed",
+        "rejected": true,
+        "error": "Proof ended without deriving the empty clause"
+      }
+    ]
+  },
+  "probe_125s_all_variants": [
+    {
+      "tag": "orb00_r10_nz_sgn_all_a",
+      "solver": "cadical",
+      "orbit_id": 0,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1352476,
+        "decisions": 5332621,
+        "propagations": 353159494
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb00_r10_nz_sgn_all_a",
+      "solver": "cms5",
+      "orbit_id": 0,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 131.74,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb00_r10_nzsgn_basis",
+      "solver": "cadical",
+      "orbit_id": 0,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1632601,
+        "decisions": 6335391,
+        "propagations": 330413504
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb00_r10_nzsgn_basis",
+      "solver": "cms5",
+      "orbit_id": 0,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 131.53,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb00_r10_onehot2_basis",
+      "solver": "cadical",
+      "orbit_id": 0,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1676038,
+        "decisions": 6470352,
+        "propagations": 333391417
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb00_r10_onehot2_basis",
+      "solver": "cms5",
+      "orbit_id": 0,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 132.04,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb01_r10_nz_sgn_all_a",
+      "solver": "cadical",
+      "orbit_id": 1,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1418504,
+        "decisions": 5551454,
+        "propagations": 356479249
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb01_r10_nz_sgn_all_a",
+      "solver": "cms5",
+      "orbit_id": 1,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 134.09,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb01_r10_nzsgn_basis",
+      "solver": "cadical",
+      "orbit_id": 1,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 2137384,
+        "decisions": 5847627,
+        "propagations": 316241325
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb01_r10_nzsgn_basis",
+      "solver": "cms5",
+      "orbit_id": 1,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 133.74,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb01_r10_onehot2_basis",
+      "solver": "cadical",
+      "orbit_id": 1,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1695616,
+        "decisions": 6262639,
+        "propagations": 327910016
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb01_r10_onehot2_basis",
+      "solver": "cms5",
+      "orbit_id": 1,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 133.95,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb02_r10_nzsgn_basis",
+      "solver": "cadical",
+      "orbit_id": 2,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1844391,
+        "decisions": 6057646,
+        "propagations": 323126272
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb02_r10_nzsgn_basis",
+      "solver": "cms5",
+      "orbit_id": 2,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 133.48,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb17_r10_nzsgn_basis",
+      "solver": "cadical",
+      "orbit_id": 17,
+      "rank": 10,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1576560,
+        "decisions": 6213244,
+        "propagations": 332884242
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "orb17_r10_nzsgn_basis",
+      "solver": "cms5",
+      "orbit_id": 17,
+      "rank": 10,
+      "status": "RC=15",
+      "time_sec": 133.28,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_nosym_s1",
+      "solver": "cadical_sat",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 2037000,
+        "decisions": 2653749,
+        "propagations": 328728616
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_nosym_s1",
+      "solver": "cms5_seed",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "RC=15",
+      "time_sec": 132.05,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_nosym_s2",
+      "solver": "cadical_sat",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 2016792,
+        "decisions": 2639923,
+        "propagations": 323058709
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_nosym_s2",
+      "solver": "cms5_seed",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "RC=15",
+      "time_sec": 132.94,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_nosym_s3",
+      "solver": "cadical_sat",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 2066738,
+        "decisions": 2668460,
+        "propagations": 314252773
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_nosym_s3",
+      "solver": "cms5_seed",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "RC=15",
+      "time_sec": 133.41,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_sym_s1",
+      "solver": "cadical_sat",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "TIMEOUT(125s)",
+      "time_sec": 125.01,
+      "stats": {
+        "conflicts": 1962838,
+        "decisions": 2366579,
+        "propagations": 370464821
+      },
+      "lrat": null,
+      "decoded_errors": null
+    },
+    {
+      "tag": "posctrl_r11_sym_s1",
+      "solver": "cms5_seed",
+      "orbit_id": 0,
+      "rank": 11,
+      "status": "RC=15",
+      "time_sec": 132.75,
+      "stats": {},
+      "lrat": null,
+      "decoded_errors": null
+    }
+  ],
+  "orbits": [
+    {
+      "orbit_id": 0,
+      "rep": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_00_r10.cnf",
+      "cnf_sha256": "d7c662e72d960d04efbbe8c3472aab1d30d36c9999d8df02cae120819a2be678",
+      "nvars": 6727,
+      "nclauses": 36939,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "TIMEOUT(125s)",
+      "cms5_status": "TIMEOUT(125s/RC=15)",
+      "cadical_probe_sec": 125.01,
+      "cadical_probe_stats": {
+        "conflicts": 1632601,
+        "decisions": 6335391,
+        "propagations": 330413504
+      },
+      "cms5_probe_sec": 131.53
+    },
+    {
+      "orbit_id": 1,
+      "rep": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_01_r10.cnf",
+      "cnf_sha256": "72bdd5abb200abe116cf92f549680eb9e2858d5022961fb3bb24efa2b7528011",
+      "nvars": 6727,
+      "nclauses": 36942,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "TIMEOUT(125s)",
+      "cms5_status": "TIMEOUT(125s/RC=15)",
+      "cadical_probe_sec": 125.01,
+      "cadical_probe_stats": {
+        "conflicts": 2137384,
+        "decisions": 5847627,
+        "propagations": 316241325
+      },
+      "cms5_probe_sec": 133.74
+    },
+    {
+      "orbit_id": 2,
+      "rep": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_02_r10.cnf",
+      "cnf_sha256": "d66656f66501fdec83a632f84914c3cbdfe2dd1cbbb1cdadab3b8f96cbe6d7b0",
+      "nvars": 6727,
+      "nclauses": 36942,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "TIMEOUT(125s)",
+      "cms5_status": "TIMEOUT(125s/RC=15)",
+      "cadical_probe_sec": 125.01,
+      "cadical_probe_stats": {
+        "conflicts": 1844391,
+        "decisions": 6057646,
+        "propagations": 323126272
+      },
+      "cms5_probe_sec": 133.48
+    },
+    {
+      "orbit_id": 3,
+      "rep": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_03_r10.cnf",
+      "cnf_sha256": "20f14d993fe3bd232384fcf9ed20eedab53c273c61eee8f7ebc7100d1fd0e290",
+      "nvars": 6727,
+      "nclauses": 36945,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 4,
+      "rep": [
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_04_r10.cnf",
+      "cnf_sha256": "637c34f5d698594069f838f82c107f38cd93e71d1e662ebe9a32411cb422a9ab",
+      "nvars": 6727,
+      "nclauses": 36939,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 5,
+      "rep": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_05_r10.cnf",
+      "cnf_sha256": "9f3127a25f17e1a96103fb25664552690696e5a0f90ae25d030a1c1bee298dab",
+      "nvars": 6727,
+      "nclauses": 36942,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 6,
+      "rep": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_06_r10.cnf",
+      "cnf_sha256": "ac4f74971970d827030ff9a58b963d1bb4cdd30d1503c131f57ba751cb35ff4a",
+      "nvars": 6718,
+      "nclauses": 36928,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 7,
+      "rep": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          0,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_07_r10.cnf",
+      "cnf_sha256": "ce427a45f4185781c230e7e8a363caa30525b1dd611a2248a8179784d7e50b50",
+      "nvars": 6718,
+      "nclauses": 36925,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 8,
+      "rep": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_08_r10.cnf",
+      "cnf_sha256": "c93f1856d033e7e7da5a60729f7611049b3d74642a99bf9fa02785cb6d656be8",
+      "nvars": 6718,
+      "nclauses": 36931,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 9,
+      "rep": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          0,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_09_r10.cnf",
+      "cnf_sha256": "579a6eba5f4152b9a34642380a2487010dd39fe3eff8f804d2ea606891f58049",
+      "nvars": 6718,
+      "nclauses": 36928,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 10,
+      "rep": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          0,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_10_r10.cnf",
+      "cnf_sha256": "7cee02192937592968e67fc72e45f54c5ee4e548bcf3576c9cc5d9202fb1816e",
+      "nvars": 6718,
+      "nclauses": 36928,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 11,
+      "rep": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          0,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_11_r10.cnf",
+      "cnf_sha256": "8e41482d9621faab73d81c1544f6e4d39aed5b132266d2fb025bfef89791fce6",
+      "nvars": 6718,
+      "nclauses": 36925,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 12,
+      "rep": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_12_r10.cnf",
+      "cnf_sha256": "b1f1b065efa4ca5637555a7e8c3eeac402b3482937c2278b0de75a486d22409a",
+      "nvars": 6709,
+      "nclauses": 36908,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 13,
+      "rep": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_13_r10.cnf",
+      "cnf_sha256": "f65606236f789710d80cce4ccda00bdd00baef2205fc664a6bc6782fd1ccbaf8",
+      "nvars": 6709,
+      "nclauses": 36911,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 14,
+      "rep": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "size": 3,
+      "members": [
+        [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_14_r10.cnf",
+      "cnf_sha256": "4efce440e2a8107283ef7e7405976f9fcbb3804e02e02297d0a9fe1017bdfed6",
+      "nvars": 6709,
+      "nclauses": 36908,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 15,
+      "rep": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          1,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_15_r10.cnf",
+      "cnf_sha256": "f4c20c44b0d667de1364cd3287dfb1488dff300d5193bee1b107d7ab7d5cce10",
+      "nvars": 6709,
+      "nclauses": 36911,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 16,
+      "rep": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_16_r10.cnf",
+      "cnf_sha256": "949a3ed2b8d0461879b2ab32031dabfac7f08fd88344e62fa5432b7533847d6a",
+      "nvars": 6709,
+      "nclauses": 36914,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "PENDING_COLAB",
+      "cms5_status": "PENDING_COLAB"
+    },
+    {
+      "orbit_id": 17,
+      "rep": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "size": 6,
+      "members": [
+        [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "a_basis_slice_ranks": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "b_basis_slice_ranks": [
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "cnf_file": "cnfs/orbit_17_r10.cnf",
+      "cnf_sha256": "4105faa02298efab0f1977d094bfc4b79ec68019c25b09592fd0ea441f695640",
+      "nvars": 6709,
+      "nclauses": 36911,
+      "lrat_file": null,
+      "lrat_sha256": null,
+      "lrat_verified": null,
+      "cadical_status": "TIMEOUT(125s)",
+      "cms5_status": "TIMEOUT(125s/RC=15)",
+      "cadical_probe_sec": 125.01,
+      "cadical_probe_stats": {
+        "conflicts": 1576560,
+        "decisions": 6213244,
+        "propagations": 332884242
+      },
+      "cms5_probe_sec": 133.28
+    }
+  ],
+  "verifier_elapsed_sec": 1.785
+}

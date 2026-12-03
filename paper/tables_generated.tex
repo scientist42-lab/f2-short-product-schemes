@@ -1,0 +1,84 @@
+% Auto-generated from ../table.json by paper/gen_tables_tex.py — do not edit by hand.
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Complete bilinear rank table over $\mathbb{F}_2$} (49 cells, $n=2,\dots,11$). Here Sch denotes the rank of our verified scheme. Bold LB indicates new mathematical lower bounds (beyond prior published bounds) proved in Sections~\ref{sec:p6-lean}--\ref{sec:p7-m68} and their cascading consequences; classical or previously established ranks re-certified or formalized in Lean~4 (such as $T_7 = 18$~\cite{CenkOzbudak2011,Wang2026}) remain unbolded. Bold Sch indicates verified schemes strictly below the best previously published upper bound (UB).}
+\label{tab:all-f2}
+\footnotesize
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrcl@{\hspace{14pt}}lrrrcl}
+\toprule
+\rowcolor{tblhdr} Cell & LB & UB & Sch & Gap & LB source & Cell & LB & UB & Sch & Gap & LB source \\
+\midrule
+$P_{2}$ & 3 & 3 & 3 & 0 & Pub. & $T_{10}$ & 24 & 31 & \textbf{30} & 6 & Pub. \\
+$T_{2}$ & 3 & 3 & 3 & 0 & Pub. & $C_{10}$ & \textbf{24} & 27 & 27 & 3 & Lean+5D J-ladder (ours) \\
+$C_{2}$ & 3 & 3 & 3 & 0 & Pub. & $P_{11}$ & 31 & 39 & 39 & 8 & Code table \\
+$P_{3}$ & 6 & 6 & 6 & 0 & Pub. & $T_{11}$ & 27 & 36 & \textbf{34} & 7 & Pub. \\
+$T_{3}$ & 5 & 5 & 5 & 0 & Pub. & $C_{11}$ & 28 & -- & 36 & 8 & Code table \\
+$C_{3}$ & 4 & 4 & 4 & 0 & Pub. & $M(4,5)$ & 9 & 9 & 9 & 0 & Derived, checked \\
+$P_{4}$ & 9 & 9 & 9 & 0 & Pub. & $M(4,6)$ & 9 & 9 & 9 & 0 & Derived, checked \\
+$T_{4}$ & 8 & 8 & 8 & 0 & Pub. & $M(5,6)$ & \textbf{12} & 12 & 12 & 0 & Lean-4 kernel (ours) \\
+$C_{4}$ & 8 & 8 & 8 & 0 & Pub. & $M(5,7)$ & 13 & 13 & 13 & 0 & SAT/LRAT (ours) \\
+$P_{5}$ & 13 & 13 & 13 & 0 & Pub. & $M(5,8)$ & 13 & 13 & 13 & 0 & SAT/LRAT (ours) \\
+$T_{5}$ & 11 & 11 & 11 & 0 & Pub. & $M(6,7)$ & \textbf{16} & 16 & 16 & 0 & Dual solver subst. (ours) \\
+$C_{5}$ & 10 & 10 & 10 & 0 & Pub. & $M(6,8)$ & \textbf{16} & 17 & 17 & 1 & Dual solver subst. (ours) \\
+$P_{6}$ & \textbf{17} & 17 & 17 & 0 & Lean-4 kernel (ours) & $M(6,9)$ & 16 & 17 & 17 & 1 & SAT/LRAT subst. (ours) \\
+$T_{6}$ & \textbf{14} & 14 & 14 & 0 & Lean-4 kernel (ours) & $M(6,10)$ & \textbf{17} & 17 & 17 & 0 & 6D Farkas + 4D (ours) \\
+$C_{6}$ & 12 & 12 & 12 & 0 & SAT/LRAT (ours) & $M(7,8)$ & \textbf{18} & 21 & \textbf{20} & 2 & Derived (ours) \\
+$P_{7}$ & \textbf{20} & 22 & 22 & 2 & Lean-4 kernel (ours) & $M(7,9)$ & \textbf{18} & 22 & \textbf{21} & 3 & Derived (ours) \\
+$T_{7}$ & 18 & 18 & 18 & 0 & Re-cert.\ (T1+3; \cite{CenkOzbudak2011,Wang2026}) & $M(7,10)$ & \textbf{18} & 22 & \textbf{21} & 3 & Derived (ours) \\
+$C_{7}$ & 13 & 13 & 13 & 0 & Pub. & $M(7,11)$ & 18 & 22 & 22 & 4 & Rank-profile LP (ours) \\
+$P_{8}$ & 21 & 26 & 26 & 5 & Pub. & $M(8,9)$ & \textbf{20} & 25 & \textbf{23} & 3 & Derived (ours) \\
+$T_{8}$ & \textbf{20} & 22 & 22 & 2 & Derived (ours) & $M(8,10)$ & \textbf{20} & 26 & \textbf{25} & 5 & Derived (ours) \\
+$C_{8}$ & \textbf{20} & 22 & 22 & 2 & Derived (ours) & $M(8,11)$ & \textbf{20} & 26 & \textbf{25} & 5 & Derived (ours) \\
+$P_{9}$ & 26 & 30 & 30 & 4 & Code table & $M(9,10)$ & 22 & 29 & \textbf{28} & 6 & Derived (pub.) \\
+$T_{9}$ & \textbf{22} & 26 & \textbf{25} & 3 & Derived (ours) & $M(9,11)$ & 22 & 30 & \textbf{29} & 7 & Derived (pub.) \\
+$C_{9}$ & 19 & 19 & 19 & 0 & Pub. & $M(10,11)$ & 25 & 34 & \textbf{32} & 7 & Derived (pub.) \\
+$P_{10}$ & 29 & 35 & 35 & 6 & Code table &  & & & & &  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Complete bilinear rank table over $\mathbb{F}_3$} (56 cells, $n=2,\dots,11$). Bold LB indicates new mathematical lower bounds proved in Sections~\ref{sec:p6-lean}--\ref{sec:p7-m68} ($P_6=15$, $P_7 \ge 17$, $P_9 \ge 22$, $P_{10} \ge 25$, $P_{11} \ge 27$ in pure Lean~4; $M(5,7)=M(5,8)=12$; $M(6,7)=14$, $T_7=16$, $C_6^-=14$, $C_7,C_7^- \ge 15$, $C_8^- \ge 17$, $C_{10} \ge 19$, $C_{10}^- \ge 20$ via pure-Lean Matroid-Union additivity from $\mathbb{F}_{81}=9$, and 16 pure-Lean cascading bounds); classical ranks newly formalized in Lean~4 (such as $C_8 = 11$) remain unbolded. Bold Sch indicates verified schemes strictly below the best previously published upper bound (UB); all 56 schemes pass exact tensor recomputation.}
+\label{tab:all-f3}
+\footnotesize
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrcl@{\hspace{14pt}}lrrrcl}
+\toprule
+\rowcolor{tblhdr} Cell & LB & UB & Sch & Gap & LB source & Cell & LB & UB & Sch & Gap & LB source \\
+\midrule
+$P_{2}$ & 3 & 3 & 3 & 0 & Pub. & $P_{9}$ & \textbf{22} & 27 & 27 & 5 & Lean-4 kernel (ours) \\
+$T_{2}$ & 3 & 3 & 3 & 0 & Pub. & $T_{9}$ & \textbf{20} & 26 & \textbf{23} & 3 & Lean F3Lemma23 (ours) \\
+$C_{2}$ & 2 & 2 & 2 & 0 & Pub. & $C_{9}$ & \textbf{20} & 26 & \textbf{23} & 3 & Lean F3Cascade (ours) \\
+$C_{2}^-$ & 3 & 3 & 3 & 0 & Pub. & $C_{9}^-$ & \textbf{20} & 26 & \textbf{23} & 3 & Lean F3Cascade (ours) \\
+$P_{3}$ & 6 & 6 & 6 & 0 & Pub. & $P_{10}$ & \textbf{25} & 31 & 31 & 6 & Lean-4 kernel (ours) \\
+$T_{3}$ & 5 & 5 & 5 & 0 & Pub. & $T_{10}$ & \textbf{22} & 31 & \textbf{26} & 4 & Lean F3Lemma23 (ours) \\
+$C_{3}$ & 5 & 5 & 5 & 0 & Pub. & $C_{10}$ & \textbf{19} & -- & 20 & 1 & Lean Matroid+Casc. (ours) \\
+$C_{3}^-$ & 5 & 5 & 5 & 0 & Pub. & $C_{10}^-$ & \textbf{20} & -- & 21 & 1 & Lean Matroid+F9 (ours) \\
+$P_{4}$ & 9 & 9 & 9 & 0 & Pub. & $P_{11}$ & \textbf{27} & 35 & 35 & 8 & Lean-4 kernel (ours) \\
+$T_{4}$ & 8 & 8 & 8 & 0 & Pub. & $T_{11}$ & \textbf{24} & 35 & \textbf{30} & 6 & Lean F3Lemma23 (ours) \\
+$C_{4}$ & 5 & 5 & 5 & 0 & Pub. & $C_{11}$ & \textbf{21} & -- & 23 & 2 & Lean DivAlg +10 (ours) \\
+$C_{4}^-$ & 6 & 6 & 6 & 0 & Pub. & $C_{11}^-$ & \textbf{21} & -- & 23 & 2 & Lean DivAlg +10 (ours) \\
+$P_{5}$ & 12 & 12 & 12 & 0 & Pub. & $M(4,5)$ & 8 & 9 & \textbf{8} & 0 & Derived (pub.) \\
+$T_{5}$ & 10 & 10 & 10 & 0 & Pub. & $M(4,6)$ & 9 & 9 & 9 & 0 & SAT/LRAT (ours) \\
+$C_{5}$ & 10 & 10 & 10 & 0 & Pub. & $M(5,6)$ & 11 & 12 & \textbf{11} & 0 & SAT/LRAT subst. (ours) \\
+$C_{5}^-$ & 10 & 10 & 10 & 0 & Pub. & $M(5,7)$ & \textbf{12} & 12 & 12 & 0 & Dual orbit+lift (ours) \\
+$P_{6}$ & \textbf{15} & 15 & 15 & 0 & Lean-4 kernel (ours) & $M(5,8)$ & \textbf{12} & 12 & 12 & 0 & Derived (ours) \\
+$T_{6}$ & 13 & 14 & \textbf{13} & 0 & SAT/LRAT subst. (ours) & $M(6,7)$ & \textbf{14} & 15 & \textbf{14} & 0 & Lean+3D-SAT (ours) \\
+$C_{6}$ & 10 & 10 & 10 & 0 & Pub. & $M(6,8)$ & \textbf{14} & 15 & 15 & 1 & Lean F3Cascade (ours) \\
+$C_{6}^-$ & \textbf{14} & 15 & \textbf{14} & 0 & Lean+5D lift (ours) & $M(6,9)$ & \textbf{14} & 15 & 15 & 1 & Lean F3Cascade (ours) \\
+$P_{7}$ & \textbf{17} & 19 & 19 & 2 & Lean-4 kernel (ours) & $M(6,10)$ & \textbf{14} & 15 & 15 & 1 & Lean F3Cascade (ours) \\
+$T_{7}$ & \textbf{16} & 18 & \textbf{16} & 0 & Lean F3Lemma23 (ours) & $M(7,8)$ & \textbf{16} & 19 & \textbf{17} & 1 & Lean F3Cascade (ours) \\
+$C_{7}$ & \textbf{15} & 16 & 16 & 1 & Lean+F729 (ours) & $M(7,9)$ & \textbf{16} & 19 & \textbf{18} & 2 & Lean F3Cascade (ours) \\
+$C_{7}^-$ & \textbf{15} & 16 & 16 & 1 & Lean+F729 (ours) & $M(7,10)$ & \textbf{16} & 19 & 19 & 3 & Lean F3Cascade (ours) \\
+$P_{8}$ & 19 & 23 & 23 & 4 & Code table & $M(7,11)$ & \textbf{16} & 19 & 19 & 3 & Lean F3Cascade (ours) \\
+$T_{8}$ & \textbf{18} & 22 & \textbf{19} & 1 & Lean F3Lemma23 (ours) & $M(8,9)$ & \textbf{18} & 23 & \textbf{21} & 3 & Lean F3Cascade (ours) \\
+$C_{8}$ & 11 & 11 & 11 & 0 & Formalized (Lean 4) & $M(9,10)$ & \textbf{20} & 27 & \textbf{24} & 4 & Lean F3Cascade (ours) \\
+$C_{8}^-$ & \textbf{17} & 18 & 18 & 1 & Lean Matroid+F81 (ours) & $M(10,11)$ & \textbf{22} & 31 & \textbf{28} & 6 & Lean F3Cascade (ours) \\
+\bottomrule
+\end{tabular}
+\end{table}
+

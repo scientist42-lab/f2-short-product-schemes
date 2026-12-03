@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Certified Bilinear Rank Bounds and Multiplication Schemes for Small Polynomial Products, Matrices, and Tensors over F2 and F3"
+message: "If you use these schemes, lower-bound certificates, or Lean 4 kernel proofs, please cite this repository."
+type: software
+version: "2026.12.02"
+authors:
+  - alias: "Scientist42"
+repository-code: "https://github.com/scientist42-lab/f2-short-product-schemes"
+license: MIT
+date-released: "2026-12-02"
+keywords:
+  - bilinear complexity
+  - tensor rank
+  - polynomial multiplication
+  - finite fields
+  - Lean 4
+  - formal verification
+  - SAT
+  - flip graph
+  - matrix multiplication
+  - quotient algebras
+  - group algebras
+  - matroid union
+  - direct-sum additivity

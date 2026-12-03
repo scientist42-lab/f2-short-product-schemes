@@ -1,0 +1,317 @@
+{
+  "problem": "F3: M(6,7) = 14 (complete 18-orbit proof via 1-orbit Stage-1 Aut_243 + 18-orbit Stage-2 Aut_6 + 180-orbit 3D-SAT@R=10 exact filter)",
+  "verdict": "PROVED_M67_EQ_14_AND_T7_EQ_16",
+  "total_orbits": 18,
+  "all_18_orbits_unsat": true,
+  "total_3d_orbits_solved_r10": 180,
+  "total_3d_codes_checked_r10": 522495,
+  "total_3d_nodes_r10": 10967148480,
+  "total_4d_raw_codes_filtered": 139224420,
+  "total_4d_survivors_after_3dsat": 0,
+  "total_wall_s": 181.51,
+  "orbits": [
+    {
+      "orbit_id": 0,
+      "rep": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.695
+    },
+    {
+      "orbit_id": 1,
+      "rep": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.723
+    },
+    {
+      "orbit_id": 2,
+      "rep": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.517
+    },
+    {
+      "orbit_id": 3,
+      "rep": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.81
+    },
+    {
+      "orbit_id": 4,
+      "rep": [
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.717
+    },
+    {
+      "orbit_id": 5,
+      "rep": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.576
+    },
+    {
+      "orbit_id": 6,
+      "rep": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.714
+    },
+    {
+      "orbit_id": 7,
+      "rep": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.679
+    },
+    {
+      "orbit_id": 8,
+      "rep": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.435
+    },
+    {
+      "orbit_id": 9,
+      "rep": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.592
+    },
+    {
+      "orbit_id": 10,
+      "rep": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.511
+    },
+    {
+      "orbit_id": 11,
+      "rep": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.244
+    },
+    {
+      "orbit_id": 12,
+      "rep": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 10.44
+    },
+    {
+      "orbit_id": 13,
+      "rep": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 10.288
+    },
+    {
+      "orbit_id": 14,
+      "rep": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.767
+    },
+    {
+      "orbit_id": 15,
+      "rep": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.817
+    },
+    {
+      "orbit_id": 16,
+      "rep": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.655
+    },
+    {
+      "orbit_id": 17,
+      "rep": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "raw_1d2d_codes": 7734690,
+      "survivors_after_3dsat": 0,
+      "survivor_verdicts": {},
+      "verdict": "UNSAT",
+      "filter_sec": 9.511
+    }
+  ],
+  "r9_all_204_3d_orbits_unsat_audit": {
+    "orbits_checked": 204,
+    "including_24_s4_orbits": true,
+    "c8_total": 0,
+    "r9_sat": 0,
+    "r9_unknown": 0,
+    "guarantees_y_u_in_0_1_at_r11": true
+  },
+  "clean_room_2nd_solver_audit": {
+    "solver": "clean_f3_check.c (plain uint8_t F_3 Gaussian elimination from scratch)",
+    "r9_unsat_matched": "70/70",
+    "r10_sat_matched": 15,
+    "r10_unsat_matched": 22,
+    "disagreements": 0
+  }
+}

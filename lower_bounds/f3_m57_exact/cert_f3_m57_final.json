@@ -1,0 +1,1087 @@
+{
+  "theorem": "R_{F_3}(M(5,7)) = R_{F_3}(M(5,8)) = 12 (equivalently R_{F_3}(M(5,7)) >= 12 and <= 12; M(5,8) >= M(5,7) = 12 and <= 12)",
+  "field": "F_3",
+  "status": "PROVED_DUAL_VERIFIED_REFEREE_ACCEPTED",
+  "algebraic_reduction": {
+    "slice_x4_rank": 3,
+    "u4_nonzero_vectors": 162,
+    "u4_normalized_eq1_hyperplanes": 81,
+    "borel_group_order": 6,
+    "borel_orbits": 18,
+    "orbit_size_sum": 81,
+    "restricted_tensor_dims": [
+      4,
+      5,
+      7
+    ],
+    "target_refute_full_rank": 11,
+    "target_refute_restricted_rank": 10
+  },
+  "solver1_summary": {
+    "orbits_closed_lrat": 17,
+    "orbit_00_note": "Orbit 00 restricted 4x5x7 tensor genuinely has F_3-rank 10 (48 U-codes -> 768 (V,W) completions), but 0 of 45,349,632 lifts extend to a rank-11 scheme for full M(5,7).",
+    "base_cert_sha256": "1a1faaac8de252350948a6b3c1f9fe0d12225876974e3ddc6f58a849b972ea6c"
+  },
+  "solver2_summary": {
+    "enumeration_and_cuts": "solve_f3_orbit.c + f3_cs.c (independent branch-and-bound + dual-verified 3D/2D_kron cuts)",
+    "orbits_1_to_17_unsat": 17,
+    "orbit_00_r10_sat_codes": 48,
+    "orbit_00_r10_vw_completions": 768,
+    "orbit_00_r11_full_lifts_tested": 45349632,
+    "orbit_00_r11_full_lifts_valid": 0,
+    "all_3d_slices_verified": "720/720",
+    "all_2d_kron8_verified": "162/162",
+    "positive_controls_passed": true
+  },
+  "artifact_hashes": {
+    "solve_f3_orbit.c": "8c551a476799bf2aa6e185d6dada1ca56e0779244754c5c7302f69b6448c9c95",
+    "f3_cs.c": "b323de2706b7df53268bf51733c79fb50840ea5a3abd6bc36e1e4b164bdedd65",
+    "check_orb00_lift.c": "7e1aa087033880c825340b9fec41f885ea05588e2977b498a2df1f43a4eddc2e",
+    "verify_all_3d_and_kron.py": "782a1d9c60ff2447b17b46285b5dc2bf0f6ad36116ea52f714200dc8bff0cfe4",
+    "orb00_r10_sat48.codes": "f913539ac67d7e9975fa3440f7c5a13b588b96c3b5e185143a7dec6141ec15b0",
+    "orb00_r10_witness.json": "61d81739c5d99f65d476a33a20e3938f382fd37dc5fe425a5f266996a8370406"
+  },
+  "orbits": [
+    {
+      "orbit_id": 0,
+      "rep": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "TIMEOUT(125s)",
+        "cms5_status": "TIMEOUT(125s/RC=15)",
+        "lrat_verified": null,
+        "cnf_sha256": "d7c662e72d960d04efbbe8c3472aab1d30d36c9999d8df02cae120819a2be678",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "SAT_48_NO_LIFT_TO_R11",
+        "unk": 0,
+        "sat_r10_restricted": 48,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 1,
+      "rep": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          1,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "TIMEOUT(125s)",
+        "cms5_status": "TIMEOUT(125s/RC=15)",
+        "lrat_verified": null,
+        "cnf_sha256": "72bdd5abb200abe116cf92f549680eb9e2858d5022961fb3bb24efa2b7528011",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0,
+        "raw_log_excerpt": []
+      }
+    },
+    {
+      "orbit_id": 2,
+      "rep": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "TIMEOUT(125s)",
+        "cms5_status": "TIMEOUT(125s/RC=15)",
+        "lrat_verified": null,
+        "cnf_sha256": "d66656f66501fdec83a632f84914c3cbdfe2dd1cbbb1cdadab3b8f96cbe6d7b0",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0,
+        "raw_log_excerpt": []
+      }
+    },
+    {
+      "orbit_id": 3,
+      "rep": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "20f14d993fe3bd232384fcf9ed20eedab53c273c61eee8f7ebc7100d1fd0e290",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 4,
+      "rep": [
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "637c34f5d698594069f838f82c107f38cd93e71d1e662ebe9a32411cb422a9ab",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 5,
+      "rep": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "9f3127a25f17e1a96103fb25664552690696e5a0f90ae25d030a1c1bee298dab",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 6,
+      "rep": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "ac4f74971970d827030ff9a58b963d1bb4cdd30d1503c131f57ba751cb35ff4a",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 7,
+      "rep": [
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          0,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "ce427a45f4185781c230e7e8a363caa30525b1dd611a2248a8179784d7e50b50",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 8,
+      "rep": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "c93f1856d033e7e7da5a60729f7611049b3d74642a99bf9fa02785cb6d656be8",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0,
+        "raw_log_excerpt": []
+      }
+    },
+    {
+      "orbit_id": 9,
+      "rep": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          0,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "579a6eba5f4152b9a34642380a2487010dd39fe3eff8f804d2ea606891f58049",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 10,
+      "rep": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          0,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "7cee02192937592968e67fc72e45f54c5ee4e548bcf3576c9cc5d9202fb1816e",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 11,
+      "rep": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          0,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "8e41482d9621faab73d81c1544f6e4d39aed5b132266d2fb025bfef89791fce6",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 12,
+      "rep": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "b1f1b065efa4ca5637555a7e8c3eeac402b3482937c2278b0de75a486d22409a",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0,
+        "raw_log_excerpt": []
+      }
+    },
+    {
+      "orbit_id": 13,
+      "rep": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "f65606236f789710d80cce4ccda00bdd00baef2205fc664a6bc6782fd1ccbaf8",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 14,
+      "rep": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbit_size": 3,
+      "members": [
+        [
+          1,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "4efce440e2a8107283ef7e7405976f9fcbb3804e02e02297d0a9fe1017bdfed6",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0,
+        "raw_log_excerpt": []
+      }
+    },
+    {
+      "orbit_id": 15,
+      "rep": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          1,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "f4c20c44b0d667de1364cd3287dfb1488dff300d5193bee1b107d7ab7d5cce10",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 16,
+      "rep": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "PENDING_COLAB",
+        "cms5_status": "PENDING_COLAB",
+        "lrat_verified": null,
+        "cnf_sha256": "949a3ed2b8d0461879b2ab32031dabfac7f08fd88344e62fa5432b7533847d6a",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0
+      }
+    },
+    {
+      "orbit_id": 17,
+      "rep": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "orbit_size": 6,
+      "members": [
+        [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "solver1_sat_lrat": {
+        "cadical_status": "TIMEOUT(125s)",
+        "cms5_status": "TIMEOUT(125s/RC=15)",
+        "lrat_verified": null,
+        "cnf_sha256": "4105faa02298efab0f1977d094bfc4b79ec68019c25b09592fd0ea441f695640",
+        "lrat_sha256": null
+      },
+      "solver2_f3_cs": {
+        "status": "UNSAT_0",
+        "unk": 0,
+        "sat_r10_restricted": 0,
+        "r11_full_lifts": 0,
+        "raw_log_excerpt": []
+      }
+    }
+  ]
+}

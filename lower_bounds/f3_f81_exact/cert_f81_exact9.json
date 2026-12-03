@@ -1,0 +1,29 @@
+{
+  "problem": "Field_F81_F3",
+  "field": "F3",
+  "dims": [
+    4,
+    4,
+    4
+  ],
+  "modulus_poly": [
+    2,
+    0,
+    1,
+    0,
+    1
+  ],
+  "proved_lb": 9,
+  "verified_ub": 9,
+  "exact": true,
+  "aut_order": 320,
+  "primitive_root_gen": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "status_r8": "UNSAT",
+  "n_codes_r8": 189540,
+  "positive_control_scheme": "schemes/tensors/Field_F81_F3_r9.json"
+}

@@ -1,0 +1,405 @@
+{
+  "problem": "MatMul_2x3x4_F2",
+  "field": "F2",
+  "dims": [
+    6,
+    12,
+    8
+  ],
+  "proved_lb": 18,
+  "verified_ub": 20,
+  "method": "GL_2 x GL_3 2-orbit collapse + Orbit B 5D exact Fraction Farkas (rk>=17) + Orbit A 3-row-cut pigeonhole (2r>=36)",
+  "verified_isotopy_generators": 5,
+  "orbit_A_rk1_size": 21,
+  "orbit_B_rk2_size": 42,
+  "orbit_B_rep": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "orbit_B_T5_basis": 4,
+  "orbit_B_T5_lb_int": 17,
+  "orbit_B_T5_lb_q": "8650788/524291",
+  "orbit_B_T5_farkas_cert": {
+    "kind": "projective_farkas",
+    "q": 2,
+    "mode": 0,
+    "orig_dims": [
+      5,
+      12,
+      8
+    ],
+    "concise_dims": [
+      5,
+      12,
+      8
+    ],
+    "n_pg": 31,
+    "n_rows_total": 9152,
+    "lb_q": "8650788/524291",
+    "lb_int": 17,
+    "primal_float": 16.5,
+    "dual_support": [
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            0,
+            4,
+            16
+          ]
+        },
+        "rhs": 24,
+        "lam": "31053/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            0,
+            21,
+            29
+          ]
+        },
+        "rhs": 24,
+        "lam": "47663/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            2,
+            6,
+            18
+          ]
+        },
+        "rhs": 24,
+        "lam": "15978/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            2,
+            18,
+            22
+          ]
+        },
+        "rhs": 24,
+        "lam": "5958/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            2,
+            24,
+            26
+          ]
+        },
+        "rhs": 24,
+        "lam": "7944/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            2,
+            25,
+            27
+          ]
+        },
+        "rhs": 24,
+        "lam": "70411/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            4,
+            16,
+            20
+          ]
+        },
+        "rhs": 24,
+        "lam": "38094/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            6,
+            11,
+            13
+          ]
+        },
+        "rhs": 24,
+        "lam": "49829/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            6,
+            12,
+            14
+          ]
+        },
+        "rhs": 24,
+        "lam": "8395/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            6,
+            18,
+            22
+          ]
+        },
+        "rhs": 24,
+        "lam": "21665/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            8,
+            12,
+            28
+          ]
+        },
+        "rhs": 24,
+        "lam": "28706/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            8,
+            14,
+            22
+          ]
+        },
+        "rhs": 24,
+        "lam": "8666/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            8,
+            24,
+            28
+          ]
+        },
+        "rhs": 24,
+        "lam": "15978/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            9,
+            12,
+            17
+          ]
+        },
+        "rhs": 24,
+        "lam": "21394/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            9,
+            13,
+            29
+          ]
+        },
+        "rhs": 24,
+        "lam": "26810/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            9,
+            25,
+            29
+          ]
+        },
+        "rhs": 24,
+        "lam": "5958/524291"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            12,
+            14,
+            22
+          ]
+        },
+        "rhs": 24,
+        "lam": "25817/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            12,
+            17,
+            25
+          ]
+        },
+        "rhs": 24,
+        "lam": "18957/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            13,
+            21,
+            28
+          ]
+        },
+        "rhs": 24,
+        "lam": "21665/1048582"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            18,
+            24,
+            26
+          ]
+        },
+        "rhs": 24,
+        "lam": "1905/36158"
+      },
+      {
+        "meta": {
+          "type": "k3_V",
+          "pts": [
+            22,
+            27,
+            29
+          ]
+        },
+        "rhs": 24,
+        "lam": "5416/524291"
+      }
+    ]
+  },
+  "orbit_A_row_cuts": [
+    {
+      "row_vec_a": [
+        1,
+        0
+      ],
+      "R_a_basis": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B_flattening_rank": 12,
+      "killed_rk1_count": 7
+    },
+    {
+      "row_vec_a": [
+        0,
+        1
+      ],
+      "R_a_basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "B_flattening_rank": 12,
+      "killed_rk1_count": 7
+    },
+    {
+      "row_vec_a": [
+        1,
+        1
+      ],
+      "R_a_basis": [
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "B_flattening_rank": 12,
+      "killed_rk1_count": 7
+    }
+  ],
+  "positive_control_scheme": "schemes/tensors/MatMul_2x3x4_F2_r20.json"
+}

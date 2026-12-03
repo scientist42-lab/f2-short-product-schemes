@@ -1,0 +1,251 @@
+name = "f2_schemata_kernel"
+defaultTargets = ["Lemma23", "F3Lemma23", "F3AlgebraCascade", "DirectSumMatroid", "DivisionDirectSum", "F3Cneg6Symmetry", "F3F729Symmetry", "M67Symmetry", "F3M67Symmetry", "BilinearGeneralizations", "GroupAlgebraLadder", "P4Kernel", "P5Kernel", "P6Kernel", "P6Controls", "F3P6Kernel", "F3P6Controls", "M56Kernel", "P7Kernel", "P7Controls", "MatMulKernel", "F3P7P9Bounds", "F3P10Bounds", "F3P11Bounds", "Solution", "SolutionExtensions"]
+
+[[lean_lib]]
+name = "Meaning"
+srcDir = "lemmas"
+
+[[lean_lib]]
+name = "Spec"
+srcDir = "."
+roots = ["Spec"]
+
+[[lean_lib]]
+name = "CoreLemmas"
+srcDir = "core"
+roots = ["CoreLemmas"]
+
+[[lean_lib]]
+name = "F3Meaning"
+srcDir = "core"
+roots = ["F3Meaning"]
+
+[[lean_lib]]
+name = "Lemma23"
+srcDir = "core"
+roots = ["Lemma23"]
+
+[[lean_lib]]
+name = "F3Lemma23"
+srcDir = "core"
+roots = ["F3Lemma23"]
+
+[[lean_lib]]
+name = "F3AlgebraCascade"
+srcDir = "core"
+roots = ["F3AlgebraCascade"]
+
+[[lean_lib]]
+name = "F3Cneg6Symmetry"
+srcDir = "core"
+roots = ["F3Cneg6Symmetry"]
+
+[[lean_lib]]
+name = "F3F729Symmetry"
+srcDir = "core"
+roots = ["F3F729Symmetry"]
+
+[[lean_lib]]
+name = "P4Kernel"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P4Kernel"]
+
+[[lean_lib]]
+name = "P5Kernel"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P5Kernel"]
+
+[[lean_lib]]
+name = "P6Irred5"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P6Irred5"]
+
+[[lean_lib]]
+name = "P6Core"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P6Core"]
+
+[[lean_lib]]
+name = "P6CertData"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P6CertData"]
+
+[[lean_lib]]
+name = "P6Kernel"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P6Kernel"]
+
+[[lean_lib]]
+name = "P6Controls"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P6Controls"]
+
+[[lean_lib]]
+name = "M67Symmetry"
+srcDir = "p4_p5_p6_kernel"
+roots = ["M67Symmetry"]
+
+[[lean_lib]]
+name = "F3M67Symmetry"
+srcDir = "p4_p5_p6_kernel"
+roots = ["F3M67Symmetry"]
+
+[[lean_lib]]
+name = "F3P6Tables"
+srcDir = "p4_p5_p6_kernel"
+roots = ["F3P6Tables"]
+
+[[lean_lib]]
+name = "F3P6Irred5"
+srcDir = "p4_p5_p6_kernel"
+roots = ["F3P6Irred5"]
+
+[[lean_lib]]
+name = "F3P6Core"
+srcDir = "p4_p5_p6_kernel"
+roots = ["F3P6Core"]
+
+[[lean_lib]]
+name = "F3P6CertData"
+srcDir = "p4_p5_p6_kernel"
+roots = ["F3P6CertData"]
+
+[[lean_lib]]
+name = "F3P6Kernel"
+srcDir = "p4_p5_p6_kernel"
+roots = ["F3P6Kernel"]
+
+[[lean_lib]]
+name = "F3P6Controls"
+srcDir = "p4_p5_p6_kernel"
+roots = ["F3P6Controls"]
+
+[[lean_lib]]
+name = "M56Kernel"
+srcDir = "p4_p5_p6_kernel"
+roots = ["M56Kernel"]
+
+[[lean_lib]]
+name = "P7Irred6"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7Irred6"]
+
+[[lean_lib]]
+name = "P7Core"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7Core"]
+
+[[lean_lib]]
+name = "P7CertData1"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7CertData1"]
+
+[[lean_lib]]
+name = "P7CertData2"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7CertData2"]
+
+[[lean_lib]]
+name = "P7CheckS1"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7CheckS1"]
+
+[[lean_lib]]
+name = "P7CheckS2A"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7CheckS2A"]
+
+[[lean_lib]]
+name = "P7CheckS2B"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7CheckS2B"]
+
+[[lean_lib]]
+name = "P7CheckS2C"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7CheckS2C"]
+
+[[lean_lib]]
+name = "P7CheckS2D"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7CheckS2D"]
+
+[[lean_lib]]
+name = "P7Kernel"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7Kernel"]
+
+[[lean_lib]]
+name = "P7Controls"
+srcDir = "p4_p5_p6_kernel"
+roots = ["P7Controls"]
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "."
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+srcDir = "."
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "SpecExtensions"
+srcDir = "."
+roots = ["SpecExtensions"]
+
+[[lean_lib]]
+name = "ChallengeExtensions"
+srcDir = "."
+roots = ["ChallengeExtensions"]
+
+[[lean_lib]]
+name = "SolutionExtensions"
+srcDir = "."
+roots = ["SolutionExtensions"]
+
+[[lean_lib]]
+name = "BilinearGeneralizations"
+srcDir = "core"
+roots = ["BilinearGeneralizations"]
+
+[[lean_lib]]
+name = "MatMulKernel"
+srcDir = "p4_p5_p6_kernel"
+roots = ["MatMulKernel"]
+
+[[lean_lib]]
+name = "F3PolyIrredCore"
+srcDir = "core"
+roots = ["F3PolyIrredCore"]
+
+[[lean_lib]]
+name = "F3P7P9Bounds"
+srcDir = "core"
+roots = ["F3P7P9Bounds"]
+
+[[lean_lib]]
+name = "F3P10Bounds"
+srcDir = "core"
+roots = ["F3P10Bounds"]
+
+[[lean_lib]]
+name = "F3P11Bounds"
+srcDir = "core"
+roots = ["F3P11Bounds"]
+
+[[lean_lib]]
+name = "GroupAlgebraLadder"
+srcDir = "core"
+roots = ["GroupAlgebraLadder"]
+
+[[lean_lib]]
+name = "DirectSumMatroid"
+srcDir = "core"
+roots = ["DirectSumMatroid"]
+
+[[lean_lib]]
+name = "DivisionDirectSum"
+srcDir = "core"
+roots = ["DivisionDirectSum"]

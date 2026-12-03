@@ -1,0 +1,66 @@
+# Python caches & environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Lean 4 build artifacts
+*.olean
+*.ilean
+*.trace
+.lake/
+
+# SAT & temporary solver workdirs
+*.lrat
+*.cnf
+regen/
+work/
+!lower_bounds/general_lp/work/
+lower_bounds/general_lp/work/*
+!lower_bounds/general_lp/work/certs/
+work_faelle/
+
+# Compiled C/C++ binaries & objects
+*.o
+*.so
+*.dylib
+a.out
+flip_f2
+flip_f3
+flip_sparse_f3
+flip_comm
+vs3
+vs3_sym
+f3_cs
+f3_cs10
+cs2
+cs2_fast12
+enum_*
+!enum_*.c
+prefilter_m67
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.toc
+*.bbl
+!paper/main.bbl
+*.blg
+*.out
+*.synctex.gz
+*.xdv
+*.lof
+*.lot
+*.nav
+*.snm
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/

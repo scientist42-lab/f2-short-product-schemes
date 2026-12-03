@@ -1,0 +1,127 @@
+{
+  "kind": "projective_farkas",
+  "q": 2,
+  "mode": 0,
+  "orig_dims": [
+    4,
+    4,
+    4
+  ],
+  "concise_dims": [
+    4,
+    4,
+    4
+  ],
+  "n_pg": 15,
+  "n_rows_total": 942,
+  "lb_q": "27/4",
+  "lb_int": 7,
+  "primal_float": 6.75,
+  "dual_support": [
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          0,
+          5
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          1,
+          8
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          2,
+          12
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          3,
+          8
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          4,
+          10
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          5,
+          7
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          5,
+          8
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          6,
+          9
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          6,
+          10
+        ]
+      },
+      "rhs": 6,
+      "lam": "1/8"
+    }
+  ],
+  "tensor_spec": {
+    "kind": "matmul",
+    "m": 2,
+    "n": 2,
+    "p": 2
+  }
+}

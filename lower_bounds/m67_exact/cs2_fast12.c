@@ -1,0 +1,304 @@
+// Ultra-compact L1-cache-resident specialization of cs2_fast for DIMS="1 2" (NB=6 -> max 12 bits!).
+// 100% identical algorithm and node counts to `DIMS="1 2" cs2`, with `sizeof(ES) = 56 bytes`
+// (entire 186-subspace state = 10.4 KB, fits completely inside 32 KB L1d cache!).
+// Also includes independent direct tensor verification on every SAT leaf.
+//
+// Usage: cs2_fast12 TENSOR CODES R CAP SHARD NSHARDS [INDEXFILE] [--summary-only]
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <stdint.h>
+#include <time.h>
+
+typedef uint64_t u64;
+typedef uint32_t u32;
+typedef uint16_t u16;
+
+static int D, NB, M, R, NA;
+static int T[8][8];
+#define MAXE 200
+
+typedef struct {
+    u16 P[12], Dm[12];
+    u16 pmask, dmask;
+    int8_t dp, dd, k, pad;
+} ES; // 56 bytes!
+
+static int NE;
+static int Eact[MAXE][2];
+static int Edim[MAXE];
+static u16 F0[MAXE][8];
+
+static int uActLen[64];
+static uint8_t uAct[64][MAXE];
+static u16 xvec_bit[MAXE][64][6];
+
+static int u[16], ncls, clsU[16], clsCnt[16], clsTerm0[16], vv[16], asg[16], lo[16];
+static long long nodes;
+static double tstart, tlimit;
+static int timed_out, sol_found, solw[16];
+
+static ES saved_es[20][MAXE];
+
+static double now(void) {
+    struct timespec ts;
+    clock_gettime(CLOCK_MONOTONIC, &ts);
+    return ts.tv_sec + ts.tv_nsec * 1e-9;
+}
+
+static inline u16 reducef12(const u16 *B, u16 bmask, u16 x) {
+    u32 m = (u32)(x & bmask);
+    while (m) {
+        int h = 31 - __builtin_clz(m);
+        x ^= B[h];
+        m = (u32)(x & bmask) & ((1u << h) - 1u);
+    }
+    return x;
+}
+
+static inline int addvec12(u16 *B, u16 *bmask, u16 x) {
+    while (x) {
+        int h = 31 - __builtin_clz((u32)x);
+        if ((*bmask >> h) & 1u) {
+            x ^= B[h];
+        } else {
+            B[h] = x;
+            *bmask |= (u16)(1u << h);
+            return 1;
+        }
+    }
+    return 0;
+}
+
+static int leaf(void) {
+    u32 rows[64]; int nr = 0;
+    for (int i = 0; i < D; i++)
+        for (int j = 0; j < NB; j++) {
+            u32 c = 0;
+            for (int t = 0; t < R; t++) if (((u[t] >> i) & 1) && ((vv[t] >> j) & 1)) c |= 1u << t;
+            rows[nr++] = c | ((u32)T[i][j] << R);
+        }
+    int piv[16], prow[16], np = 0, used[64] = {0};
+    for (int t = 0; t < R; t++) {
+        int p = -1;
+        for (int r = 0; r < nr; r++) if (!used[r] && ((rows[r] >> t) & 1u)) { p = r; break; }
+        if (p < 0) continue;
+        used[p] = 1;
+        for (int r = 0; r < nr; r++) if (r != p && ((rows[r] >> t) & 1u)) rows[r] ^= rows[p];
+        piv[np] = t; prow[np] = p; np++;
+    }
+    for (int r = 0; r < nr; r++) if (!used[r] && (rows[r] >> R)) return 0;
+    for (int t = 0; t < R; t++) solw[t] = 0;
+    for (int q = 0; q < np; q++) solw[piv[q]] = (int)(rows[prow[q]] >> R);
+    for (int i = 0; i < D; i++)
+        for (int j = 0; j < NB; j++) {
+            int acc = 0;
+            for (int t = 0; t < R; t++) if (((u[t] >> i) & 1) && ((vv[t] >> j) & 1)) acc ^= solw[t];
+            if (acc != T[i][j]) return 0;
+        }
+    return 1;
+}
+
+static u64 FULL;
+
+static void rec(ES *st, int depth) {
+    if (timed_out) return;
+    nodes++;
+    if ((nodes & 255) == 0 && now() - tstart > tlimit) { timed_out = 1; return; }
+    if (depth == R) { if (leaf()) sol_found = 1; return; }
+
+    int best = -1, bestc = 1 << 30;
+    u64 bestm = 0;
+    for (int c = 0; c < ncls; c++) {
+        if (asg[c] >= clsCnt[c]) continue;
+        u64 mask = FULL & (~0ULL << lo[c]);
+        int uc = clsU[c];
+        int na = uActLen[uc];
+        const uint8_t *al = uAct[uc];
+        for (int ai = 0; ai < na && mask; ai++) {
+            int e = al[ai];
+            const ES *s = &st[e];
+            if (s->dd - s->dp != s->k) continue;
+            const u16 *xb = xvec_bit[e][uc];
+            u16 rP[6], rD[6];
+            u16 pm = s->pmask, dm = s->dmask;
+            for (int j = 0; j < NB; j++) {
+                u16 g = xb[j];
+                rP[j] = reducef12(s->P, pm, g);
+                rD[j] = reducef12(s->Dm, dm, g);
+            }
+            u64 ok = 0;
+            u16 aP[64], aD[64];
+            aP[0] = 0; aD[0] = 0;
+            int lim = 1 << NB;
+            for (int v = 1; v < lim; v++) {
+                int j = __builtin_ctz(v);
+                int prev = v & (v - 1);
+                u16 pv = aP[prev] ^ rP[j];
+                u16 dv = aD[prev] ^ rD[j];
+                aP[v] = pv;
+                aD[v] = dv;
+                if (dv == 0 && pv != 0) ok |= 1ULL << v;
+            }
+            mask &= ok;
+        }
+        int pc = __builtin_popcountll(mask);
+        if (pc < bestc) {
+            bestc = pc; best = c; bestm = mask;
+            if (pc == 0) return;
+        }
+    }
+
+    int c = best, uc = clsU[c], term = clsTerm0[c] + asg[c], savelo = lo[c];
+    int na = uActLen[uc];
+    const uint8_t *al = uAct[uc];
+    ES *sv = saved_es[depth];
+    for (int ai = 0; ai < na; ai++) sv[ai] = st[al[ai]];
+
+    u64 m = bestm;
+    while (m) {
+        int v = __builtin_ctzll(m); m &= m - 1;
+        int ok = 1;
+        for (int ai = 0; ai < na; ai++) {
+            int e = al[ai];
+            ES *s = &st[e];
+            *s = sv[ai];
+            const u16 *xb = xvec_bit[e][uc];
+            u16 x = 0;
+            for (int vm = v; vm; vm &= vm - 1) x ^= xb[__builtin_ctz(vm)];
+            s->dp += (int8_t)addvec12(s->P, &s->pmask, x);
+            s->dd += (int8_t)addvec12(s->Dm, &s->dmask, x);
+            s->k--;
+            if (s->dd - s->dp > s->k) { ok = 0; break; }
+        }
+        if (ok) {
+            vv[term] = v; asg[c]++; lo[c] = v;
+            rec(st, depth + 1);
+            asg[c]--; lo[c] = savelo;
+        }
+        if (sol_found || timed_out) break;
+    }
+    for (int ai = 0; ai < na; ai++) st[al[ai]] = sv[ai];
+}
+
+int main(int argc, char **argv) {
+    if (argc < 7) return 2;
+    FILE *ft = fopen(argv[1], "r"); if (!ft || fscanf(ft, "%d %d %d", &D, &NB, &M) != 3) return 2;
+    if (NB > 6 || D > 5) { fprintf(stderr, "cs2_fast12 requires NB<=6, D<=5\n"); return 2; }
+    for (int i = 0; i < D; i++) for (int j = 0; j < NB; j++) if (fscanf(ft, "%d", &T[i][j]) != 1) return 2;
+    fclose(ft);
+    NA = (1 << D) - 1; R = atoi(argv[3]); tlimit = atof(argv[4]);
+    int shard = atoi(argv[5]), nsh = atoi(argv[6]);
+    int summary_only = 0;
+    const char *idxfile = NULL;
+    for (int a = 7; a < argc; a++) {
+        if (!strcmp(argv[a], "--summary-only")) summary_only = 1;
+        else idxfile = argv[a];
+    }
+    FULL = (NB == 6) ? ~0ULL : ((1ULL << (1 << NB)) - 1ULL);
+
+    // Enumerate all 1D and 2D subspaces of F_2^D (31 + 155 = 186 for D=5)
+    NE = 0;
+    for (int a = 1; a <= NA; a++) { Edim[NE] = 1; Eact[NE][0] = a; NE++; }
+    for (int a = 1; a <= NA; a++)
+        for (int b = a + 1; b <= NA; b++) {
+            int c = a ^ b;
+            if (c < b) continue;
+            Edim[NE] = 2; Eact[NE][0] = a; Eact[NE][1] = b; NE++;
+        }
+    for (int e = 0; e < NE; e++)
+        for (int c = 0; c < M; c++) {
+            u16 vec = 0;
+            for (int s = 0; s < Edim[e]; s++) {
+                int a = Eact[e][s], col = 0;
+                for (int j = 0; j < NB; j++) {
+                    int bit = 0; for (int i = 0; i < D; i++) if ((a >> i) & 1) bit ^= (T[i][j] >> c) & 1;
+                    col |= bit << j;
+                }
+                vec |= (u16)(col << (s * NB));
+            }
+            F0[e][c] = vec;
+        }
+    for (int uu = 1; uu <= NA; uu++) {
+        uActLen[uu] = 0;
+        for (int e = 0; e < NE; e++) {
+            int act = 0;
+            for (int s = 0; s < Edim[e]; s++) if (__builtin_parity(uu & Eact[e][s])) { act = 1; break; }
+            if (!act) continue;
+            uAct[uu][uActLen[uu]++] = (uint8_t)e;
+            for (int j = 0; j < NB; j++) {
+                u16 x = 0;
+                for (int s = 0; s < Edim[e]; s++) if (__builtin_parity(uu & Eact[e][s])) x |= (u16)((1u << j) << (s * NB));
+                xvec_bit[e][uu][j] = x;
+            }
+        }
+    }
+    static ES st_base[MAXE];
+    for (int e = 0; e < NE; e++) {
+        memset(&st_base[e], 0, sizeof(ES));
+        for (int c = 0; c < M; c++) st_base[e].dd += (int8_t)addvec12(st_base[e].Dm, &st_base[e].dmask, F0[e][c]);
+    }
+
+    static int (*codes)[16]; int ncodes = 0, cap = 1 << 16; codes = malloc(sizeof(int[16]) * cap);
+    FILE *fc = fopen(argv[2], "r"); char line[512];
+    while (fgets(line, sizeof line, fc)) {
+        int n = 0; char *p = line, *e2;
+        while (1) { long x = strtol(p, &e2, 10); if (e2 == p) break; if (n < 16) codes[ncodes][n] = (int)x; n++; p = e2; }
+        if (n == 0) continue;
+        if (n != R) { fprintf(stderr, "bad line\n"); return 2; }
+        ncodes++; if (ncodes >= cap) { cap *= 2; codes = realloc(codes, sizeof(int[16]) * cap); }
+    }
+    fclose(fc);
+    int *idx; int nidx = 0;
+    if (idxfile) {
+        FILE *fi = fopen(idxfile, "r"); idx = malloc(sizeof(int) * 4000000);
+        int x; while (fscanf(fi, "%d", &x) == 1) idx[nidx++] = x; fclose(fi);
+    } else {
+        idx = malloc(sizeof(int) * ncodes); for (int i = 0; i < ncodes; i++) idx[nidx++] = i;
+    }
+
+    ES st0[MAXE];
+    long long sat = 0, unsat = 0, unk = 0, tot_nodes = 0;
+    double T0 = now();
+    for (int q = 0; q < nidx; q++) {
+        if (q % nsh != shard) continue;
+        int i = idx[q];
+        memcpy(u, codes[i], sizeof(int) * R);
+        for (int x = 1; x < R; x++) { int y = u[x], z = x - 1; while (z >= 0 && u[z] > y) { u[z + 1] = u[z]; z--; } u[z + 1] = y; }
+        ncls = 0;
+        for (int t = 0; t < R; t++) {
+            if (t > 0 && u[t] == u[t - 1]) clsCnt[ncls - 1]++;
+            else { clsU[ncls] = u[t]; clsCnt[ncls] = 1; clsTerm0[ncls] = t; ncls++; }
+        }
+        for (int c = 0; c < ncls; c++) { asg[c] = 0; lo[c] = 0; }
+        memcpy(st0, st_base, sizeof(ES) * NE);
+        for (int t = 0; t < R; t++) {
+            int uu = u[t], na = uActLen[uu];
+            const uint8_t *al = uAct[uu];
+            for (int ai = 0; ai < na; ai++) st0[al[ai]].k++;
+        }
+        int feasible = 1;
+        for (int e = 0; e < NE; e++) if (st0[e].dd > st0[e].k) { feasible = 0; break; }
+        nodes = 0; timed_out = 0; sol_found = 0; tstart = now();
+        if (feasible) rec(st0, 0);
+        double dt = now() - tstart;
+        tot_nodes += nodes;
+        if (sol_found) sat++; else if (timed_out) unk++; else unsat++;
+        if (!summary_only) {
+            const char *ans = sol_found ? "SAT" : (timed_out ? "UNKNOWN" : "UNSAT");
+            printf("{\"i\":%d,\"a\":\"%s\",\"s\":%.4f,\"n\":%lld", i, ans, dt, nodes);
+            if (sol_found) {
+                printf(",\"scheme\":[["); for (int t = 0; t < R; t++) printf("%s%d", t ? "," : "", u[t]);
+                printf("],["); for (int t = 0; t < R; t++) printf("%s%d", t ? "," : "", vv[t]);
+                printf("],["); for (int t = 0; t < R; t++) printf("%s%d", t ? "," : "", solw[t]);
+                printf("]]");
+            }
+            printf("}\n");
+        }
+    }
+    if (summary_only) {
+        printf("cs2_fast12 summary: cases=%lld SAT=%lld UNSAT=%lld UNK=%lld nodes=%lld sec=%.3f\n",
+               sat + unsat + unk, sat, unsat, unk, tot_nodes, now() - T0);
+    }
+    return 0;
+}

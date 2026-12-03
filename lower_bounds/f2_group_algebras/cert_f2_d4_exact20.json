@@ -1,0 +1,55 @@
+{
+  "problem": "Group_D4_F2",
+  "field": 2,
+  "dims": [
+    8,
+    8,
+    8
+  ],
+  "proved_lb": 20,
+  "verified_ub": 20,
+  "status": "exact",
+  "method": "3-step I^3-Ideal Elimination Ladder + full 512-element Aut_alg(F_2[D_4]) single-orbit collapse of all 4,096 5D complements to canonical V_5 + 155 exact 3D-SAT tables (35 orbits) + C enumerator + 128-unit right-associativity symmetry breaking in vs3_sym",
+  "I2_dim": 5,
+  "I3_dim": 3,
+  "aut_alg_order": 512,
+  "verified_aut_alg_generators": 7,
+  "verified_left_units": 128,
+  "verified_right_units": 128,
+  "total_normalized_5d_complements": 4096,
+  "n_5d_orbits": 1,
+  "v5_stabilizer_order": 2,
+  "canonical_v5_basis_masks": [
+    1,
+    3,
+    17,
+    5,
+    51
+  ],
+  "n_3d_subspaces_in_v5": 155,
+  "n_3d_orbits_in_v5": 35,
+  "total_r16_raw_codes": 145635,
+  "total_r16_after_155x3d_sat": 85955,
+  "total_r16_sat": 0,
+  "total_r16_unsat": 85955,
+  "total_r16_abort": 0,
+  "total_nodes_vs3_sym": 26367038,
+  "solve_5d_sec": 7.37,
+  "total_4d_farkas_bb_nodes": 31,
+  "vanilla_vs3_crosscheck_200": {
+    "checked": 200,
+    "sat": 0,
+    "unsat": 200,
+    "abort": 0
+  },
+  "elapsed_sec": 77.0,
+  "positive_control": {
+    "scheme_file": "schemes/tensors/Group_D4_F2_r20.json",
+    "rank": 20,
+    "verified_exact": true,
+    "i3_elim_5d_rank": 17,
+    "v5_mapped_pos17_vs3_sat": true,
+    "v5_mapped_pos17_vs3_sym_sat": true,
+    "all_128_right_unit_isotopies_verified_on_v5_model": true
+  }
+}

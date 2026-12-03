@@ -1,0 +1,2 @@
+{"cell": "F3:M4_5", "step": 1, "r": 6, "vars": 10927, "clauses": 50253, "cap": 600, "time": "19:49:02", "status": "UNSAT", "wall_s": 0.04}
+{"cell": "F3:M4_5", "step": 1, "r": 7, "vars": 13237, "clauses": 60166, "cap": 600, "time": "19:49:03", "status": "SAT", "wall_s": 3.7, "model_valid": true}

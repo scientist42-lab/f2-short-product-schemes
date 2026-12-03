@@ -1,0 +1,41 @@
+{
+  "kind": "macwilliams",
+  "q": 2,
+  "mode": 0,
+  "concise_d": 4,
+  "excluded_r": 7,
+  "lb_int": 8,
+  "total": 15,
+  "bound": "7",
+  "profile": {
+    "4": 15
+  },
+  "y": [
+    "7",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "z": {
+    "1": "2",
+    "2": "2",
+    "3": "2"
+  },
+  "orig_dims": [
+    4,
+    4,
+    4
+  ],
+  "concise_dims": [
+    4,
+    4,
+    4
+  ],
+  "tensor_spec": {
+    "kind": "quotient",
+    "modulus": [1, 1, 0, 0, 1]
+  }
+}

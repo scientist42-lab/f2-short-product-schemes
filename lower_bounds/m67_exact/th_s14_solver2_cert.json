@@ -1,0 +1,80 @@
+{
+  "theorem": "rk_{F_2}(M(6,7)) = 16 (hence rk_{F_2}(T_7) = 18 via Lemma 2.3)",
+  "hyperplane": "TH = M(6,7)|_{a5=0} (u0=32; equivalent to all 32 hyperplanes via pure Lean-4 M67Symmetry.lean)",
+  "pos_controls": {
+    "rank15_TH_schemes": 3,
+    "prefilter_probe": "3/3 KEEP",
+    "cs2_fast12": "3/3 SAT",
+    "vs3_local": "3/3 SAT",
+    "prefilter_fast_and_probe": "3/3 KEEP (both --mode fast and --mode probe verified)"
+  },
+  "subrec_bottom_up_dual_verification": {
+    "1": {
+      "entries": 31,
+      "status": "EXACT_RANK"
+    },
+    "2": {
+      "entries": 155,
+      "counts": {
+        "UNSAT_U": 127,
+        "DUAL_UNSAT": 28
+      },
+      "codes": 52,
+      "wall_s": 0.18
+    },
+    "3": {
+      "entries": 155,
+      "counts": {
+        "UNSAT_U": 150,
+        "DUAL_UNSAT": 5
+      },
+      "codes": 5,
+      "wall_s": 0.03
+    },
+    "4": {
+      "entries": 31,
+      "counts": {
+        "UNSAT_U": 7,
+        "DUAL_UNSAT": 24
+      },
+      "codes": 1222,
+      "wall_s": 0.94
+    }
+  },
+  "subrec_wall_s": 1.15,
+  "s14_enum_count": 3179328,
+  "cs2_fast12_s14": {
+    "cases": 2337616,
+    "sat": 0,
+    "unsat": 2337616,
+    "unk": 0,
+    "nodes": 13088147201,
+    "cpu_s": 83640.27,
+    "wall_s": 2974.74
+  },
+  "total_wall_s": 2999.35,
+  "sha256": {
+    "TH.tens": "861e8758a04aba51652b61ba8aa6e7fecf620f2167a550e2581a53c9837c9367",
+    "th_subrec_bounds.txt": "b844482085509cff47d6bf1db6d83582a73dd6ec240dc2cfb51a738a9f83b539",
+    "enum_th.c": "fa496e46bbd806719a0af4dd3b2194559929d92ded8f720c9a95dac091631070",
+    "prefilter_m67.c": "1217e86154213adadb72234352002889b95418d81e3fb8099ba23c3aa8bafe12",
+    "cs2_fast.c": "751e84b195ff64bd2e85af93b7e5a3978ea26ac9ff4f24aa16a0c1f75470364d",
+    "cs2_fast12.c": "0381598a63c5a39f83b00e415f5dea95b5ed7f0fc3a590837d5e08c2ceb2f0a0",
+    "vs3.cc": "aef6961018ac6483081515ee767c843fcfc6eb4b2c11294459f711a5a6eab5b9",
+    "s13_refutation_report.json": "45bdf625c7f909d9b1a035c227f61a4b6ee4a2e9a3024435392c5eea0cf38bd5"
+  },
+  "prefilter_stage": {
+    "mode_executed": "fast (forced-only; conservative subset of prefilter_m67: k3=0, quot=0, forced=841,712 killed)",
+    "in": 3179328,
+    "out": 2337616,
+    "wall_s": 4.04
+  },
+  "s13_refutation": {
+    "subrec_enum_count": 0,
+    "unconditional_elementary_count": 39936,
+    "bare_cs2_unsat": 39936,
+    "bare_cs2_sat": 0,
+    "bare_cs2_unk": 0,
+    "report_file": "s13_refutation_report.json"
+  }
+}

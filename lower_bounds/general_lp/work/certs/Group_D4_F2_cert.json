@@ -1,0 +1,82 @@
+{
+  "kind": "projective_farkas",
+  "q": 2,
+  "mode": 0,
+  "orig_dims": [
+    8,
+    8,
+    8
+  ],
+  "concise_dims": [
+    8,
+    8,
+    8
+  ],
+  "n_pg": 255,
+  "n_rows_total": 11052,
+  "lb_q": "15",
+  "lb_int": 15,
+  "primal_float": 15.0,
+  "dual_support": [
+    {
+      "meta": {
+        "type": "subspace",
+        "subspace_basis": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "source": "4D_coord",
+        "proof": {
+          "solver_verified": true,
+          "solver": "vs3",
+          "unsat_r": 14,
+          "n_codes": 15
+        }
+      },
+      "rhs": 15,
+      "lam": "1"
+    }
+  ],
+  "tensor_spec": {
+    "kind": "group_algebra",
+    "group": "D4"
+  }
+}

@@ -1,0 +1,46 @@
+name: Verify Schemes, Certificates, and Consistency
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install numerical dependencies for general_lp
+        run: python -m pip install --upgrade pip && pip install numpy scipy
+
+      - name: Verify all finite-field schemes (139 schemes, 2,502 mutant tests)
+        run: |
+          python3 -I verify.py --selftest schemes/F2/*.json schemes/F3/*.json
+          python3 -I verify.py --selftest schemes/F2_extra/*.json
+          python3 -I verify.py --selftest schemes/tensors/*.json
+
+      - name: Verify all characteristic-0 lifted schemes (13 schemes, 234 mutant tests)
+        run: python3 -I upper_bounds/verify_lifted_Z.py --selftest schemes/lifted_Z/*.json
+
+      - name: Run repository consistency, SHA-256 manifests (187 artifacts), GFM tables, and paper integrity checks
+        run: python3 -I check_repo_consistency.py
+
+      - name: Run generalized tensor LP, automorphism, 3D-UNSAT self-tests, and all 21 LP dual certificates
+        run: |
+          python3 -I lower_bounds/general_lp/tensor_lp.py --selftest
+          python3 -I lower_bounds/general_lp/aut_tensor.py --selftest
+          python3 -I lower_bounds/general_lp/general_3d_unsat.py --selftest
+          for cert in lower_bounds/general_lp/work/certs/*.json; do
+            python3 -I lower_bounds/general_lp/tensor_lp.py --verify-cert "$cert"
+          done

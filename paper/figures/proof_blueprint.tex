@@ -1,0 +1,191 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=200mm,paperheight=134mm,margin=2mm]{geometry}
+\usepackage{mathtools,amsthm}
+\usepackage{newtxtext,newtxmath}
+\usepackage[sfdefault=false]{FiraSans}
+\usepackage{tikz}
+\pagestyle{empty}
+
+\begin{document}
+\noindent\begin{tikzpicture}[
+  x=1cm, y=1cm,
+  >=latex,
+  arr/.style={->, line width=0.6pt, draw=black!55},
+  tarr/.style={->, line width=0.6pt, draw={rgb,255:red,15;green,118;blue,110}},
+  oarr/.style={->, line width=0.6pt, draw={rgb,255:red,180;green,83;blue,9}}
+]
+
+\definecolor{sciblue}{RGB}{26,77,143}
+\definecolor{tealc}{RGB}{15,118,110}
+\definecolor{crimsonc}{RGB}{153,27,27}
+\definecolor{ochrec}{RGB}{180,83,9}
+\definecolor{railbg}{RGB}{238,241,245}
+\definecolor{rulegray}{RGB}{203,213,225}
+\definecolor{slatec}{RGB}{74,85,104}
+
+% Exact 19.2 x 12.8 cm canvas without Overfull \hbox
+\path (0,0) rectangle (19.2,12.80);
+
+% Subtle horizontal layer bands & left rail strips (Science Advances Figure 2 aesthetic)
+\fill[railbg] (0.06,10.10) rectangle (2.74,12.58);
+\fill[railbg] (0.06,6.95)  rectangle (2.74,9.60);
+\fill[railbg] (0.06,3.50)  rectangle (2.74,6.45);
+\fill[railbg] (0.06,0.52)  rectangle (2.74,3.00);
+
+% Clean Science-style hairline node macro (borderless white card with left color rule)
+\newcommand{\jbox}[6]{%
+  \draw[fill=white, draw=rulegray, line width=0.45pt] (#1,#2) rectangle ({#1+#3},{#2+#4});
+  \fill[#5] (#1,#2) rectangle ({#1+0.085},{#2+#4});
+  \pgfmathsetlengthmacro{\jboxw}{(#3-0.28)*1cm}%
+  \node[anchor=north west, inner sep=0pt, text width=\jboxw, align=left]
+    at ({#1+0.17},{#2+#4-0.13}) {#6};
+}
+
+% ================= LAYER DIVIDERS =================
+\draw[draw=rulegray, line width=0.45pt] (0.06,9.85) -- (19.14,9.85);
+\draw[draw=rulegray, line width=0.45pt] (0.06,6.70) -- (19.14,6.70);
+\draw[draw=rulegray, line width=0.45pt] (0.06,3.25) -- (19.14,3.25);
+\draw[draw=black!35, line width=0.5pt] (0.06,0.36) -- (19.14,0.36);
+
+\node[anchor=north west, align=left, text width=2.48cm] at (0.14,12.46)
+  {{\sffamily\footnotesize\bfseries\color{sciblue} LAYER 1}\\[3pt]{\sffamily\footnotesize\bfseries Foundations}\\[3pt]{\scriptsize\color{slatec} Sec.\ 2: Defs \& cuts}};
+
+\node[anchor=north west, align=left, text width=2.48cm] at (0.14,9.48)
+  {{\sffamily\footnotesize\bfseries\color{sciblue} LAYER 2}\\[3pt]{\sffamily\footnotesize\bfseries Pure Lean 4}\\[3pt]{\scriptsize\color{slatec} Sec.\ 3 (60 thms, 26 mod.)}};
+
+\node[anchor=north west, align=left, text width=2.48cm] at (0.14,6.33)
+  {{\sffamily\footnotesize\bfseries\color{sciblue} LAYER 3}\\[3pt]{\sffamily\footnotesize\bfseries Closures}\\[3pt]{\scriptsize\color{slatec} Sec.\ 4--5: Lean + SAT}};
+
+\node[anchor=north west, align=left, text width=2.48cm] at (0.14,2.88)
+  {{\sffamily\footnotesize\bfseries\color{sciblue} LAYER 4}\\[3pt]{\sffamily\footnotesize\bfseries Lifting}\\[3pt]{\scriptsize\color{slatec} Sec.\ 6: Flips, Mod-2}};
+
+% ================= LAYER 1 (w = 5.18) =================
+\jbox{2.96}{10.10}{5.18}{2.48}{sciblue}{%
+  {\sffamily\footnotesize\bfseries\color{sciblue} Tensor Rank \& Sym.}\hfill{\sffamily\scriptsize\color{slatec}Sec.\ 2.1--2.3}\\[5pt]
+  {\scriptsize Def.\ 2.1: Scheme \& $\operatorname{rk}_{\mathbb{F}}(T)$}\\[3.5pt]
+  {\scriptsize Lem.\ 2.2: $\mathrm{PGL}_2(\mathbb{F}_q)$ on $P_n$ ($S_3, S_4$)}\\[3.5pt]
+  {\scriptsize Lem.\ 2.3: $T_n = M(n-1,n) + 2$}
+}
+
+\jbox{8.45}{10.10}{5.18}{2.48}{sciblue}{%
+  {\sffamily\footnotesize\bfseries\color{sciblue} 4-Level Cut Hierarchy}\hfill{\sffamily\scriptsize\color{slatec}Sec.\ 2.2}\\[5pt]
+  {\scriptsize L1: Slice + code;\enspace L2: 2D Kron.}\\[3.5pt]
+  {\scriptsize L3: 3D/4D subtensors, $k=3$ cuts}\\[3.5pt]
+  {\scriptsize L4: Exact LP + $\mathbb{N}$-Farkas B\&B}
+}
+
+\jbox{13.94}{10.10}{5.18}{2.48}{tealc}{%
+  {\sffamily\footnotesize\bfseries\color{tealc} Peeling \& Additivity}\hfill{\sffamily\scriptsize\color{slatec}Sec.\ 2.3}\\[5pt]
+  {\scriptsize Prop.\ 2.4: Radical ladder $K \subseteq J$}\\[3.5pt]
+  {\scriptsize Thm.\ 2.5: Matroid union ($\mathbb{F}_3$)}\\[3.5pt]
+  {\scriptsize $+2d$ uncond.\ ($d \ge 3$): $+6, +8, +10$}
+}
+
+% ================= LAYER 2 (w = 3.83) =================
+\jbox{2.96}{6.95}{3.83}{2.65}{tealc}{%
+  {\sffamily\footnotesize\bfseries\color{tealc} $\mathbb{N}$-Farkas}\hfill{\sffamily\scriptsize\color{slatec}[T1]}\\[5pt]
+  {\scriptsize $\mathbb{F}_2$: $P_4{\ge}9,\, P_5{\ge}13,\, P_6{=}17$}\\[3.5pt]
+  {\scriptsize $\mathbb{F}_3$: $P_6 = 15$ ($303$ leaves)}\\[3.5pt]
+  {\scriptsize $518$ leaves, no $(v,w)$ search}
+}
+
+\jbox{7.07}{6.95}{3.83}{2.65}{tealc}{%
+  {\sffamily\footnotesize\bfseries\color{tealc} $\mathbb{F}_3$ Quotients}\hfill{\sffamily\scriptsize\color{slatec}[T1]}\\[5pt]
+  {\scriptsize $\mathbb{F}_3$: $P_7 \ge 17,\, P_9 \ge 22$}\\[3.5pt]
+  {\scriptsize $\mathbb{F}_3$: $P_{10} \ge 25,\, P_{11} \ge 27$}\\[3.5pt]
+  {\scriptsize $572$ thms;\enspace max gap $9 \to 8$}
+}
+
+\jbox{11.18}{6.95}{3.83}{2.65}{tealc}{%
+  {\sffamily\footnotesize\bfseries\color{tealc} Jordan \& Groups}\hfill{\sffamily\scriptsize\color{slatec}[T1]}\\[5pt]
+  {\scriptsize $\mathbb{F}_2$: $M(5,6){=}12,\, V_4{=}8,\, S_3{=}10$}\\[3.5pt]
+  {\scriptsize $\mathbb{F}_3$: $C_8{=}11,\, C_{11}{\ge}21$, ord.\ $8$}\\[3.5pt]
+  {\scriptsize $\langle 2,2,p\rangle_2,\, Q_8 {\ge} 18,\, D_4 {\ge} 17$}
+}
+
+\jbox{15.29}{6.95}{3.83}{2.65}{crimsonc}{%
+  {\sffamily\footnotesize\bfseries\color{crimsonc} $P_7 \ge 20$ \& Wall}\hfill{\sffamily\scriptsize\color{slatec}[T1]}\\[5pt]
+  {\scriptsize 5D $W_0^\perp$: $2{,}342 + 410$ leaves}\\[3.5pt]
+  {\scriptsize Prop.\ 3.7: $\operatorname{rk}(P_7|_{W_0^\perp}) \le 20$}\\[3.5pt]
+  {\scriptsize $651$ 2D $I_6$-pencils rank $9$}
+}
+
+% ================= LAYER 3 (w = 3.83) =================
+\jbox{2.96}{3.50}{3.83}{2.95}{sciblue}{%
+  {\sffamily\footnotesize\bfseries\color{sciblue} $\mathbb{F}_2$ Closures}\hfill{\sffamily\scriptsize\color{slatec}[T1+T3]}\\[5pt]
+  {\scriptsize $M(6,7){=}16 \Rightarrow T_7{=}18$ ($+9$)}\\[3.5pt]
+  {\scriptsize $M(6,10){=}17$ ($44$ 6D leaves)}\\[3.5pt]
+  {\scriptsize $M(6,8) {\ge} 16,\, C_{10} {\ge} 24$ ($+3$)}\\[3.5pt]
+  {\scriptsize $25 / 49$ $\mathbb{F}_2$ cells exact}
+}
+
+\jbox{7.07}{3.50}{3.83}{2.95}{sciblue}{%
+  {\sffamily\footnotesize\bfseries\color{sciblue} $\mathbb{F}_3$ Closures}\hfill{\sffamily\scriptsize\color{slatec}[T1+T3]}\\[5pt]
+  {\scriptsize $M(5,7\text{--}8){=}12,\, M(6,7){=}14$}\\[3.5pt]
+  {\scriptsize $C_6^-{=}14,\, \mathbb{F}_{729}{\ge}14 \to C_7,C_7^-$}\\[3.5pt]
+  {\scriptsize Matroid: $C_8^-,\, C_{10},\, C_{10}^-$}\\[3.5pt]
+  {\scriptsize $28 / 56$ $\mathbb{F}_3$ cells exact}
+}
+
+\jbox{11.18}{3.50}{3.83}{2.95}{sciblue}{%
+  {\sffamily\footnotesize\bfseries\color{sciblue} Groups/Fields}\hfill{\sffamily\scriptsize\color{slatec}[T1+T3]}\\[5pt]
+  {\scriptsize $\mathbb{F}_{81}{=}9,\, \mathbb{F}_3[S_3]{=}12$;\enspace $24/28$}\\[3.5pt]
+  {\scriptsize $\mathbb{F}_2[Q_8]=\mathbb{F}_2[D_4]=20$}\\[3.5pt]
+  {\scriptsize $C_4{\times}C_2{\in}[20,21],\, C_2^3{\in}[19,21]$}\\[3.5pt]
+  {\scriptsize $21 / 31$ generalized exact}
+}
+
+\jbox{15.29}{3.50}{3.83}{2.95}{sciblue}{%
+  {\sffamily\footnotesize\bfseries\color{sciblue} Matrix Tensors}\hfill{\sffamily\scriptsize\color{slatec}[T1--T3]}\\[5pt]
+  {\scriptsize $\langle 2,3,3\rangle_2 = 15$ ($2$ orbits)}\\[3.5pt]
+  {\scriptsize $\langle 2,3,4\rangle_2$: $\mathrm{rk}_1 \ge 18$ (Lean)}\\[3.5pt]
+  {\scriptsize $31$ generalized instances}\\[3.5pt]
+  {\scriptsize $+5$ subsumed ref.\ bounds}
+}
+
+% ================= LAYER 4 (w = 5.18) =================
+\jbox{2.96}{0.52}{5.18}{2.48}{black!75}{%
+  {\sffamily\footnotesize\bfseries Atomic $2 \to 3$ Flips}\hfill{\sffamily\scriptsize\color{slatec}[T4]}\\[5pt]
+  {\scriptsize Escapes $0$-pair rigidity ($1$ vs $3.66\mathrm{M}$)}\\[3.5pt]
+  {\scriptsize $91.3\mathrm{B}$ CUDA L4 steps ($0$ drops)}\\[3.5pt]
+  {\scriptsize $29/23 < \text{pub.\ UB}$;\enspace $\mathbb{F}_2$: $T_{12}\text{--}T_{14}$}
+}
+
+\jbox{8.45}{0.52}{5.18}{2.48}{ochrec}{%
+  {\sffamily\footnotesize\bfseries\color{ochrec} Mod-2 Obstruction}\hfill{\sffamily\scriptsize\color{slatec}[Exact]}\\[5pt]
+  {\scriptsize Prop.\ 6.1: $\operatorname{rk}_{\mathbb{Z}}(T) \ge \operatorname{rk}_{\mathbb{F}_2}(T \bmod 2)$}\\[3.5pt]
+  {\scriptsize Blocks $26/56$ $\mathbb{F}_3$ ($13{+}4{+}9$ walls)}\\[3.5pt]
+  {\scriptsize $C_4^-$ search vs $\operatorname{rk}_{\mathbb{Q}} = 7$ proof}
+}
+
+\jbox{13.94}{0.52}{5.18}{2.48}{tealc}{%
+  {\sffamily\footnotesize\bfseries\color{tealc} Char-0 Lift \& Cost}\hfill{\sffamily\scriptsize\color{slatec}[T4]}\\[5pt]
+  {\scriptsize $13$ lifted: $7\,\mathbb{Z}$, $5\,\mathbb{Z}[1/2]$, $1\,\mathbb{Z}[1/5]$}\\[3.5pt]
+  {\scriptsize $\rho_{\min} \in [1.87, 14.00]$ exact}\\[3.5pt]
+  {\scriptsize Scalar \texttt{int64\_t} CPU: $0.18\text{--}0.63\times$}
+}
+
+% ================= DEPENDENCY ARROWS =================
+\draw[arr] (4.88,10.10) -- (4.88,9.60);
+\draw[arr] (9.80,10.10) -- (9.80,9.88) -- (8.98,9.88) -- (8.98,9.60);
+\draw[arr] (11.20,10.10) -- (11.20,9.88) -- (12.80,9.88) -- (12.80,9.60);
+\draw[arr] (12.00,10.10) -- (12.00,9.76) -- (17.20,9.76) -- (17.20,9.60);
+\draw[tarr] (15.40,10.10) -- (15.40,9.88) -- (13.45,9.88) -- (13.45,9.60);
+
+\draw[arr] (4.88,6.95) -- (4.88,6.45);
+\draw[arr] (8.98,6.95) -- (8.98,6.45);
+\draw[arr] (13.10,6.95) -- (13.10,6.45);
+\draw[arr] (13.85,6.95) -- (13.85,6.70) -- (17.20,6.70) -- (17.20,6.45);
+
+\draw[arr] (4.88,3.50) -- (4.88,3.00);
+\draw[oarr] (5.55,3.50) -- (5.55,3.30) -- (10.25,3.30) -- (10.25,3.00);
+\draw[oarr] (8.98,3.50) -- (8.98,3.20) -- (11.05,3.20) -- (11.05,3.00);
+\draw[tarr] (9.75,3.50) -- (9.75,3.12) -- (15.65,3.12) -- (15.65,3.00);
+\draw[tarr] (17.20,3.50) -- (17.20,3.00);
+
+% ================= FOOTER =================
+\node[anchor=west, inner sep=0pt] at (0.06,0.16)
+  {\sffamily\scriptsize\color{slatec} Tiers: T1 = Lean 4.36.0 kernel (60 verified thms, 26 modules);\enspace T2 = dual LRAT / rational LP;\enspace T3 = Lean reductions + solvers;\enspace T4 = exact recomputation.};
+
+\end{tikzpicture}
+\end{document}

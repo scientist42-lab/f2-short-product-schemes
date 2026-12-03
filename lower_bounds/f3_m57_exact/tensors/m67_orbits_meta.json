@@ -1,0 +1,182 @@
+[
+  {
+    "orbit_id": 0,
+    "rep": [0, 0, 0, 0, 1],
+    "orbit_size": 3,
+    "stab_order": 6,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 1,
+    "rep": [0, 0, 0, 1, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 2,
+    "rep": [0, 0, 1, 0, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 3,
+    "rep": [0, 0, 1, 1, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 4,
+    "rep": [0, 0, 2, 0, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 5,
+    "rep": [0, 0, 2, 1, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 6,
+    "rep": [0, 1, 0, 1, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 7,
+    "rep": [0, 1, 0, 2, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 8,
+    "rep": [0, 1, 1, 1, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 9,
+    "rep": [0, 1, 1, 2, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 10,
+    "rep": [0, 1, 2, 1, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 11,
+    "rep": [0, 1, 2, 2, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 12,
+    "rep": [1, 0, 0, 0, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 13,
+    "rep": [1, 0, 1, 0, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 14,
+    "rep": [1, 0, 2, 0, 1],
+    "orbit_size": 3,
+    "stab_order": 2,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 15,
+    "rep": [1, 1, 0, 2, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 16,
+    "rep": [1, 1, 1, 2, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  },
+  {
+    "orbit_id": 17,
+    "rep": [1, 1, 2, 2, 1],
+    "orbit_size": 6,
+    "stab_order": 1,
+    "rk1_hist": {"4": 1, "5": 3, "6": 36},
+    "kron2d_hist": {"6": 1, "7": 90, "8": 30, "9": 9},
+    "capu3d_unsat_slices": 40,
+    "capu3d_hist": {"1": 40}
+  }
+]

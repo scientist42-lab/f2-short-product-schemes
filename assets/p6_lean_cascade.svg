@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 444" width="920" height="444" role="img" aria-label="Pure Lean 4 Kernel Proof of rk_F2(P_6) = 17 via Cascading S_3-Orbit Farkas Elimination">
+  <defs>
+    <style>
+      .t-ptag  { font: 700 16.5px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #0f172a; }
+      .t-sec   { font: 700 14.0px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #1a4d8f; }
+      .t-lbl   { font: 700 12.6px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #1e293b; }
+      .t-sm    { font: 400 11.8px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #475569; }
+      .t-mono  { font: 700 12.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill: #0f172a; }
+      .t-ms    { font: 400 12.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #1e293b; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="920" height="444" fill="#ffffff"/>
+  <text x="14" y="34" class="t-ptag">A</text>
+  <text x="34" y="34" class="t-sec">Cascading Farkas vs. Completion</text>
+  <rect x="24" y="50" width="278" height="88" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="24" y="50" width="3" height="88" fill="#991b1b"/>
+  <text x="34" y="69" class="t-lbl" style="fill:#991b1b">Direct (<tspan font-style="italic">v</tspan>, <tspan font-style="italic">w</tspan>) completion baseline</text>
+  <text x="34" y="89" class="t-ms">• 32 cells × 974,678 fixed-<tspan font-style="italic">u</tspan> multisets</text>
+  <text x="34" y="108" class="t-ms">• 5.4 CPU-h via compiler-trusted bool</text>
+  <text x="34" y="127" class="t-ms">• Exhaustive (<tspan font-style="italic">v</tspan>, <tspan font-style="italic">w</tspan>) search per U-code</text>
+  <rect x="24" y="150" width="278" height="154" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="24" y="150" width="3" height="154" fill="#0f766e"/>
+  <text x="34" y="169" class="t-lbl" style="fill:#115e59">Pure-kernel route (26 Lean 4 modules)</text>
+  <text x="34" y="190" class="t-ms">• F₂: <tspan font-style="italic">P</tspan>₆ = 17, F₃: <tspan font-style="italic">P</tspan>₆ = 15 (518 &amp; 303 lvs)</text>
+  <text x="34" y="209" class="t-ms">• F₃: <tspan font-style="italic">P</tspan>₇≥17, <tspan font-style="italic">P</tspan>₉≥22, <tspan font-style="italic">P</tspan>₁₀≥25, <tspan font-style="italic">P</tspan>₁₁≥27</text>
+  <text x="34" y="228" class="t-ms">• F₂: <tspan font-style="italic">M</tspan>(5,6)=12, <tspan font-style="italic">T</tspan>₆=14, <tspan font-style="italic">P</tspan>₇≥20</text>
+  <text x="34" y="247" class="t-ms">• ⟨2,2,<tspan font-style="italic">p</tspan>⟩₂, ⟨2,2,2⟩₃, Matroid +2<tspan font-style="italic">d</tspan></text>
+  <text x="34" y="266" class="t-ms">• GroupAlgebra &amp; DivisionDirectSum</text>
+  <text x="34" y="285" class="t-ms">• Standard axioms only (0 sorry)</text>
+  <rect x="24" y="316" width="278" height="94" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="24" y="316" width="3" height="94" fill="#1a4d8f"/>
+  <text x="34" y="336" class="t-lbl" style="fill:#1a4d8f">Dual-comparator TCB audit (v4.36.0)</text>
+  <text x="34" y="356" class="t-ms">• 60 verified theorems (16 + 44 ext.)</text>
+  <text x="34" y="375" class="t-ms">• 1,033 pub. ext. / 2,279 proof thms</text>
+  <text x="34" y="394" class="t-ms">• Verified by lake check &amp; leanchecker</text>
+  <text x="334" y="34" class="t-ptag">B</text>
+  <text x="354" y="34" class="t-sec">F₂: <tspan font-style="italic">P</tspan>₆ = 17 Cascade across 15 <tspan font-style="italic">S</tspan>₃-Orbits (518 Nat-Farkas Leaves)</text>
+  <line x1="390" y1="366.0" x2="856" y2="366.0" stroke="#e2e8f0"/>
+  <text x="382" y="370.0" text-anchor="end" class="t-sm">0</text>
+  <line x1="390" y1="297.8" x2="856" y2="297.8" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="382" y="301.8" text-anchor="end" class="t-sm">50</text>
+  <line x1="390" y1="229.6" x2="856" y2="229.6" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="382" y="233.6" text-anchor="end" class="t-sm">100</text>
+  <line x1="390" y1="161.5" x2="856" y2="161.5" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="382" y="165.5" text-anchor="end" class="t-sm">150</text>
+  <line x1="390" y1="93.3" x2="856" y2="93.3" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+  <text x="382" y="97.3" text-anchor="end" class="t-sm">200</text>
+  <text x="346" y="216.0" text-anchor="middle" transform="rotate(-90 346 216.0)" class="t-lbl" style="fill:#2b6cb0">Farkas leaves</text>
+  <text x="864" y="370.0" class="t-sm" style="fill:#0f766e">0</text>
+  <text x="864" y="295.0" class="t-sm" style="fill:#0f766e">8</text>
+  <text x="864" y="220.0" class="t-sm" style="fill:#0f766e">16</text>
+  <text x="864" y="145.0" class="t-sm" style="fill:#0f766e">24</text>
+  <text x="864" y="70.0" class="t-sm" style="fill:#0f766e">32</text>
+  <text x="898" y="216.0" text-anchor="middle" transform="rotate(90 898 216.0)" class="t-lbl" style="fill:#0f766e">Active cosets (NV)</text>
+  <rect x="396.8" y="357.8" width="17.4" height="8.2" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="405.5" y="351.8" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">6</text>
+  <text x="405.5" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">31</text>
+  <text x="405.5" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#1</text>
+  <rect x="427.9" y="293.7" width="17.4" height="72.3" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="436.6" y="287.7" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">53</text>
+  <text x="436.6" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">9</text>
+  <text x="436.6" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#2</text>
+  <rect x="459.0" y="292.4" width="17.4" height="73.6" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="467.7" y="286.4" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">54</text>
+  <text x="467.7" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">18</text>
+  <text x="467.7" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#3</text>
+  <rect x="490.0" y="256.9" width="17.4" height="109.1" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="498.7" y="250.9" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">80</text>
+  <text x="498.7" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">5</text>
+  <text x="498.7" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#4</text>
+  <rect x="521.1" y="116.5" width="17.4" height="249.5" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="529.8" y="110.5" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">183</text>
+  <text x="529.8" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">11</text>
+  <text x="529.8" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#5</text>
+  <rect x="552.2" y="263.7" width="17.4" height="102.3" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="560.9" y="257.7" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">75</text>
+  <text x="560.9" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">10</text>
+  <text x="560.9" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#6</text>
+  <rect x="583.2" y="304.6" width="17.4" height="61.4" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="591.9" y="298.6" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">45</text>
+  <text x="591.9" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">35</text>
+  <text x="591.9" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#7</text>
+  <rect x="614.3" y="352.4" width="17.4" height="13.6" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="623.0" y="346.4" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">10</text>
+  <text x="623.0" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">39</text>
+  <text x="623.0" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#8</text>
+  <rect x="645.4" y="357.8" width="17.4" height="8.2" rx="2" fill="#2b6cb0" opacity="0.90"/>
+  <text x="654.1" y="351.8" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">6</text>
+  <text x="654.1" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">6</text>
+  <text x="654.1" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#9</text>
+  <rect x="676.4" y="362.0" width="17.4" height="4.0" rx="2" fill="#1a4d8f" opacity="0.90"/>
+  <text x="685.1" y="357.0" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">1</text>
+  <text x="685.1" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">4</text>
+  <text x="685.1" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#10</text>
+  <rect x="707.5" y="362.0" width="17.4" height="4.0" rx="2" fill="#1a4d8f" opacity="0.90"/>
+  <text x="716.2" y="357.0" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">1</text>
+  <text x="716.2" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">2</text>
+  <text x="716.2" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#11</text>
+  <rect x="738.6" y="362.0" width="17.4" height="4.0" rx="2" fill="#1a4d8f" opacity="0.90"/>
+  <text x="747.3" y="357.0" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">1</text>
+  <text x="747.3" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">19</text>
+  <text x="747.3" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#12</text>
+  <rect x="769.6" y="362.0" width="17.4" height="4.0" rx="2" fill="#1a4d8f" opacity="0.90"/>
+  <text x="778.3" y="357.0" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">1</text>
+  <text x="778.3" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">27</text>
+  <text x="778.3" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#13</text>
+  <rect x="800.7" y="362.0" width="17.4" height="4.0" rx="2" fill="#1a4d8f" opacity="0.90"/>
+  <text x="809.4" y="357.0" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">1</text>
+  <text x="809.4" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">30</text>
+  <text x="809.4" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#14</text>
+  <rect x="831.8" y="362.0" width="17.4" height="4.0" rx="2" fill="#1a4d8f" opacity="0.90"/>
+  <text x="840.5" y="333.2" text-anchor="middle" style="font:700 11.2px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#0f172a; stroke:#ffffff; stroke-width:3; paint-order:stroke">1</text>
+  <text x="840.5" y="383" text-anchor="middle" style="font:600 10.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e293b">1</text>
+  <text x="840.5" y="398" text-anchor="middle" style="font:400 10.5px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#64748b">#15</text>
+  <text x="623.0" y="414" text-anchor="middle" class="t-lbl">Orbit step &amp; representative bitmask <tspan font-style="italic">u</tspan>₀</text>
+  <polyline points="405.5,75.4 436.6,75.4 467.7,94.1 498.7,103.5 529.8,75.4 560.9,103.5 591.9,131.6 623.0,159.8 654.1,169.1 685.1,206.6 716.2,225.4 747.3,272.2 778.3,319.1 809.4,337.9 840.5,347.2" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="405.5" cy="75.4" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="436.6" cy="75.4" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="467.7" cy="94.1" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="498.7" cy="103.5" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="529.8" cy="75.4" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="560.9" cy="103.5" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="591.9" cy="131.6" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="623.0" cy="159.8" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="654.1" cy="169.1" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="685.1" cy="206.6" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="716.2" cy="225.4" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="747.3" cy="272.2" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="778.3" cy="319.1" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="809.4" cy="337.9" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <circle cx="840.5" cy="347.2" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="602" y="70" width="248" height="48" rx="3" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="612" y="79" width="12" height="10" rx="2" fill="#2b6cb0"/>
+  <text x="630" y="88" class="t-sm">Farkas leaves (navy = 1 leaf)</text>
+  <line x1="612" y1="104" x2="626" y2="104" stroke="#0f766e" stroke-width="2.2"/>
+  <text x="630" y="108" class="t-sm">Active 5D cosets NV (31 → 2)</text>
+</svg>

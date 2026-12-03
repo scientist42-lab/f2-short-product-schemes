@@ -1,0 +1,98 @@
+{
+  "problem": "F3: Cneg6 = 14 and Quot_F9y3_F3 = 14 (complete exact proof)",
+  "verdict": "PROVED_CNEG6_EQ_14_AND_QUOT_F9Y3_EQ_14",
+  "lean4_symmetry_module": "lean/core/F3Cneg6Symmetry.lean (F3_Cneg6_stage1_collapse, F3_Cneg6_stage2_collapse, F3_Cneg6_two_stage_reduction; axioms [propext, Quot.sound])",
+  "stage1_units": 648,
+  "stage2_H_order": 288,
+  "stage2_orbits": 4,
+  "r9_all_19_3d_orbits_unsat": true,
+  "full_G_3d_filter": {
+    "full_G_order": 46656,
+    "small_3d_planes": 141,
+    "full_G_classes": 4,
+    "canonical_3d_codes": 2766,
+    "sat": 387,
+    "unsat": 2182,
+    "unknown_conservatively_kept": 197,
+    "total_4d_raw_codes_filtered": 71270736,
+    "total_4d_survivors": 68274
+  },
+  "stage2_4d_canonical_closure": {
+    "0": {
+      "can": 2130,
+      "verdicts": {
+        "UNSAT": 2122,
+        "SAT": 8
+      },
+      "nodes": 32762279,
+      "unk": 0,
+      "sat": 8,
+      "sec": 24.17
+    },
+    "1": {
+      "can": 45,
+      "verdicts": {
+        "UNSAT": 45
+      },
+      "nodes": 1502289,
+      "unk": 0,
+      "sat": 0,
+      "sec": 5.23
+    },
+    "2": {
+      "can": 163,
+      "verdicts": {
+        "UNSAT": 163
+      },
+      "nodes": 3585671,
+      "unk": 0,
+      "sat": 0,
+      "sec": 9.26
+    },
+    "3": {
+      "can": 135,
+      "verdicts": {
+        "UNSAT": 135
+      },
+      "nodes": 2408499,
+      "unk": 0,
+      "sat": 0,
+      "sec": 7.1
+    }
+  },
+  "stage2_orb0_sat_4d_canonical_codes": [
+    [0, 6, 8, 12, 18, 19, 30, 34, 35, 38, 39],
+    [0, 6, 8, 12, 18, 19, 30, 34, 36, 38, 39],
+    [1, 5, 6, 7, 19, 20, 22, 23, 30, 31, 38],
+    [1, 5, 6, 7, 19, 20, 22, 30, 31, 35, 38],
+    [1, 5, 6, 7, 19, 22, 23, 30, 31, 35, 38],
+    [1, 5, 6, 19, 20, 22, 23, 30, 31, 35, 38],
+    [2, 6, 9, 11, 15, 16, 17, 19, 29, 30, 38],
+    [2, 6, 9, 11, 15, 17, 19, 20, 29, 30, 38]
+  ],
+  "exact_5d_lift_refutation": {
+    "full_sat_4d_codes_orb0": 64,
+    "h_canonical_base_4d_codes": 32,
+    "total_5d_lifts_checked": 2834352,
+    "surviving_5d_codes": 256,
+    "direct_t5_r12_verdicts": {
+      "UNSAT": 256
+    },
+    "live_positive_control_72_h_isotopies": {
+      "SAT": 72
+    },
+    "stage2_4d_wall_s": 45.76,
+    "lift_5d_wall_s": 2.17,
+    "total_replay_wall_s": 47.93,
+    "f3_cs10_5d_crosscheck": {
+      "solver": "lower_bounds/f3_matmul_233/f3_cs10.c (refactored E12/E30 split-basis + kernel-mask re-implementation of f3_cs.c)",
+      "checked": 256,
+      "unsat": 256,
+      "sat": 0,
+      "unknown": 0,
+      "max_nodes": 5,
+      "wall_s": 0.0394
+    }
+  },
+  "proved_cneg6_eq_14": true
+}

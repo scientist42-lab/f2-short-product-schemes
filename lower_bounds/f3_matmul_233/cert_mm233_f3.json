@@ -1,0 +1,3648 @@
+{
+  "problem": "MatMul_2x3x3_F3",
+  "field": "F3",
+  "proved_lb": 14,
+  "stage2_orbit_sizes": [
+    13,
+    52,
+    234,
+    416,
+    936,
+    3744,
+    5616
+  ],
+  "orbits": {
+    "1": {
+      "size": 52,
+      "method": "substitution_C_top_plus_flat_B",
+      "rk_top": 3,
+      "rk_bot_flatB": 9,
+      "T4_lb": 12,
+      "total_lb": 14
+    },
+    "4": {
+      "size": 936,
+      "method": "M_kron_I3_B_substitution_plus_flat_C",
+      "PA_M": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "PB_M": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "PC_M": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "rk_b0": 3,
+      "rk_b1": 3,
+      "rk_blk3_flatC": 6,
+      "T4_lb": 12,
+      "total_lb": 14
+    },
+    "2": {
+      "size": 234,
+      "method": "exact_fraction_farkas_with_direct_f3_cs10_3D",
+      "T4_lb_int": 12,
+      "T4_lb_q": "440/39",
+      "total_lb": 14,
+      "direct_3d_refuted_count": 40,
+      "direct_3d_refuted_codes": 23200,
+      "cert": {
+        "kind": "projective_farkas",
+        "q": 3,
+        "mode": 0,
+        "orig_dims": [
+          4,
+          9,
+          6
+        ],
+        "concise_dims": [
+          4,
+          9,
+          6
+        ],
+        "n_pg": 40,
+        "n_rows_total": 210,
+        "lb_q": "440/39",
+        "lb_int": 12,
+        "primal_float": 11.282051282051281,
+        "dual_support": [
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "source": "f3_cs10_3D_u0",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 2497
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u1",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 2497
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u2",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 2497
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u3",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 2497
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u4",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u5",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u6",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u7",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u8",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u9",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u10",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u11",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u12",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u13",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u14",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u15",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u16",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u17",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u18",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u19",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u20",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u21",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u22",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u23",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u24",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u25",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u26",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u27",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u28",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u29",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u30",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u31",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u32",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u33",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u34",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u35",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u36",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u37",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u38",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u39",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/39"
+          }
+        ]
+      }
+    },
+    "3": {
+      "size": 416,
+      "method": "exact_fraction_farkas_with_direct_f3_cs10_3D",
+      "T4_lb_int": 12,
+      "T4_lb_q": "45/4",
+      "total_lb": 14,
+      "direct_3d_refuted_count": 39,
+      "direct_3d_refuted_codes": 65037,
+      "cert": {
+        "kind": "projective_farkas",
+        "q": 3,
+        "mode": 0,
+        "orig_dims": [
+          4,
+          9,
+          6
+        ],
+        "concise_dims": [
+          4,
+          9,
+          6
+        ],
+        "n_pg": 40,
+        "n_rows_total": 200,
+        "lb_q": "45/4",
+        "lb_int": 12,
+        "primal_float": 11.25,
+        "dual_support": [
+          {
+            "meta": {
+              "type": "2D_kron",
+              "pts": [
+                10,
+                13
+              ]
+            },
+            "rhs": 9,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u1",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 7972
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u2",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 7972
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u3",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 7972
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u4",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 2497
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u5",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 2497
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u6",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 2497
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u10",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 448
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u11",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 448
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u12",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 448
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u13",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u14",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u15",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u16",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u17",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u18",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u19",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u20",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u21",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u22",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u23",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u24",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u25",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u26",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u27",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u28",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u29",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u30",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u31",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u32",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u33",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u34",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u35",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u36",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u37",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u38",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u39",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/36"
+          }
+        ]
+      }
+    },
+    "6": {
+      "size": 5616,
+      "method": "exact_fraction_farkas_with_direct_f3_cs10_3D",
+      "T4_lb_int": 12,
+      "T4_lb_q": "100/9",
+      "total_lb": 14,
+      "direct_3d_refuted_count": 36,
+      "direct_3d_refuted_codes": 22236,
+      "cert": {
+        "kind": "projective_farkas",
+        "q": 3,
+        "mode": 0,
+        "orig_dims": [
+          4,
+          9,
+          6
+        ],
+        "concise_dims": [
+          4,
+          9,
+          6
+        ],
+        "n_pg": 40,
+        "n_rows_total": 204,
+        "lb_q": "100/9",
+        "lb_int": 12,
+        "primal_float": 11.111111111111114,
+        "dual_support": [
+          {
+            "meta": {
+              "type": "2D_kron",
+              "pts": [
+                0,
+                10
+              ]
+            },
+            "rhs": 9,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "2D_kron",
+              "pts": [
+                6,
+                20
+              ]
+            },
+            "rhs": 9,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "2D_kron",
+              "pts": [
+                7,
+                14
+              ]
+            },
+            "rhs": 9,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "2D_kron",
+              "pts": [
+                8,
+                16
+              ]
+            },
+            "rhs": 9,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "source": "f3_cs10_3D_u0",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 448
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u1",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u2",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u3",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u4",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u5",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u9",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u11",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u12",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u14",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 448
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u17",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 286
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u18",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 286
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u19",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u21",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u22",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u23",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u24",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 286
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u26",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 286
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u27",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u31",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u32",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 286
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u34",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 367
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u35",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 1146
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          },
+          {
+            "meta": {
+              "type": "subspace",
+              "subspace_basis": [
+                [
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  0,
+                  1
+                ]
+              ],
+              "source": "f3_cs10_3D_u38",
+              "proof": {
+                "solver_verified": true,
+                "solver": "f3_cs10",
+                "unsat_r": 10,
+                "n_codes": 286
+              }
+            },
+            "rhs": 11,
+            "lam": "1/27"
+          }
+        ]
+      }
+    },
+    "5": {
+      "size": 3744,
+      "method": "exhaustive_1D2D3D_codes_f3_cs10_R11_UNSAT",
+      "rk3_counts": {
+        "9": 13,
+        "11": 27
+      },
+      "direct_3d_refuted_codes": 29367,
+      "feasible_R11_codes": 133,
+      "unsat_R11_codes": 133,
+      "T4_lb": 12,
+      "total_lb": 14
+    }
+  },
+  "verified_ub": 15
+}

@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 678" width="920" height="678" role="img" aria-label="Bilinear Rank Bounds across 105 Polynomial Multiplication Cells over F2 and F3">
+  <defs>
+    <style>
+      .t-ptag  { font: 700 16.5px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #0f172a; }
+      .t-sec   { font: 700 14.0px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #1a4d8f; }
+      .t-lbl   { font: 700 12.6px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #1e293b; }
+      .t-sm    { font: 400 11.8px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #475569; }
+      .t-mono  { font: 700 12.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill: #0f172a; }
+      .t-ms    { font: 400 12.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #1e293b; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="920" height="678" fill="#ffffff"/>
+  <rect x="10" y="12" width="900" height="28" fill="#eef1f5"/>
+  <text x="16" y="32" class="t-ptag">A</text>
+  <text x="36" y="32" class="t-sec">Field F₂: 49 Cells (25 Exact, 12 Below Published UB; n = 2–11)</text>
+  <text x="114.0" y="54" text-anchor="middle" class="t-lbl">n = 2</text>
+  <text x="196.0" y="54" text-anchor="middle" class="t-lbl">n = 3</text>
+  <text x="278.0" y="54" text-anchor="middle" class="t-lbl">n = 4</text>
+  <text x="360.0" y="54" text-anchor="middle" class="t-lbl">n = 5</text>
+  <text x="442.0" y="54" text-anchor="middle" class="t-lbl">n = 6</text>
+  <text x="524.0" y="54" text-anchor="middle" class="t-lbl">n = 7</text>
+  <text x="606.0" y="54" text-anchor="middle" class="t-lbl">n = 8</text>
+  <text x="688.0" y="54" text-anchor="middle" class="t-lbl">n = 9</text>
+  <text x="770.0" y="54" text-anchor="middle" class="t-lbl">n = 10</text>
+  <text x="852.0" y="54" text-anchor="middle" class="t-lbl">n = 11</text>
+  <text x="64" y="84.5" text-anchor="end" class="t-sec">Pₙ</text>
+  <rect x="76.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">3</text>
+  <rect x="158.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">6</text>
+  <rect x="240.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">9</text>
+  <rect x="322.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">13</text>
+  <rect x="404.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="442.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">17</text>
+  <circle cx="410.0" cy="68.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="486.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">20–22</text>
+  <circle cx="492.0" cy="68.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="606.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">21–26</text>
+  <rect x="650.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#6b93bd" stroke-width="1"/>
+  <text x="688.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">26–30</text>
+  <rect x="732.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="770.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">29–35</text>
+  <rect x="814.0" y="62.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="852.0" y="84.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">31–39</text>
+  <text x="64" y="124.5" text-anchor="end" class="t-sec">Tₙ</text>
+  <rect x="76.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">3</text>
+  <rect x="158.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">5</text>
+  <rect x="240.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">8</text>
+  <rect x="322.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">11</text>
+  <rect x="404.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="442.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">14</text>
+  <circle cx="410.0" cy="108.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="486.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">18</text>
+  <circle cx="492.0" cy="108.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="606.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">20–22</text>
+  <circle cx="574.0" cy="108.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="650.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="688.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">22–25</text>
+  <circle cx="720.0" cy="108.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="656.0" cy="108.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="732.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="770.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">24–30</text>
+  <circle cx="802.0" cy="108.0" r="2.6" fill="#2b6cb0"/>
+  <rect x="814.0" y="102.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="852.0" y="124.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">27–34</text>
+  <circle cx="884.0" cy="108.0" r="2.6" fill="#2b6cb0"/>
+  <text x="64" y="164.5" text-anchor="end" class="t-sec">Cₙ</text>
+  <rect x="76.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">3</text>
+  <rect x="158.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">4</text>
+  <rect x="240.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">8</text>
+  <rect x="322.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">10</text>
+  <rect x="404.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="442.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">12</text>
+  <rect x="486.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="524.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">13</text>
+  <rect x="568.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="606.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">20–22</text>
+  <circle cx="574.0" cy="148.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="650.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="688.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">19</text>
+  <rect x="732.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="770.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">24–27</text>
+  <circle cx="738.0" cy="148.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="814.0" y="142.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="852.0" y="164.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">28–36</text>
+  <line x1="24" y1="176" x2="896" y2="176" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="64" y="212" text-anchor="end" class="t-sec">M(n,ℓ)</text>
+  <rect x="76.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(4,5)</text>
+  <text x="114.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">9</text>
+  <rect x="158.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(4,6)</text>
+  <text x="196.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">9</text>
+  <rect x="240.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="278.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(5,6)</text>
+  <text x="278.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">12</text>
+  <circle cx="246.0" cy="194.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="322.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(5,7)</text>
+  <text x="360.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">13</text>
+  <rect x="404.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="442.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(5,8)</text>
+  <text x="442.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">13</text>
+  <rect x="486.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,7)</text>
+  <text x="524.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">16</text>
+  <circle cx="492.0" cy="194.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="606.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,8)</text>
+  <text x="606.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">16–17</text>
+  <circle cx="574.0" cy="194.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="650.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#faf5e8" stroke="#c49a52" stroke-width="1"/>
+  <text x="688.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,9)</text>
+  <text x="688.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">16–17</text>
+  <rect x="732.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="770.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,10)</text>
+  <text x="770.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">17</text>
+  <circle cx="738.0" cy="194.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="814.0" y="188.0" width="76.0" height="38.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="852.0" y="202.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,8)</text>
+  <text x="852.0" y="220.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">18–20</text>
+  <circle cx="884.0" cy="194.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="820.0" cy="194.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="76.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="114.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,9)</text>
+  <text x="114.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">18–21</text>
+  <circle cx="146.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="82.0" cy="237.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="158.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="196.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,10)</text>
+  <text x="196.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">18–21</text>
+  <circle cx="228.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="164.0" cy="237.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="240.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#6b93bd" stroke-width="1"/>
+  <text x="278.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,11)</text>
+  <text x="278.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">18–22</text>
+  <rect x="322.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="360.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(8,9)</text>
+  <text x="360.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">20–23</text>
+  <circle cx="392.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="328.0" cy="237.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="404.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#f4f6f8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="442.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(8,10)</text>
+  <text x="442.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">20–25</text>
+  <circle cx="474.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="410.0" cy="237.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="486.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#f4f6f8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(8,11)</text>
+  <text x="524.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">20–25</text>
+  <circle cx="556.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="492.0" cy="237.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="606.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(9,10)</text>
+  <text x="606.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">22–28</text>
+  <circle cx="638.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <rect x="650.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="688.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(9,11)</text>
+  <text x="688.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">22–29</text>
+  <circle cx="720.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <rect x="732.0" y="231.0" width="76.0" height="38.0" rx="3" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="770.0" y="245.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(10,11)</text>
+  <text x="770.0" y="263.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">25–32</text>
+  <circle cx="802.0" cy="237.0" r="2.6" fill="#2b6cb0"/>
+  <rect x="10" y="300" width="900" height="28" fill="#eef1f5"/>
+  <text x="16" y="320" class="t-ptag">B</text>
+  <text x="36" y="320" class="t-sec">Field F₃: 56 Cells (28 Exact, 17 Below Published UB; n = 2–11)</text>
+  <text x="114.0" y="342" text-anchor="middle" class="t-lbl">n = 2</text>
+  <text x="196.0" y="342" text-anchor="middle" class="t-lbl">n = 3</text>
+  <text x="278.0" y="342" text-anchor="middle" class="t-lbl">n = 4</text>
+  <text x="360.0" y="342" text-anchor="middle" class="t-lbl">n = 5</text>
+  <text x="442.0" y="342" text-anchor="middle" class="t-lbl">n = 6</text>
+  <text x="524.0" y="342" text-anchor="middle" class="t-lbl">n = 7</text>
+  <text x="606.0" y="342" text-anchor="middle" class="t-lbl">n = 8</text>
+  <text x="688.0" y="342" text-anchor="middle" class="t-lbl">n = 9</text>
+  <text x="770.0" y="342" text-anchor="middle" class="t-lbl">n = 10</text>
+  <text x="852.0" y="342" text-anchor="middle" class="t-lbl">n = 11</text>
+  <text x="64" y="372.5" text-anchor="end" class="t-sec">Pₙ</text>
+  <rect x="76.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">3</text>
+  <rect x="158.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">6</text>
+  <rect x="240.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">9</text>
+  <rect x="322.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">12</text>
+  <rect x="404.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="442.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">15</text>
+  <circle cx="410.0" cy="356.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="486.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">17–19</text>
+  <circle cx="492.0" cy="356.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#6b93bd" stroke-width="1"/>
+  <text x="606.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">19–23</text>
+  <rect x="650.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="688.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">22–27</text>
+  <circle cx="656.0" cy="356.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="732.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="770.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">25–31</text>
+  <circle cx="738.0" cy="356.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="814.0" y="350.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="852.0" y="372.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">27–35</text>
+  <circle cx="820.0" cy="356.0" r="2.6" fill="#1a4d8f"/>
+  <text x="64" y="412.5" text-anchor="end" class="t-sec">Tₙ</text>
+  <rect x="76.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">3</text>
+  <rect x="158.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">5</text>
+  <rect x="240.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">8</text>
+  <rect x="322.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">10</text>
+  <rect x="404.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="442.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">13</text>
+  <circle cx="474.0" cy="396.0" r="2.6" fill="#2b6cb0"/>
+  <rect x="486.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">16</text>
+  <circle cx="556.0" cy="396.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="492.0" cy="396.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="606.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">18–19</text>
+  <circle cx="638.0" cy="396.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="574.0" cy="396.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="650.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="688.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">20–23</text>
+  <circle cx="720.0" cy="396.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="656.0" cy="396.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="732.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="770.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">22–26</text>
+  <circle cx="802.0" cy="396.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="738.0" cy="396.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="814.0" y="390.0" width="76.0" height="35.0" rx="3" fill="#f4f6f8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="852.0" y="412.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">24–30</text>
+  <circle cx="884.0" cy="396.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="820.0" cy="396.0" r="2.6" fill="#1a4d8f"/>
+  <text x="64" y="452.5" text-anchor="end" class="t-sec">Cₙ</text>
+  <rect x="76.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">2</text>
+  <rect x="158.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">5</text>
+  <rect x="240.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">5</text>
+  <rect x="322.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">10</text>
+  <rect x="404.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="442.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">10</text>
+  <rect x="486.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">15–16</text>
+  <circle cx="492.0" cy="436.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="606.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">11</text>
+  <circle cx="574.0" cy="436.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="650.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="688.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">20–23</text>
+  <circle cx="720.0" cy="436.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="656.0" cy="436.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="732.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="770.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">19–20</text>
+  <circle cx="738.0" cy="436.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="814.0" y="430.0" width="76.0" height="35.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="852.0" y="452.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">21–23</text>
+  <circle cx="820.0" cy="436.0" r="2.6" fill="#1a4d8f"/>
+  <text x="64" y="492.5" text-anchor="end" class="t-sec">C⁻ₙ</text>
+  <rect x="76.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">3</text>
+  <rect x="158.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">5</text>
+  <rect x="240.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">6</text>
+  <rect x="322.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="360.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">10</text>
+  <rect x="404.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="442.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">14</text>
+  <circle cx="474.0" cy="476.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="410.0" cy="476.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="486.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">15–16</text>
+  <circle cx="492.0" cy="476.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="606.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">17–18</text>
+  <circle cx="574.0" cy="476.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="650.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="688.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">20–23</text>
+  <circle cx="720.0" cy="476.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="656.0" cy="476.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="732.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="770.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">20–21</text>
+  <circle cx="738.0" cy="476.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="814.0" y="470.0" width="76.0" height="35.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="852.0" y="492.5" text-anchor="middle" style="font:700 14.5px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">21–23</text>
+  <circle cx="820.0" cy="476.0" r="2.6" fill="#1a4d8f"/>
+  <line x1="24" y1="504" x2="896" y2="504" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="64" y="540" text-anchor="end" class="t-sec">M(n,ℓ)</text>
+  <rect x="76.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="114.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(4,5)</text>
+  <text x="114.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">8</text>
+  <circle cx="146.0" cy="522.0" r="2.6" fill="#2b6cb0"/>
+  <rect x="158.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="196.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(4,6)</text>
+  <text x="196.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">9</text>
+  <rect x="240.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1"/>
+  <text x="278.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(5,6)</text>
+  <text x="278.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">11</text>
+  <circle cx="310.0" cy="522.0" r="2.6" fill="#2b6cb0"/>
+  <rect x="322.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="360.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(5,7)</text>
+  <text x="360.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">12</text>
+  <circle cx="328.0" cy="522.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="404.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="442.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(5,8)</text>
+  <text x="442.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">12</text>
+  <circle cx="410.0" cy="522.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="486.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#ebf5f3" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,7)</text>
+  <text x="524.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#134e4a">14</text>
+  <circle cx="556.0" cy="522.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="492.0" cy="522.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="568.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="606.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,8)</text>
+  <text x="606.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">14–15</text>
+  <circle cx="574.0" cy="522.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="650.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="688.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,9)</text>
+  <text x="688.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">14–15</text>
+  <circle cx="656.0" cy="522.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="732.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="770.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(6,10)</text>
+  <text x="770.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">14–15</text>
+  <circle cx="738.0" cy="522.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="814.0" y="516.0" width="76.0" height="38.0" rx="3" fill="#faf5e8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="852.0" y="530.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,8)</text>
+  <text x="852.0" y="548.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#7c4a0a">16–17</text>
+  <circle cx="884.0" cy="522.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="820.0" cy="522.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="76.0" y="559.0" width="76.0" height="38.0" rx="3" fill="#f9efe8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="114.0" y="573.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,9)</text>
+  <text x="114.0" y="591.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#8a3b12">16–18</text>
+  <circle cx="146.0" cy="565.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="82.0" cy="565.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="158.0" y="559.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="196.0" y="573.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,10)</text>
+  <text x="196.0" y="591.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">16–19</text>
+  <circle cx="164.0" cy="565.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="240.0" y="559.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="278.0" y="573.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(7,11)</text>
+  <text x="278.0" y="591.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">16–19</text>
+  <circle cx="246.0" cy="565.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="322.0" y="559.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="360.0" y="573.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(8,9)</text>
+  <text x="360.0" y="591.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">18–21</text>
+  <circle cx="392.0" cy="565.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="328.0" cy="565.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="404.0" y="559.0" width="76.0" height="38.0" rx="3" fill="#edf3fa" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="442.0" y="573.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(9,10)</text>
+  <text x="442.0" y="591.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#1e4573">20–24</text>
+  <circle cx="474.0" cy="565.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="410.0" cy="565.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="486.0" y="559.0" width="76.0" height="38.0" rx="3" fill="#f4f6f8" stroke="#1a4d8f" stroke-width="1.65"/>
+  <text x="524.0" y="573.5" text-anchor="middle" style="font:600 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">M(10,11)</text>
+  <text x="524.0" y="591.5" text-anchor="middle" style="font:700 14.0px 'DejaVu Sans Mono', ui-monospace, monospace; fill:#334155">22–28</text>
+  <circle cx="556.0" cy="565.0" r="2.6" fill="#2b6cb0"/>
+  <circle cx="492.0" cy="565.0" r="2.6" fill="#1a4d8f"/>
+  <rect x="10" y="626" width="900" height="42" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="22" y="639" width="16" height="16" rx="2.5" fill="#ebf5f3" stroke="#5f9e98" stroke-width="1.2"/>
+  <text x="44" y="652" class="t-lbl">Exact (gap = 0)</text>
+  <rect x="150" y="639" width="16" height="16" rx="2.5" fill="#faf5e8" stroke="#c49a52" stroke-width="1.2"/>
+  <text x="172" y="652" class="t-lbl">Gap = 1</text>
+  <rect x="236" y="639" width="16" height="16" rx="2.5" fill="#f9efe8" stroke="#c87d55" stroke-width="1.2"/>
+  <text x="258" y="652" class="t-lbl">Gap = 2</text>
+  <rect x="322" y="639" width="16" height="16" rx="2.5" fill="#edf3fa" stroke="#6b93bd" stroke-width="1.2"/>
+  <text x="344" y="652" class="t-lbl">Gap = 3–4</text>
+  <rect x="420" y="639" width="16" height="16" rx="2.5" fill="#f4f6f8" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="442" y="652" class="t-lbl">Gap ≥ 5</text>
+  <circle cx="526" cy="647" r="3.2" fill="#2b6cb0"/>
+  <text x="535" y="652" class="t-lbl">&lt; published UB</text>
+  <rect x="652" y="639" width="16" height="16" rx="2.5" fill="#ffffff" stroke="#1a4d8f" stroke-width="1.65"/>
+  <circle cx="656" cy="643" r="2.4" fill="#1a4d8f"/>
+  <text x="674" y="652" class="t-lbl">Proved / tightened / Lean 4 (52 cells)</text>
+</svg>

@@ -1,0 +1,119 @@
+{
+  "pos_control_bounds_check": {
+    "pos_controls_checked": 3,
+    "subspaces": 372,
+    "elem_violations": 0,
+    "subrec_violations": 0
+  },
+  "subrec_bounds_S1_to_S13_total": 0,
+  "subrec_bounds_S14_exact_match": 3179328,
+  "subrec_bounds_S14_enum_s": 17.4062,
+  "elem_bounds_S1_to_S12_total": 0,
+  "elem_bounds_S13_count": 39936,
+  "elem_bounds_S13_enum_s": 1.4802,
+  "cs2_refutation_elem_S13": {
+    "cases": 39936,
+    "verdicts": {
+      "UNSAT": 39936
+    },
+    "total_nodes": 9710944,
+    "sum_cpu_s": 145.07,
+    "wall_s_16t": 77.703,
+    "max_case_s": 0.1524,
+    "status": "PROVEN_UNSAT"
+  },
+  "subrec_by_S": {
+    "10": {
+      "mode": "file",
+      "R": 10,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 0,
+      "u_multisets": 0,
+      "nodes": 0,
+      "s": 0.0
+    },
+    "11": {
+      "mode": "file",
+      "R": 11,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 0,
+      "u_multisets": 0,
+      "nodes": 0,
+      "s": 0.0
+    },
+    "12": {
+      "mode": "file",
+      "R": 12,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 0,
+      "u_multisets": 0,
+      "nodes": 0,
+      "s": 0.0
+    },
+    "13": {
+      "mode": "file",
+      "R": 13,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 8,
+      "u_multisets": 0,
+      "nodes": 0,
+      "s": 0.0
+    },
+    "14": {
+      "mode": "file",
+      "R": 14,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 39,
+      "u_multisets": 3179328,
+      "nodes": 440189031,
+      "s": 17.4062
+    }
+  },
+  "elem_by_S": {
+    "10": {
+      "mode": "elem",
+      "R": 10,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 0,
+      "u_multisets": 0,
+      "nodes": 0,
+      "s": 0.0
+    },
+    "11": {
+      "mode": "elem",
+      "R": 11,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 3,
+      "u_multisets": 0,
+      "nodes": 0,
+      "s": 0.0
+    },
+    "12": {
+      "mode": "elem",
+      "R": 12,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 34,
+      "u_multisets": 0,
+      "nodes": 31097,
+      "s": 0.002
+    },
+    "13": {
+      "mode": "elem",
+      "R": 13,
+      "global_plotkin_lb": 11,
+      "flats": 341,
+      "sum_capu": 65,
+      "u_multisets": 39936,
+      "nodes": 37621305,
+      "s": 1.4802
+    }
+  }
+}

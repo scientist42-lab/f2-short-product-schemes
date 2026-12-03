@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 444" width="920" height="444" role="img" aria-label="Zero-Node Pre-Filter Kill-Rate Scaling vs Output Width Excess and P_7 W_0^perp Barrier">
+  <defs>
+    <style>
+      .t-ptag  { font: 700 16.5px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #0f172a; }
+      .t-sec   { font: 700 14.0px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #1a4d8f; }
+      .t-lbl   { font: 700 12.6px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #1e293b; }
+      .t-sm    { font: 400 11.8px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #475569; }
+      .t-mono  { font: 700 12.6px 'DejaVu Sans Mono', ui-monospace, monospace; fill: #0f172a; }
+      .t-ms    { font: 400 12.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #1e293b; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="920" height="444" fill="#ffffff"/>
+  <text x="14" y="34" class="t-ptag">A</text>
+  <text x="34" y="34" class="t-sec">Pre-Filter Kill Rate vs. Output Width Excess</text>
+  <text x="24" y="52" class="t-sm">0-node pruning rises sharply once <tspan font-style="italic">n</tspan><tspan dy="3" font-size="9">c</tspan><tspan dy="-3" dx="2">−&#160;</tspan><tspan font-style="italic">n</tspan><tspan dy="3" font-size="9">b</tspan><tspan dy="-3" dx="3">≥ 2 (wide </tspan><tspan font-style="italic" dx="2">M</tspan>(6, ℓ) tensors)</text>
+  <rect x="203.2" y="74" width="222.8" height="292" fill="#e6f4f1" opacity="0.45"/>
+  <line x1="203.2" y1="74" x2="203.2" y2="366" stroke="#0f766e" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="312.8" y="282.6" text-anchor="middle" style="font:700 12.2px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#115e59">Wide-tensor regime</text>
+  <text x="312.8" y="300.0" text-anchor="middle" style="font:400 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#115e59">(26×–292× pre-filter speedup)</text>
+  <line x1="68" y1="331.2" x2="426" y2="331.2" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="60" y="335.2" text-anchor="end" class="t-sm">40%</text>
+  <line x1="68" y1="261.7" x2="426" y2="261.7" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="60" y="265.7" text-anchor="end" class="t-sm">60%</text>
+  <line x1="68" y1="192.2" x2="426" y2="192.2" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="60" y="196.2" text-anchor="end" class="t-sm">80%</text>
+  <line x1="68" y1="122.7" x2="426" y2="122.7" stroke="#e2e8f0" stroke-width="0.9"/>
+  <text x="60" y="126.7" text-anchor="end" class="t-sm">100%</text>
+  <line x1="93.6" y1="74" x2="93.6" y2="366" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="93.6" y="384" text-anchor="middle" class="t-sm">0</text>
+  <line x1="166.6" y1="74" x2="166.6" y2="366" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="166.6" y="384" text-anchor="middle" class="t-sm">1</text>
+  <line x1="239.7" y1="74" x2="239.7" y2="366" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="239.7" y="384" text-anchor="middle" class="t-sm">2</text>
+  <line x1="312.8" y1="74" x2="312.8" y2="366" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="312.8" y="384" text-anchor="middle" class="t-sm">3</text>
+  <line x1="385.8" y1="74" x2="385.8" y2="366" stroke="#e2e8f0" stroke-width="0.8"/>
+  <text x="385.8" y="384" text-anchor="middle" class="t-sm">4</text>
+  <line x1="68" y1="366" x2="426" y2="366" stroke="#334155" stroke-width="1"/>
+  <line x1="68" y1="74" x2="68" y2="366" stroke="#334155" stroke-width="1"/>
+  <text x="247.0" y="404" text-anchor="middle" class="t-lbl">Output width excess (<tspan font-style="italic">n</tspan><tspan dy="3" font-size="9">c</tspan><tspan dy="-3">&#160;−&#160;</tspan><tspan font-style="italic">n</tspan><tspan dy="3" font-size="9">b</tspan><tspan dy="-3">)</tspan></text>
+  <text x="26" y="220.0" text-anchor="middle" transform="rotate(-90 26 220.0)" class="t-lbl">0-node pre-filter kill rate (%)</text>
+  <polyline points="166.6,326.2 239.7,122.9 312.8,130.8 385.8,123.9" fill="none" stroke="#1a4d8f" stroke-width="2.2"/>
+  <rect x="89.1" y="170.3" width="9" height="9" fill="#b45309" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="101.6" y="178.8" style="font:700 12.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#78350f"><tspan font-style="italic">T</tspan>₇ (85.0%, 3.1×)</text>
+  <circle cx="166.6" cy="326.2" r="5" fill="#991b1b" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="120.6" y="302.2" text-anchor="middle" style="font:700 11.8px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#991b1b">M(6,7) TH: 41.5%</text>
+  <text x="120.6" y="316.2" text-anchor="middle" style="font:400 11.2px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">(direct search faster)</text>
+  <circle cx="239.7" cy="122.9" r="5" fill="#115e59" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="211.7" y="96.9" text-anchor="start" style="font:700 11.8px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#115e59">M(6,8): 99.92%</text>
+  <text x="211.7" y="110.9" text-anchor="start" style="font:400 11.2px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">(108.1M → 83k)</text>
+  <circle cx="312.8" cy="130.8" r="5" fill="#1e4e8c" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="312.8" y="152.8" text-anchor="middle" style="font:700 11.8px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#1e4e8c">M(6,9): 97.66%</text>
+  <text x="312.8" y="166.8" text-anchor="middle" style="font:400 11.2px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">(26× speedup)</text>
+  <circle cx="385.8" cy="123.8" r="5" fill="#0f766e" stroke="#ffffff" stroke-width="1.3"/>
+  <text x="403.8" y="97.8" text-anchor="end" style="font:700 11.8px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#0f766e">M(6,10): 99.6–99.7%</text>
+  <text x="403.8" y="111.8" text-anchor="end" style="font:400 11.2px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#334155">(187× / 292×)</text>
+  <circle cx="385.8" cy="124.1" r="3.6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="466" y="34" class="t-ptag">B</text>
+  <text x="486" y="34" class="t-sec"><tspan font-style="italic">P</tspan>₇ ≥ 20 Kernel Proof &amp; <tspan font-style="italic">W</tspan>₀<tspan dy="-4" font-size="9">⊥</tspan><tspan dy="4" dx="4">Rank-20 Barrier</tspan></text>
+  <text x="476" y="52" class="t-sm">5D quotient <tspan font-style="italic">W</tspan>₀<tspan dy="-4" font-size="8.5">⊥</tspan><tspan dy="4" dx="3">= ker(63) ∩ ker(65) ∩ ker(126) over F₂ (</tspan><tspan font-style="italic">I</tspan>₆ bounds)</text>
+  <rect x="476" y="66" width="420" height="62" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="476" y="66" width="3" height="62" fill="#0f766e"/>
+  <text x="486" y="85" class="t-lbl" style="fill:#115e59"><tspan font-style="italic">r</tspan> ≤ 19  (|<tspan font-style="italic">S</tspan><tspan dy="3" font-size="9">f</tspan><tspan dy="-3">| ≥ 12, <tspan font-style="italic">s</tspan> ≤ 18)</tspan></text>
+  <text x="486" y="103" class="t-mono" style="fill:#0f172a">0 raw multisets</text>
+  <text x="486" y="120" class="t-ms">Refuted in Lean 4 Stage-1 Farkas tree</text>
+  <text x="886" y="88" text-anchor="end" style="font:700 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#115e59">[Lean 4]</text>
+  <rect x="476" y="136" width="420" height="62" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="476" y="136" width="3" height="62" fill="#1a4d8f"/>
+  <text x="486" y="155" class="t-lbl" style="fill:#1a4d8f"><tspan font-style="italic">r</tspan> = 19  (|<tspan font-style="italic">S</tspan><tspan dy="3" font-size="9">f</tspan><tspan dy="-3">| ≥ 12, <tspan font-style="italic">s</tspan> = 19)</tspan></text>
+  <text x="486" y="173" class="t-mono" style="fill:#0f172a">915 raw → 13 S₃-orbits</text>
+  <text x="486" y="190" class="t-ms">Refuted in Lean P7Kernel + dual completion</text>
+  <text x="886" y="158" text-anchor="end" style="font:700 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#1a4d8f">[P₇ ≥ 20]</text>
+  <rect x="476" y="206" width="420" height="62" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="476" y="206" width="3" height="62" fill="#2b6cb0"/>
+  <text x="486" y="225" class="t-lbl" style="fill:#1e4e8c"><tspan font-style="italic">r</tspan> = 20  (<tspan font-style="italic">n</tspan>₀ ≥ 2, <tspan font-style="italic">s</tspan> ≤ 18)</text>
+  <text x="486" y="243" class="t-mono" style="fill:#0f172a">4 raw → 0 (k=3 cuts)</text>
+  <text x="486" y="260" class="t-ms">Proves n₀ = m₆₃ + m₆₅ + m₁₂₆ ≤ 1</text>
+  <text x="886" y="228" text-anchor="end" style="font:700 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#1e4e8c">[Proved]</text>
+  <rect x="476" y="276" width="420" height="62" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="476" y="276" width="3" height="62" fill="#b45309"/>
+  <text x="486" y="295" class="t-lbl" style="fill:#78350f"><tspan font-style="italic">r</tspan> = 20  (<tspan font-style="italic">n</tspan>₀ = 1, <tspan font-style="italic">s</tspan> = 19)</text>
+  <text x="486" y="313" class="t-mono" style="fill:#0f172a">289,561 → 43,215</text>
+  <text x="486" y="330" class="t-ms">43,195 UNSAT (99.95%), 0 SAT, 20 ABORT</text>
+  <text x="886" y="298" text-anchor="end" style="font:700 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#78350f">[99.95%]</text>
+  <rect x="476" y="346" width="420" height="62" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+  <rect x="476" y="346" width="3" height="62" fill="#991b1b"/>
+  <text x="486" y="365" class="t-lbl" style="fill:#7f1d1d"><tspan font-style="italic">r</tspan> = 20  (<tspan font-style="italic">n</tspan>₀ = 0, <tspan font-style="italic">s</tspan> = 20)</text>
+  <text x="486" y="383" class="t-mono" style="fill:#0f172a">3 rank-20 schemes</text>
+  <text x="486" y="400" class="t-ms">Exact barrier; 2D I₆ pencils rank-9 SAT</text>
+  <text x="886" y="368" text-anchor="end" style="font:700 11.4px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#7f1d1d">[Barrier]</text>
+</svg>

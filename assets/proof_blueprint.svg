@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 588" width="920" height="588" role="img" aria-label="Level L0 Proof-Dependency Blueprint of Certified Bilinear Rank Bounds">
+  <defs>
+    <style>
+      .t-band  { font: 700 13.0px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #1e293b; }
+      .t-bsub  { font: 400 11.8px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #475569; }
+      .t-node  { font: 700 13.2px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #0f172a; }
+      .t-body  { font: 400 12.2px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill: #1e293b; }
+      .t-foot  { font: 400 11.5px 'Liberation Sans', 'DejaVu Sans', Helvetica, sans-serif; fill: #475569; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="588" fill="#ffffff"/>
+  <rect x="10" y="16" width="132" height="114" fill="#eef1f5"/>
+  <text x="18" y="44" class="t-band" style="fill:#1a4d8f">LAYER 1</text>
+  <text x="18" y="64" class="t-band">Foundations</text>
+  <text x="18" y="83" class="t-bsub">Sec. 2: Defs &amp; cuts</text>
+  <line x1="10" y1="139" x2="910" y2="139" stroke="#cbd5e1" stroke-width="0.85"/>
+  <rect x="10" y="148" width="132" height="118" fill="#eef1f5"/>
+  <text x="18" y="176" class="t-band" style="fill:#1a4d8f">LAYER 2</text>
+  <text x="18" y="196" class="t-band">Pure Lean 4</text>
+  <text x="18" y="215" class="t-bsub">Sec. 3: 60 thms, 26 mod.</text>
+  <line x1="10" y1="275" x2="910" y2="275" stroke="#cbd5e1" stroke-width="0.85"/>
+  <rect x="10" y="284" width="132" height="132" fill="#eef1f5"/>
+  <text x="18" y="312" class="t-band" style="fill:#1a4d8f">LAYER 3</text>
+  <text x="18" y="332" class="t-band">Closures</text>
+  <text x="18" y="351" class="t-bsub">Sec. 4–5: Lean + SAT</text>
+  <line x1="10" y1="425" x2="910" y2="425" stroke="#cbd5e1" stroke-width="0.85"/>
+  <rect x="10" y="434" width="132" height="114" fill="#eef1f5"/>
+  <text x="18" y="462" class="t-band" style="fill:#1a4d8f">LAYER 4</text>
+  <text x="18" y="482" class="t-band">Lifting</text>
+  <text x="18" y="501" class="t-bsub">Sec. 6: Flips, Mod-2</text>
+  <rect x="156" y="26" width="240" height="94" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="156" y="26" width="3.5" height="94" fill="#1a4d8f"/>
+  <text x="166" y="45" class="t-node" style="fill:#1a4d8f">Tensor Rank &amp; Sym.</text>
+  <text x="387" y="44" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">Sec 2.1–2.3</text>
+  <text x="166" y="64" class="t-body">Def. 2.1: Scheme &amp; rk<tspan dy="3" font-size="9">F</tspan><tspan dy="-3">(<tspan font-style="italic">T</tspan>)</tspan></text>
+  <text x="166" y="81.5" class="t-body">Lem. 2.2: PGL₂(F<tspan font-style="italic">q</tspan>) on <tspan font-style="italic">P</tspan>ₙ (<tspan font-style="italic">S</tspan>₃, <tspan font-style="italic">S</tspan>₄)</text>
+  <text x="166" y="99.0" class="t-body">Lem. 2.3: <tspan font-style="italic">T</tspan>ₙ = <tspan font-style="italic">M</tspan>(<tspan font-style="italic">n</tspan>−1, <tspan font-style="italic">n</tspan>) + 2</text>
+  <rect x="408" y="26" width="240" height="94" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="408" y="26" width="3.5" height="94" fill="#1a4d8f"/>
+  <text x="418" y="45" class="t-node" style="fill:#1a4d8f">4-Level Cut Hierarchy</text>
+  <text x="639" y="44" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">Sec 2.2</text>
+  <text x="418" y="64" class="t-body">L1: Slice + code; L2: 2D Kron.</text>
+  <text x="418" y="81.5" class="t-body">L3: 3D/4D subtensors, <tspan font-style="italic">k</tspan>=3 cuts</text>
+  <text x="418" y="99.0" class="t-body">L4: Exact LP + ℕ-Farkas B&amp;B</text>
+  <rect x="660" y="26" width="240" height="94" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="660" y="26" width="3.5" height="94" fill="#0f766e"/>
+  <text x="670" y="45" class="t-node" style="fill:#0f766e">Peeling &amp; Additivity</text>
+  <text x="891" y="44" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">Sec 2.3</text>
+  <text x="670" y="64" class="t-body">Prop. 2.4: Radical ladder <tspan font-style="italic">K</tspan> ⊆ <tspan font-style="italic">J</tspan></text>
+  <text x="670" y="81.5" class="t-body">Thm. 2.5: Matroid union (F₃)</text>
+  <text x="670" y="99.0" class="t-body">+2<tspan font-style="italic">d</tspan> uncond. (<tspan font-style="italic">d</tspan>≥3): +6, +8, +10</text>
+  <rect x="156" y="158" width="179" height="98" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="156" y="158" width="3.5" height="98" fill="#0f766e"/>
+  <text x="166" y="177" class="t-node" style="fill:#0f766e">ℕ-Farkas</text>
+  <text x="326" y="176" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1]</text>
+  <text x="166" y="196" class="t-body">F₂: <tspan font-style="italic">P</tspan>₄≥9, <tspan font-style="italic">P</tspan>₅≥13, <tspan font-style="italic">P</tspan>₆=17</text>
+  <text x="166" y="213.5" class="t-body">F₃: <tspan font-style="italic">P</tspan>₆=15 (303 leaves)</text>
+  <text x="166" y="231.0" class="t-body">518 leaves, no (<tspan font-style="italic">v</tspan>,<tspan font-style="italic">w</tspan>) search</text>
+  <rect x="345" y="158" width="179" height="98" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="345" y="158" width="3.5" height="98" fill="#0f766e"/>
+  <text x="355" y="177" class="t-node" style="fill:#0f766e">F₃ Quotients</text>
+  <text x="515" y="176" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1]</text>
+  <text x="355" y="196" class="t-body">F₃: <tspan font-style="italic">P</tspan>₇≥17, <tspan font-style="italic">P</tspan>₉≥22</text>
+  <text x="355" y="213.5" class="t-body">F₃: <tspan font-style="italic">P</tspan>₁₀≥25, <tspan font-style="italic">P</tspan>₁₁≥27</text>
+  <text x="355" y="231.0" class="t-body">572 thms; max gap 9 → 8</text>
+  <rect x="534" y="158" width="179" height="98" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="534" y="158" width="3.5" height="98" fill="#0f766e"/>
+  <text x="544" y="177" class="t-node" style="fill:#0f766e">Jordan &amp; Groups</text>
+  <text x="704" y="176" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1]</text>
+  <text x="544" y="196" class="t-body">F₂: <tspan font-style="italic">M</tspan>(5,6)=12, <tspan font-style="italic">V</tspan>₄=8, <tspan font-style="italic">S</tspan>₃=10</text>
+  <text x="544" y="213.5" class="t-body">F₃: <tspan font-style="italic">C</tspan>₈=11, <tspan font-style="italic">C</tspan>₁₁≥21, ord. 8</text>
+  <text x="544" y="231.0" class="t-body">⟨2,2,<tspan font-style="italic">p</tspan>⟩₂, <tspan font-style="italic">Q</tspan>₈≥18, <tspan font-style="italic">D</tspan>₄≥17</text>
+  <rect x="723" y="158" width="177" height="98" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="723" y="158" width="3.5" height="98" fill="#991b1b"/>
+  <text x="733" y="177" class="t-node" style="fill:#991b1b"><tspan font-style="italic">P</tspan>₇ ≥ 20 &amp; Wall</text>
+  <text x="891" y="176" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1]</text>
+  <text x="733" y="196" class="t-body">5D <tspan font-style="italic">W</tspan>₀⊥: 2,342+410 leaves</text>
+  <text x="733" y="213.5" class="t-body">Prop. 3.7: rk(<tspan font-style="italic">P</tspan>₇|<tspan font-style="italic">W</tspan>₀⊥)≤20</text>
+  <text x="733" y="231.0" class="t-body">651 2D <tspan font-style="italic">I</tspan>₆-pencils rank 9</text>
+  <rect x="156" y="294" width="179" height="112" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="156" y="294" width="3.5" height="112" fill="#1a4d8f"/>
+  <text x="166" y="313" class="t-node" style="fill:#1a4d8f">F₂ Closures</text>
+  <text x="326" y="312" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1+T3]</text>
+  <text x="166" y="332" class="t-body"><tspan font-style="italic">M</tspan>(6,7)=16 ⇒ <tspan font-style="italic">T</tspan>₇=18 (+9)</text>
+  <text x="166" y="349.5" class="t-body"><tspan font-style="italic">M</tspan>(6,10)=17 (44 6D leaves)</text>
+  <text x="166" y="367.0" class="t-body"><tspan font-style="italic">M</tspan>(6,8)≥16, <tspan font-style="italic">C</tspan>₁₀≥24 (+3)</text>
+  <text x="166" y="384.5" class="t-body">25 / 49 F₂ cells exact</text>
+  <rect x="345" y="294" width="179" height="112" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="345" y="294" width="3.5" height="112" fill="#1a4d8f"/>
+  <text x="355" y="313" class="t-node" style="fill:#1a4d8f">F₃ Closures</text>
+  <text x="515" y="312" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1+T3]</text>
+  <text x="355" y="332" class="t-body"><tspan font-style="italic">M</tspan>(5,7..8)=12, <tspan font-style="italic">M</tspan>(6,7)=14</text>
+  <text x="355" y="349.5" class="t-body"><tspan font-style="italic">C</tspan>₆⁻=14, F₇₂₉≥14 → <tspan font-style="italic">C</tspan>₇,<tspan font-style="italic">C</tspan>₇⁻</text>
+  <text x="355" y="367.0" class="t-body">Matroid: <tspan font-style="italic">C</tspan>₈⁻, <tspan font-style="italic">C</tspan>₁₀, <tspan font-style="italic">C</tspan>₁₀⁻</text>
+  <text x="355" y="384.5" class="t-body">28 / 56 F₃ cells exact</text>
+  <rect x="534" y="294" width="179" height="112" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="534" y="294" width="3.5" height="112" fill="#1a4d8f"/>
+  <text x="544" y="313" class="t-node" style="fill:#1a4d8f">Groups/Fields</text>
+  <text x="704" y="312" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1+T3]</text>
+  <text x="544" y="332" class="t-body">F₈₁=9, F₃[<tspan font-style="italic">S</tspan>₃]=12; 24/28</text>
+  <text x="544" y="349.5" class="t-body">F₂[<tspan font-style="italic">Q</tspan>₈]=F₂[<tspan font-style="italic">D</tspan>₄]=20</text>
+  <text x="544" y="367.0" class="t-body"><tspan font-style="italic">C</tspan>₄×<tspan font-style="italic">C</tspan>₂∈[20,21], <tspan font-style="italic">C</tspan>₂³∈[19,21]</text>
+  <text x="544" y="384.5" class="t-body">21 / 31 generalized exact</text>
+  <rect x="723" y="294" width="177" height="112" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="723" y="294" width="3.5" height="112" fill="#1a4d8f"/>
+  <text x="733" y="313" class="t-node" style="fill:#1a4d8f">Matrix Tensors</text>
+  <text x="891" y="312" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T1–T3]</text>
+  <text x="733" y="332" class="t-body">⟨2,3,3⟩₂ = 15 (2 orbits)</text>
+  <text x="733" y="349.5" class="t-body">⟨2,3,4⟩₂ rk₁ ≥ 18 (Lean)</text>
+  <text x="733" y="367.0" class="t-body">31 generalized instances</text>
+  <text x="733" y="384.5" class="t-body">+5 subsumed ref. bounds</text>
+  <rect x="156" y="444" width="240" height="94" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="156" y="444" width="3.5" height="94" fill="#334155"/>
+  <text x="166" y="463" class="t-node" style="fill:#334155">Atomic 2→3 Flips</text>
+  <text x="387" y="462" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T4]</text>
+  <text x="166" y="482" class="t-body">Escapes 0-pair rigidity (1 vs 3.66M)</text>
+  <text x="166" y="499.5" class="t-body">91.3B CUDA steps (0 drops)</text>
+  <text x="166" y="517.0" class="t-body">29/23 &lt; pub. UB; F₂: <tspan font-style="italic">T</tspan>₁₂–<tspan font-style="italic">T</tspan>₁₄</text>
+  <rect x="408" y="444" width="240" height="94" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="408" y="444" width="3.5" height="94" fill="#b45309"/>
+  <text x="418" y="463" class="t-node" style="fill:#b45309">Mod-2 Obstruction</text>
+  <text x="639" y="462" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[Exact]</text>
+  <text x="418" y="482" class="t-body">Prop. 6.1: rk<tspan dy="3" font-size="9">Z</tspan><tspan dy="-3">(<tspan font-style="italic">T</tspan>) ≥ rk<tspan dy="3" font-size="9">F₂</tspan><tspan dy="-3">(<tspan font-style="italic">T</tspan> mod 2)</tspan></tspan></text>
+  <text x="418" y="499.5" class="t-body">Blocks 26/56 F₃ (13+4+9 walls)</text>
+  <text x="418" y="517.0" class="t-body"><tspan font-style="italic">C</tspan>₄⁻ search vs rk<tspan dy="3" font-size="9">Q</tspan><tspan dy="-3"> = 7 proof</tspan></text>
+  <rect x="660" y="444" width="240" height="94" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
+  <rect x="660" y="444" width="3.5" height="94" fill="#0f766e"/>
+  <text x="670" y="463" class="t-node" style="fill:#0f766e">Char-0 Lift &amp; Cost</text>
+  <text x="891" y="462" text-anchor="end" style="font:400 11.0px 'Liberation Serif', 'DejaVu Serif', Georgia, serif; fill:#475569">[T4]</text>
+  <text x="670" y="482" class="t-body">13 lifted: 7 Z, 5 Z[1/2], 1 Z[1/5]</text>
+  <text x="670" y="499.5" class="t-body">ρ<tspan dy="3" font-size="9">min</tspan><tspan dy="-3"> ∈ [1.87, 14.00] exact</tspan></text>
+  <text x="670" y="517.0" class="t-body">Scalar int64_t CPU: 0.18–0.63×</text>
+  <path d="M 250.0,120.0 L 250.0,139.0 L 245.0,139.0 L 245.0,153.0" fill="none" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 490.0,120.0 L 490.0,135.0 L 434.0,135.0 L 434.0,153.0" fill="none" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 550.0,120.0 L 550.0,135.0 L 615.0,135.0 L 615.0,153.0" fill="none" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 580.0,120.0 L 580.0,142.0 L 811.0,142.0 L 811.0,153.0" fill="none" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 745.0,120.0 L 745.0,131.0 L 645.0,131.0 L 645.0,153.0" fill="none" stroke="#0f766e" stroke-width="1.25" marker-end="url(#arr)"/>
+  <line x1="245.0" y1="256.0" x2="245.0" y2="289.0" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <line x1="434.0" y1="256.0" x2="434.0" y2="289.0" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <line x1="623.0" y1="256.0" x2="623.0" y2="289.0" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 650.0,256.0 L 650.0,277.0 L 811.0,277.0 L 811.0,289.0" fill="none" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 245.0,406.0 L 245.0,428.0 L 276.0,428.0 L 276.0,439.0" fill="none" stroke="#64748b" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 272.0,406.0 L 272.0,421.0 L 505.0,421.0 L 505.0,439.0" fill="none" stroke="#b45309" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 434.0,406.0 L 434.0,421.0 L 540.0,421.0 L 540.0,439.0" fill="none" stroke="#b45309" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 464.0,406.0 L 464.0,430.0 L 755.0,430.0 L 755.0,439.0" fill="none" stroke="#0f766e" stroke-width="1.25" marker-end="url(#arr)"/>
+  <path d="M 811.0,406.0 L 811.0,423.0 L 795.0,423.0 L 795.0,439.0" fill="none" stroke="#0f766e" stroke-width="1.25" marker-end="url(#arr)"/>
+  <line x1="10" y1="556" x2="910" y2="556" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="12" y="575" class="t-foot">Tiers: T1 = Lean 4.36.0 kernel (60 audited theorems, 26 modules); T2 = dual LRAT / rational LP; T3 = Lean reductions + solvers; T4 = exact recomputation.</text>
+</svg>

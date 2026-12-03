@@ -1,0 +1,204 @@
+{
+  "kind": "projective_farkas",
+  "q": 3,
+  "mode": 0,
+  "orig_dims": [
+    4,
+    6,
+    6
+  ],
+  "concise_dims": [
+    4,
+    6,
+    6
+  ],
+  "n_pg": 40,
+  "n_rows_total": 19858,
+  "lb_q": "48/5",
+  "lb_int": 10,
+  "primal_float": 9.6,
+  "dual_support": [
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          0,
+          7
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          1,
+          15
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          2,
+          23
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          3,
+          32
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          4,
+          15
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          5,
+          18
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          6,
+          20
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          7,
+          13
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          8,
+          15
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          8,
+          16
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          9,
+          18
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          9,
+          19
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          10,
+          20
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          11,
+          14
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          12,
+          14
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    },
+    {
+      "meta": {
+        "type": "2D_kron",
+        "pts": [
+          12,
+          17
+        ]
+      },
+      "rhs": 9,
+      "lam": "1/15"
+    }
+  ],
+  "tensor_spec": {
+    "kind": "matmul",
+    "m": 2,
+    "n": 2,
+    "p": 3
+  }
+}

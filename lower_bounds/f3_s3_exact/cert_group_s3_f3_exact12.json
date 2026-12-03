@@ -1,0 +1,279 @@
+{
+  "problem": "Group_S3_F3",
+  "field": "F3",
+  "dims": [
+    6,
+    6,
+    6
+  ],
+  "proved_lb": 12,
+  "verified_ub": 12,
+  "exact": true,
+  "method": "Radical-Ideal Elimination Ladder (dim J^2 = 2) + 5-orbit isotopy collapse + exact f3_cs R=9 UNSAT",
+  "jacobson_radical_dim": 4,
+  "J_basis": [
+    [
+      1,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+    ]
+  ],
+  "J2_dim": 2,
+  "J2_basis": [
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "total_normalized_V4": 729,
+  "n_isotopy_orbits": 5,
+  "aut_S3_order": 6,
+  "verified_conj_generators": 13,
+  "orbits": [
+    {
+      "orbit_id": 0,
+      "size": 162,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "status_r9": "UNSAT",
+      "n_codes_r9": 1490,
+      "elapsed_r9_s": 0.491
+    },
+    {
+      "orbit_id": 1,
+      "size": 162,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "status_r9": "UNSAT",
+      "n_codes_r9": 7207,
+      "elapsed_r9_s": 0.604
+    },
+    {
+      "orbit_id": 2,
+      "size": 162,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "status_r9": "UNSAT",
+      "n_codes_r9": 1554,
+      "elapsed_r9_s": 0.518
+    },
+    {
+      "orbit_id": 3,
+      "size": 162,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "status_r9": "UNSAT",
+      "n_codes_r9": 7207,
+      "elapsed_r9_s": 0.582
+    },
+    {
+      "orbit_id": 4,
+      "size": 81,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "status_r9": "UNSAT",
+      "n_codes_r9": 22478,
+      "elapsed_r9_s": 0.797
+    }
+  ],
+  "positive_control_scheme": "schemes/tensors/Group_S3_F3_r12.json"
+}

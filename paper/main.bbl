@@ -1,0 +1,288 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{AlderStrassen1981}
+Alexander Alder and Volker Strassen, \emph{On the algorithmic complexity of
+  associative algebras}, Theoretical Computer Science \textbf{15} (1981),
+  no.~2, 201--211.
+
+\bibitem{Alekseyev1985}
+Valery~B. Alekseyev, \emph{On the complexity of some algorithms of matrix
+  multiplication}, Journal of Algorithms \textbf{6} (1985), no.~1, 71--85.
+
+\bibitem{AverbuchGalilWinograd1988}
+Amir Averbuch, Zvi Galil, and Shmuel Winograd, \emph{Classification of all the
+  minimal bilinear algorithms for computing the coefficients of the product of
+  two polynomials modulo a polynomial, {Part I}: The algebra {$G[u]/\langle
+  Q(u)^l\rangle$}, {$l > 1$}}, Theoretical Computer Science \textbf{58} (1988),
+  no.~1--3, 17--56.
+
+\bibitem{AverbuchGalilWinograd1991}
+\bysame, \emph{Classification of all the minimal bilinear algorithms for
+  computing the coefficients of the product of two polynomials modulo a
+  polynomial, {Part II}: The algebra {$G[u]/\langle u^n\rangle$}}, Theoretical
+  Computer Science \textbf{86} (1991), no.~2, 143--203.
+
+\bibitem{BalletEtAl2020}
+St{\'e}phane Ballet, Jean Chaumine, Julia Pieltant, Matthieu Rambaud, Hugues
+  Randriambololona, and Robert Rolland, \emph{On the tensor rank of
+  multiplication in finite extensions of finite fields and related issues in
+  algebraic geometry}, arXiv:1906.07456v2 [math.AG], 2020.
+
+\bibitem{BarbulescuEtAl2012}
+Razvan Barbulescu, J{\'e}r{\'e}mie Detrey, Nicolas Estibals, and Paul
+  Zimmermann, \emph{Finding optimal formulae for bilinear maps}, Arithmetic of
+  Finite Fields (WAIFI 2012) (Ferruh {\"O}zbudak and Francisco
+  Rodr{\'i}guez-Henr{\'i}quez, eds.), Lecture Notes in Computer Science, vol.
+  7369, Springer, 2012, pp.~168--186.
+
+\bibitem{Blaeser2003}
+Markus Bl{\"a}ser, \emph{On the complexity of the multiplication of matrices of
+  small formats}, Journal of Complexity \textbf{19} (2003), no.~1, 43--60.
+
+\bibitem{Blaeser2005}
+\bysame, \emph{A complete characterization of the algebras of minimal bilinear
+  complexity}, SIAM Journal on Computing \textbf{34} (2004), no.~2, 277--298.
+
+\bibitem{BrockettDobkin1978}
+Roger~W. Brockett and David Dobkin, \emph{On the optimal evaluation of a set of
+  bilinear forms}, Linear Algebra and its Applications \textbf{19} (1978),
+  no.~3, 207--235.
+
+\bibitem{BurgisserClausenShokrollahi1997}
+Peter B{\"u}rgisser, Michael Clausen, and M.~Amin Shokrollahi, \emph{Algebraic
+  complexity theory}, Grundlehren der mathematischen Wissenschaften, vol. 315,
+  Springer, 1997.
+
+\bibitem{Cenk2009PhD}
+Murat Cenk, \emph{Results on complexity of multiplication over finite fields},
+  Ph.D. thesis, Middle East Technical University, Graduate School of Applied
+  Mathematics, 2009.
+
+\bibitem{Cenk2018}
+\bysame, \emph{Karatsuba-like formulae and their associated techniques},
+  Journal of Cryptographic Engineering \textbf{8} (2018), no.~3, 259--269.
+
+\bibitem{CenkHasan2015}
+Murat Cenk and M.~Anwar Hasan, \emph{Some new results on binary polynomial
+  multiplication}, Journal of Cryptographic Engineering \textbf{5} (2015),
+  no.~4, 289--303.
+
+\bibitem{CenkOzbudak2010}
+Murat Cenk and Ferruh {\"O}zbudak, \emph{On multiplication in finite fields},
+  Journal of Complexity \textbf{26} (2010), no.~2, 172--186.
+
+\bibitem{CenkOzbudak2011}
+\bysame, \emph{Multiplication of polynomials modulo {$x^n$}}, Theoretical
+  Computer Science \textbf{412} (2011), no.~29, 3451--3462.
+
+\bibitem{Covanov2018PhD}
+Svyatoslav Covanov, \emph{Multiplication algorithms: bilinear complexity and
+  fast asymptotic methods}, Ph.D. thesis, Universit{\'e} de Lorraine, 2018, NNT
+  2018LORR0057.
+
+\bibitem{Covanov2019}
+\bysame, \emph{Improved method for finding optimal formulas for bilinear maps
+  in a finite field}, Theoretical Computer Science \textbf{790} (2019), 41--65.
+
+\bibitem{deGroote1983}
+Hans~F. de~Groote, \emph{Characterization of division algebras of minimal rank
+  and the structure of their algorithm varieties}, SIAM Journal on Computing
+  \textbf{12} (1983), no.~1, 101--117.
+
+\bibitem{deMouraUllrich2021}
+Leonardo de~Moura and Sebastian Ullrich, \emph{The {Lean 4} theorem prover and
+  programming language}, Automated Deduction -- CADE 28, Lecture Notes in
+  Computer Science, vol. 12699, Springer, 2021, pp.~625--635.
+
+\bibitem{DecompositionAI2026a}
+{decomposition.ai}, \emph{New upper bounds for the bilinear complexity of
+  truncated polynomial multiplication over {$\mathbb{F}_3$}}, Zenodo preprint,
+  \nolinkurl{doi:10.5281/zenodo.24561897}, 2026.
+
+\bibitem{DecompositionAI2026b}
+\bysame, \emph{Truncated polynomial multiplication over {$\mathbb{F}_3$}:
+  {$R_{\mathbb{F}_3}(\mathbb{F}_3[x]/(x^{10})) \le 27$} and an explicit family
+  of rank {$4n-13$}}, Zenodo preprint, \nolinkurl{doi:10.5281/zenodo.24578155},
+  2026.
+
+\bibitem{Edmonds1970}
+Jack Edmonds, \emph{Submodular functions, matroids, and certain polyhedra},
+  Combinatorial Structures and Their Applications (Proc.\ Calgary Internat.\
+  Conf., 1969) (New York), Gordon and Breach, 1970, pp.~69--87.
+
+\bibitem{FanHasan2007}
+Haining Fan and M.~Anwar Hasan, \emph{Comments on ``{Five}, six, and seven-term
+  {Karatsuba}-like formulae''}, IEEE Transactions on Computers \textbf{56}
+  (2007), no.~5, 716--717.
+
+\bibitem{FawziEtAl2022}
+Alhussein Fawzi, Matej Balog, Aja Huang, Thomas Hubert, Bernardino
+  Romera-Paredes, Mohammadamin Barekatain, Alexander Novikov, Francisco J.~R.
+  Ruiz, Julian Schrittwieser, Grzegorz Swirszcz, David Silver, Demis Hassabis,
+  and Pushmeet Kohli, \emph{Discovering faster matrix multiplication algorithms
+  with reinforcement learning}, Nature \textbf{610} (2022), no.~7930, 47--53,
+  Factorization dataset: \url{https://github.com/google-deepmind/alphatensor}
+  (Apache-2.0).
+
+\bibitem{FiducciaZalcstein1977}
+Charles~M. Fiduccia and Yechezkel Zalcstein, \emph{Algebras having linear
+  multiplicative complexities}, Journal of the ACM \textbf{24} (1977), no.~2,
+  311--331.
+
+\bibitem{GrasslCodeTables}
+Markus Grassl, \emph{Bounds on the minimum distance of linear codes and quantum
+  codes}, \url{https://www.codetables.de}, 2007, Accessed 2026-11-25.
+
+\bibitem{Griesmer1960}
+James~H. Griesmer, \emph{A bound for error-correcting codes}, IBM Journal of
+  Research and Development \textbf{4} (1960), no.~5, 532--542.
+
+\bibitem{HopcroftKerr1971}
+John~E. Hopcroft and Leslie~R. Kerr, \emph{On minimizing the number of
+  multiplications necessary for matrix multiplication}, SIAM Journal on Applied
+  Mathematics \textbf{20} (1971), no.~1, 30--36.
+
+\bibitem{JaJa1979}
+Joseph Ja'Ja', \emph{Optimal evaluation of pairs of bilinear forms}, SIAM
+  Journal on Computing \textbf{8} (1979), no.~3, 443--462.
+
+\bibitem{KaminskiBshouty1989}
+Michael Kaminski and Nader~H. Bshouty, \emph{Multiplicative complexity of
+  polynomial multiplication over finite fields}, Journal of the ACM \textbf{36}
+  (1989), no.~1, 150--170.
+
+\bibitem{KauersMoosbauer2023}
+Manuel Kauers and Jakob Moosbauer, \emph{Flip graphs for matrix
+  multiplication}, Proceedings of the 2023 International Symposium on Symbolic
+  and Algebraic Computation (ISSAC), ACM, 2023, pp.~381--388.
+
+\bibitem{KauersWood2025}
+Manuel Kauers and Isaac Wood, \emph{Exploring the meta flip graph for matrix
+  multiplication}, arXiv:2510.19787 [cs.SC], 2025.
+
+\bibitem{KhoruzhiiGelssPokutta2025}
+Kirill Khoruzhii, Patrick Gel{\ss}, and Sebastian Pokutta, \emph{Faster
+  algorithms for structured matrix multiplication via flip graph search},
+  arXiv:2511.10786 [cs.SC], 2025.
+
+\bibitem{Laderman1976}
+Julian~D. Laderman, \emph{A noncommutative algorithm for multiplying {$3 \times
+  3$} matrices using 23 multiplications}, Bulletin of the American Mathematical
+  Society \textbf{82} (1976), no.~1, 126--128.
+
+\bibitem{LavrauwSheekey2022}
+Michel Lavrauw and John Sheekey, \emph{The tensor rank of semifields of order
+  16 and 81}, Linear Algebra and its Applications \textbf{643} (2022), 99--124.
+
+\bibitem{LempelWinograd1977}
+Abraham Lempel and Shmuel Winograd, \emph{A new approach to error-correcting
+  codes}, IEEE Transactions on Information Theory \textbf{23} (1977), no.~4,
+  503--508.
+
+\bibitem{MacWilliamsSloane1977}
+F.~Jessie MacWilliams and Neil J.~A. Sloane, \emph{The theory of
+  error-correcting codes}, North-Holland Mathematical Library, vol.~16,
+  North-Holland, Amsterdam, 1977.
+
+\bibitem{Montgomery2005}
+Peter~L. Montgomery, \emph{Five, six, and seven-term {Karatsuba}-like
+  formulae}, IEEE Transactions on Computers \textbf{54} (2005), no.~3,
+  362--369.
+
+\bibitem{Morse2026}
+Gregory Morse, \emph{Unrestricted {Boolean} multiplicative complexity of
+  four-term binary polynomial multiplication: Rational places, {Hasse} jets,
+  and the failure of nonlinear feedback}, arXiv:2608.30238 [cs.CC], 2026.
+
+\bibitem{Oseledets2008LAA}
+Ivan~V. Oseledets, \emph{Optimal {Karatsuba}-like formulae for certain bilinear
+  forms in {$\mathrm{GF}(2)$}}, Linear Algebra and its Applications
+  \textbf{429} (2008), no.~8--9, 2052--2066.
+
+\bibitem{Oseledets2011}
+\bysame, \emph{Improved {$n$}-term {Karatsuba}-like formulas in
+  {$\mathrm{GF}(2)$}}, IEEE Transactions on Computers \textbf{60} (2011),
+  no.~8, 1212--1216.
+
+\bibitem{Pan2012}
+Victor~Y. Pan, \emph{A note on the paper by {Murat Cenk} and {Ferruh
+  {\"O}zbudak} ``{Multiplication} of polynomials modulo {$x^n$}'', {Theoret.\
+  Comput.\ Sci.} 412 (2011) 3451--3462}, Theoretical Computer Science
+  \textbf{428} (2012), 91.
+
+\bibitem{Rambaud2014}
+Matthieu Rambaud, \emph{Finding optimal {Chudnovsky}--{Chudnovsky}
+  multiplication algorithms}, Arithmetic of Finite Fields (WAIFI 2014), Lecture
+  Notes in Computer Science, vol. 9061, Springer, 2015, pp.~45--60.
+
+\bibitem{Rambaud2017PhD}
+\bysame, \emph{Courbes de {Shimura} et algorithmes bilin{\'e}aires de
+  multiplication dans les corps finis}, Ph.D. thesis, T{\'e}l{\'e}com
+  ParisTech, 2017, NNT 2017ENST0042; Table~I.2.1, Remark~II.3.1, and official
+  WAIFI~2014 errata.
+
+\bibitem{Randriambololona2012}
+Hugues Randriambololona, \emph{Bilinear complexity of algebras and the
+  {Chudnovsky}--{Chudnovsky} interpolation method}, Journal of Complexity
+  \textbf{28} (2012), no.~4, 489--517.
+
+\bibitem{RudichRousseau2026}
+Isaac Rudich and Louis-Martin Rousseau, \emph{Lower bound of 22 for {$3 \times
+  3$} matrix multiplication over the integers}, arXiv:2610.01639 [cs.CC], 2026.
+
+\bibitem{Shitov2019}
+Yaroslav Shitov, \emph{Counterexamples to {Strassen's} direct sum conjecture},
+  Acta Mathematica \textbf{222} (2019), no.~2, 363--379.
+
+\bibitem{Strassen1969}
+Volker Strassen, \emph{Gaussian elimination is not optimal}, Numerische
+  Mathematik \textbf{13} (1969), no.~4, 354--356.
+
+\bibitem{Strassen1973}
+\bysame, \emph{Vermeidung von {Divisionen}}, Journal f{\"u}r die reine und
+  angewandte Mathematik \textbf{264} (1973), 184--202.
+
+\bibitem{Tomar2026}
+Tejasvi~Singh Tomar, \emph{The rank of {$3 \times 3$} matrix multiplication
+  over {$\mathbb{F}_2$} is 23}, arXiv:2610.11823v3 [math.RA], 2026.
+
+\bibitem{Toom1963}
+Andrei~L. Toom, \emph{The complexity of a scheme of functional elements
+  realizing the multiplication of integers}, Soviet Mathematics Doklady
+  \textbf{4} (1963), 714--716.
+
+\bibitem{TsyganovEtAl2026}
+Askar Tsyganov, Uliana Parkina, Sergey Samsonov, and Maxim Rakhuba, \emph{A
+  lower bound for {$\langle 3,2,m\rangle$} matrix multiplication},
+  arXiv:2609.22054 [cs.CC], 2026.
+
+\bibitem{WaghMorgera1983}
+Meghanad~D. Wagh and Salvatore~D. Morgera, \emph{A new structured design method
+  for convolutions over finite fields, {Part I}}, IEEE Transactions on
+  Information Theory \textbf{29} (1983), no.~4, 583--595.
+
+\bibitem{Wang2026}
+Chengu Wang, \emph{Automated lower bounds for bilinear complexity over finite
+  fields}, arXiv:2603.07280v11 [cs.CC], 2026.
+
+\bibitem{Wang2026b}
+\bysame, \emph{A lower bound of 21 for {$3 \times 3$} matrix multiplication
+  over {$\mathbb{F}_2$}}, arXiv:2609.06725 [cs.CC], 2026.
+
+\bibitem{Winograd1971}
+Shmuel Winograd, \emph{On multiplication of {$2 \times 2$} matrices}, Linear
+  Algebra and its Applications \textbf{4} (1971), no.~4, 381--388.
+
+\bibitem{Winograd1977}
+\bysame, \emph{Some bilinear forms whose multiplicative complexity depends on
+  the field of constants}, Mathematical Systems Theory \textbf{10} (1977),
+  no.~1, 169--180.
+
+\end{thebibliography}

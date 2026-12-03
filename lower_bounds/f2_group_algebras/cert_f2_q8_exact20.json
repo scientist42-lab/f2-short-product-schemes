@@ -1,0 +1,2700 @@
+{
+  "problem": "Group_Q8_F2",
+  "field": 2,
+  "dims": [
+    8,
+    8,
+    8
+  ],
+  "proved_lb": 20,
+  "verified_ub": 20,
+  "status": "exact",
+  "method": "3-step I^3-Ideal Elimination Ladder + exact 148-orbit (W3,z) collapse + exhaustive 3D@14->4D@15->5D@16 vs3 refutation",
+  "I2_dim": 5,
+  "I3_dim": 3,
+  "total_normalized_pairs": 24576,
+  "n_isotopy_orbits": 148,
+  "distinct_W3_reps": 10,
+  "aut_order": 24,
+  "verified_conj_generators": 31,
+  "verified_left_units": 128,
+  "total_lifts15_4d": 421652,
+  "total_sat15_4d": 132,
+  "total_nodes_4d": 1693487844,
+  "total_lifts16_5d": 840576,
+  "total_sat16_5d": 0,
+  "total_nodes_5d": 5672832,
+  "elapsed_sec": 449.94,
+  "positive_control": {
+    "scheme_file": "schemes/tensors/Group_Q8_F2_r20.json",
+    "rank": 20,
+    "verified_exact": true,
+    "i3_elim_5d_rank": 17
+  },
+  "orbits": [
+    {
+      "orbit_id": 0,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10843905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.57
+    },
+    {
+      "orbit_id": 1,
+      "size": 32,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10992417,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.77
+    },
+    {
+      "orbit_id": 2,
+      "size": 64,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783645,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 57.34
+    },
+    {
+      "orbit_id": 3,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11785957,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 59.96
+    },
+    {
+      "orbit_id": 4,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776074,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 64.31
+    },
+    {
+      "orbit_id": 5,
+      "size": 64,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        106
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776049,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 62.8
+    },
+    {
+      "orbit_id": 6,
+      "size": 32,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10910241,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 56.23
+    },
+    {
+      "orbit_id": 7,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        17,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10863041,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.61
+    },
+    {
+      "orbit_id": 8,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10843905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.44
+    },
+    {
+      "orbit_id": 9,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        12
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10857057,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.21
+    },
+    {
+      "orbit_id": 10,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        48
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10838145,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.32
+    },
+    {
+      "orbit_id": 11,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10992417,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.4
+    },
+    {
+      "orbit_id": 12,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11775969,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 65.1
+    },
+    {
+      "orbit_id": 13,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11782877,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.83
+    },
+    {
+      "orbit_id": 14,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11786053,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.45
+    },
+    {
+      "orbit_id": 15,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783645,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.22
+    },
+    {
+      "orbit_id": 16,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        101
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776039,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 64.05
+    },
+    {
+      "orbit_id": 17,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        102
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11770847,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 63.68
+    },
+    {
+      "orbit_id": 18,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        105
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11780512,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 64.51
+    },
+    {
+      "orbit_id": 19,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        106
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11790565,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.73
+    },
+    {
+      "orbit_id": 20,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        149
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776040,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 64.13
+    },
+    {
+      "orbit_id": 21,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        150
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11782877,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.61
+    },
+    {
+      "orbit_id": 22,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        153
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11786053,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 59.98
+    },
+    {
+      "orbit_id": 23,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        154
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783645,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 59.63
+    },
+    {
+      "orbit_id": 24,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        165
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11775958,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 63.71
+    },
+    {
+      "orbit_id": 25,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        166
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11770902,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 64.75
+    },
+    {
+      "orbit_id": 26,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        169
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11780510,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 65.03
+    },
+    {
+      "orbit_id": 27,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        170
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11790565,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.09
+    },
+    {
+      "orbit_id": 28,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10910241,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.91
+    },
+    {
+      "orbit_id": 29,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10863041,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.69
+    },
+    {
+      "orbit_id": 30,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        243
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10881825,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.73
+    },
+    {
+      "orbit_id": 31,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        18,
+        252
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10876225,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.08
+    },
+    {
+      "orbit_id": 32,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10865377,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.99
+    },
+    {
+      "orbit_id": 33,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        48
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10918593,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.96
+    },
+    {
+      "orbit_id": 34,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11135265,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 56.68
+    },
+    {
+      "orbit_id": 35,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783821,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 59.36
+    },
+    {
+      "orbit_id": 36,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11785997,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 59.2
+    },
+    {
+      "orbit_id": 37,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793429,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 63.47
+    },
+    {
+      "orbit_id": 38,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11779376,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 61.81
+    },
+    {
+      "orbit_id": 39,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        101
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793013,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.52
+    },
+    {
+      "orbit_id": 40,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        102
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11778984,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.76
+    },
+    {
+      "orbit_id": 41,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        105
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11784151,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 58.66
+    },
+    {
+      "orbit_id": 42,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        106
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776429,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 58.16
+    },
+    {
+      "orbit_id": 43,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11053345,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.32
+    },
+    {
+      "orbit_id": 44,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10943489,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.58
+    },
+    {
+      "orbit_id": 45,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        27,
+        243
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10955905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 51.98
+    },
+    {
+      "orbit_id": 46,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10843905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 52.1
+    },
+    {
+      "orbit_id": 47,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        48
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10910241,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.3
+    },
+    {
+      "orbit_id": 48,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10863041,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.2
+    },
+    {
+      "orbit_id": 49,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11790469,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 56.81
+    },
+    {
+      "orbit_id": 50,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11780458,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.8
+    },
+    {
+      "orbit_id": 51,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11770921,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 58.66
+    },
+    {
+      "orbit_id": 52,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11775989,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 58.93
+    },
+    {
+      "orbit_id": 53,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        149
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783645,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.91
+    },
+    {
+      "orbit_id": 54,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        150
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11785957,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 60.69
+    },
+    {
+      "orbit_id": 55,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        153
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11782877,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 58.58
+    },
+    {
+      "orbit_id": 56,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        154
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776052,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 58.85
+    },
+    {
+      "orbit_id": 57,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10838145,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 51.54
+    },
+    {
+      "orbit_id": 58,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10992417,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.98
+    },
+    {
+      "orbit_id": 59,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        113,
+        243
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10881825,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 51.96
+    },
+    {
+      "orbit_id": 60,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10843905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 48.22
+    },
+    {
+      "orbit_id": 61,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        12
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10857057,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 50.03
+    },
+    {
+      "orbit_id": 62,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        48
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10910241,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 51.95
+    },
+    {
+      "orbit_id": 63,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10863041,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.49
+    },
+    {
+      "orbit_id": 64,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11775994,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 63.28
+    },
+    {
+      "orbit_id": 65,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11770823,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.5
+    },
+    {
+      "orbit_id": 66,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11780499,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 61.17
+    },
+    {
+      "orbit_id": 67,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11790565,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.66
+    },
+    {
+      "orbit_id": 68,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        102
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11770890,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.29
+    },
+    {
+      "orbit_id": 69,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        106
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11790565,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 61.47
+    },
+    {
+      "orbit_id": 70,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        150
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11782877,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.68
+    },
+    {
+      "orbit_id": 71,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        154
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783645,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 56.21
+    },
+    {
+      "orbit_id": 72,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10992417,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.83
+    },
+    {
+      "orbit_id": 73,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        114,
+        243
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10881825,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.45
+    },
+    {
+      "orbit_id": 74,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10865377,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.74
+    },
+    {
+      "orbit_id": 75,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        48
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11053345,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.19
+    },
+    {
+      "orbit_id": 76,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10943489,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.62
+    },
+    {
+      "orbit_id": 77,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793013,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.61
+    },
+    {
+      "orbit_id": 78,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11779080,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.71
+    },
+    {
+      "orbit_id": 79,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11784171,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 59.71
+    },
+    {
+      "orbit_id": 80,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776462,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 59.01
+    },
+    {
+      "orbit_id": 81,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        149
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783821,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.7
+    },
+    {
+      "orbit_id": 82,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        150
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11785997,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 58.41
+    },
+    {
+      "orbit_id": 83,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        153
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793429,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.28
+    },
+    {
+      "orbit_id": 84,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        154
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11779394,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.49
+    },
+    {
+      "orbit_id": 85,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10918593,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 50.43
+    },
+    {
+      "orbit_id": 86,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11135265,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.91
+    },
+    {
+      "orbit_id": 87,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        5,
+        123,
+        243
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10955905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 51.42
+    },
+    {
+      "orbit_id": 88,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10865377,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 50.21
+    },
+    {
+      "orbit_id": 89,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        12
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10930753,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.14
+    },
+    {
+      "orbit_id": 90,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11135265,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 52.28
+    },
+    {
+      "orbit_id": 91,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11778949,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 61.73
+    },
+    {
+      "orbit_id": 92,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793013,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.07
+    },
+    {
+      "orbit_id": 93,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776431,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 60.38
+    },
+    {
+      "orbit_id": 94,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11784097,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 55.39
+    },
+    {
+      "orbit_id": 95,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        101
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11786029,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 58.63
+    },
+    {
+      "orbit_id": 96,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        102
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783853,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 57.31
+    },
+    {
+      "orbit_id": 97,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        105
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11779434,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 54.69
+    },
+    {
+      "orbit_id": 98,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        106
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793429,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.16
+    },
+    {
+      "orbit_id": 99,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11053345,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.39
+    },
+    {
+      "orbit_id": 100,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10943489,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.48
+    },
+    {
+      "orbit_id": 101,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        6,
+        24,
+        243
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10955905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 50.19
+    },
+    {
+      "orbit_id": 102,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10865377,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 48.55
+    },
+    {
+      "orbit_id": 103,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        12
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10930753,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.97
+    },
+    {
+      "orbit_id": 104,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        48
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10918593,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 47.82
+    },
+    {
+      "orbit_id": 105,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11135265,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.27
+    },
+    {
+      "orbit_id": 106,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11784186,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 62.12
+    },
+    {
+      "orbit_id": 107,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776469,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 56.33
+    },
+    {
+      "orbit_id": 108,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793013,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.7
+    },
+    {
+      "orbit_id": 109,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11779052,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 55.99
+    },
+    {
+      "orbit_id": 110,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        101
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793429,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 58.75
+    },
+    {
+      "orbit_id": 111,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        102
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11779437,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.65
+    },
+    {
+      "orbit_id": 112,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        105
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783821,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 52.78
+    },
+    {
+      "orbit_id": 113,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        106
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11785997,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 52.38
+    },
+    {
+      "orbit_id": 114,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        149
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11784139,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 53.72
+    },
+    {
+      "orbit_id": 115,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        150
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11776530,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 54.1
+    },
+    {
+      "orbit_id": 116,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        153
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793013,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 56.38
+    },
+    {
+      "orbit_id": 117,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        154
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11778928,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 59.57
+    },
+    {
+      "orbit_id": 118,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        165
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11793429,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 52.95
+    },
+    {
+      "orbit_id": 119,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        166
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11779371,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 58.75
+    },
+    {
+      "orbit_id": 120,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        169
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11783821,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 57.51
+    },
+    {
+      "orbit_id": 121,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        170
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11785997,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 54.89
+    },
+    {
+      "orbit_id": 122,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11053345,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.31
+    },
+    {
+      "orbit_id": 123,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10943489,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 50.54
+    },
+    {
+      "orbit_id": 124,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        243
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10955905,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.23
+    },
+    {
+      "orbit_id": 125,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        6,
+        27,
+        252
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10896801,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 48.25
+    },
+    {
+      "orbit_id": 126,
+      "size": 32,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11148065,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 50.37
+    },
+    {
+      "orbit_id": 127,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        12
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10948225,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.02
+    },
+    {
+      "orbit_id": 128,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10909889,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 49.84
+    },
+    {
+      "orbit_id": 129,
+      "size": 64,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11776333,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 60.16
+    },
+    {
+      "orbit_id": 130,
+      "size": 64,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11769233,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.26
+    },
+    {
+      "orbit_id": 131,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11775479,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.81
+    },
+    {
+      "orbit_id": 132,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11789973,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 55.0
+    },
+    {
+      "orbit_id": 133,
+      "size": 32,
+      "V4_basis_masks": [
+        1,
+        20,
+        68,
+        252
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11073313,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 48.59
+    },
+    {
+      "orbit_id": 134,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        3
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11147913,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 48.45
+    },
+    {
+      "orbit_id": 135,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        12
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10905865,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 47.61
+    },
+    {
+      "orbit_id": 136,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        63
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10909481,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 47.34
+    },
+    {
+      "orbit_id": 137,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        85
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11775911,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 58.49
+    },
+    {
+      "orbit_id": 138,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        86
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11789541,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 53.66
+    },
+    {
+      "orbit_id": 139,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        89
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11775438,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 57.4
+    },
+    {
+      "orbit_id": 140,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        90
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11789893,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 51.87
+    },
+    {
+      "orbit_id": 141,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        101
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11782540,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 53.3
+    },
+    {
+      "orbit_id": 142,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        102
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11784637,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 51.19
+    },
+    {
+      "orbit_id": 143,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        105
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11776189,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 48.82
+    },
+    {
+      "orbit_id": 144,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        106
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 3,
+      "nodes_4d": 11769175,
+      "lifts16_5d": 19104,
+      "sat16_5d": 0,
+      "nodes_5d": 128928,
+      "sec": 52.43
+    },
+    {
+      "orbit_id": 145,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        192
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10934377,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 47.69
+    },
+    {
+      "orbit_id": 146,
+      "size": 192,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        207
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 10922665,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 45.95
+    },
+    {
+      "orbit_id": 147,
+      "size": 96,
+      "V4_basis_masks": [
+        1,
+        20,
+        111,
+        252
+      ],
+      "sat14_3d": 64,
+      "lifts15_4d": 2849,
+      "sat15_4d": 0,
+      "nodes_4d": 11072137,
+      "lifts16_5d": 0,
+      "sat16_5d": 0,
+      "nodes_5d": 0,
+      "sec": 45.73
+    }
+  ]
+}

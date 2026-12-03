@@ -1,0 +1,79 @@
+# Formalization metadata (Palomar / mathlib-initiative schema)
+name: f2-short-product-schemes
+version: "2026.12.02"
+repository: https://github.com/scientist42-lab/f2-short-product-schemes
+license: MIT
+lean_toolchain: leanprover/lean4:v4.36.0
+mathlib: false
+comparator_config: lean/comparator.json
+extension_comparator_config: lean/comparator_extensions.json
+permitted_axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+
+description: >
+  Certified bilinear rank bounds for small polynomial multiplication tensors
+  (P_n, T_n, M(n, l), C_n, C_n^-) over F_2 and F_3 (n = 2..11) and generalized
+  bilinear 3-tensors (matrix multiplication, quotient rings, finite group
+  algebras, Kronecker products, and direct sums), combining 0-Mathlib pure Lean 4
+  kernel proofs (60 comparator-audited headline theorems: 16 frozen in
+  Challenge.lean audited via lake comparator --config=comparator.json plus
+  44 in ChallengeExtensions.lean audited via lake comparator --config=comparator_extensions.json,
+  across 26 Lake default targets backed by 1,033 public extension theorems /
+  1,764 public and 2,279 total proof-module declarations) with dual-checked
+  LRAT/exact-Fraction-LP/C++ lower bounds and 105+3+31 verified explicit schemes.
+
+# Frozen specification core audited by lake comparator (16 Challenge statements)
+# plus separate extension specification core (44 ChallengeExtensions statements).
+trusted_core_files:
+  - lean/lemmas/Meaning.lean
+  - lean/Spec.lean
+  - lean/Challenge.lean
+  - lean/SpecExtensions.lean
+  - lean/ChallengeExtensions.lean
+  - lean/comparator_extensions.json
+
+untrusted_discovery_tools:
+  - lower_bounds/p7_and_m68/p6_export_farkas.c
+  - lower_bounds/p7_and_m68/build_p6_lean.py
+  - lower_bounds/p7_and_m68/build_f3_p6_lean.py
+  - lower_bounds/p7_and_m68/prove_M68_ge16.py
+  - lower_bounds/f3_p6_and_p7_lean/f3_p6_farkas.c
+  - lower_bounds/f3_p6_and_p7_lean/generate_p7_lean.py
+  - lower_bounds/p7_and_m68/flip_comm.c
+  - lower_bounds/p7_and_m68/vs3.cc
+  - lower_bounds/f2_group_algebras/vs3_sym.cc
+  - lower_bounds/m67_exact/cs2_fast12.c
+  - lower_bounds/m610_exact/verify_m610_cert.py
+  - lower_bounds/f3_m57_exact/f3_cs.c
+  - lower_bounds/formal-sat/plant3.py
+  - upper_bounds/flip_f2.c
+  - upper_bounds/flip_f3.c
+  - upper_bounds/flip_sparse_f3.c
+  - upper_bounds/lift_f3_pool.py
+  - upper_bounds/verify_lifted_Z.py
+  - lower_bounds/general_lp/tensor_lp.py
+  - lower_bounds/general_lp/aut_tensor.py
+  - lower_bounds/general_lp/general_3d_unsat.py
+  - lower_bounds/f3_m57_exact/run_f3_m67_3dsat_proof.py
+  - lower_bounds/f3_cneg6_exact/prove_cneg6_fullG_exact14.py
+  - lower_bounds/f3_cneg6_exact/close_cneg6_exact14_final.py
+  - lower_bounds/f3_cneg6_exact/close_cneg6_5d_lift.py
+  - lower_bounds/f3_f729_exact/prove_f729_ge14.py
+  - lower_bounds/f3_s3_exact/prove_group_s3_f3_exact12.py
+  - lower_bounds/f2_group_algebras/prove_q8_exact20.py
+  - lower_bounds/f2_group_algebras/prove_d4_exact20.py
+  - lower_bounds/f2_group_algebras/prove_abelian_ord8_f2.py
+  - lower_bounds/f2_c10_exact/prove_f2_c10_ge24.py
+  - lower_bounds/f2_matmul_234/prove_mm234_f2_ge18.py
+  - lower_bounds/f3_matmul_233/f3_cs10.c
+  - lower_bounds/f3_matmul_233/prove_mm233_f3.py
+  - lower_bounds/f3_matmul_333/prove_mm333_f3_ge15.py
+  - lower_bounds/f3_f81_exact/prove_f81_exact9.py
+
+caveats_and_scope:
+  - "Pure Lean 4 kernel theorems (Tier 1, 60 comparator-audited headline theorems: 16 frozen in lean/Challenge.lean + 44 in lean/ChallengeExtensions.lean, zero Mathlib, zero sorry outside Challenge/ChallengeExtensions, zero native_decide/bv_decide) across 26 defaultTargets, backed by 1,033 public auxiliary theorems across F3Lemma23 (19 pub / 26 total), F3M67Symmetry (15 / 26), BilinearGeneralizations (195 / 221), GroupAlgebraLadder (42 / 56), DirectSumMatroid (14 / 69: zero-Mathlib Edmonds Matroid-Union theorem matroid_union_F3, +8/+3 direct-sum drops, CRT isos), DivisionDirectSum (61 / 127: universal division-algebra Matroid-Union additivity over F_3, unconditional +2d for all d>=3, F3_F27_exact_6, F3_F81_ge_8, F3_F243_ge_10, F3_C8_exact_11, F3_C11_ge_21, F3_Cneg11_ge_21, all 5 order-8 F_3[G] exact, F_3[V_4]=4, F_2[S_3]=10, zero-search F_2[V_4]=8), MatMulKernel (87 / 123), F3AlgebraCascade (17 / 41), F3Cneg6Symmetry (6 / 35), F3F729Symmetry (5 / 35), F3PolyIrredCore (165), F3P7P9Bounds (197), F3P10Bounds (101), and F3P11Bounds (109) — 1,764 public / 2,279 total proof-module declarations."
+  - "Tier 2 bounds rely on dual-checked LRAT proofs (CaDiCaL + independent LRAT checkers + CryptoMiniSat5) or exact rational Fraction LP duals, including MatMul_2x3x4_F2 >= 18 (2 GL_2 x GL_3 orbits: Orb B exact Fraction Farkas 8650788/524291 > 16; Orb A rk1-only 3 row-cuts 2r >= 36, also kernel-proved in GroupAlgebraLadder.lean), exact Fraction Farkas lifts F_2[Q_8] >= 18 & F_2[D_4] >= 18 via the 5-step I^2 ladder, and 21 base checked certificates in lower_bounds/general_lp/work/certs/."
+  - "Tier 3 bounds cover F2: M(6,7)=16 -> T7=18 (formalizing Cenk-Ozbudak 2011 / Wang 2026), F2: M(6,8)>=16, F2: M(6,10)=17, F2: C10>=24 (pure Lean DirectSumMatroid F2_C10_drop3_F16y2 +3 T_2 additivity + 13-orbit J-ladder 4D@15/16 -> 5D@16/17 vs3 refutation, 482,250 5D@17 lifts -> 0 SAT), F3: M(5,7)=M(5,8)=12, F3: M(6,7)=14 -> T7=16 (+ 16 pure-Lean cascades), F3: Cneg6 = Quot_F9y3_F3 = 14 (47.93s Stage-2+5D replay; 256/256 UNSAT in f3_cs10 in 0.04s), F_729 >= 14 => F3: C7, Cneg7 >= 15 (7,658.66s Colab + 168.66s 7 stragglers; 7/7 UNSAT in f3_cs10 in 134.84s), Field_F81_F3 = 9 (320-elem isotopy group F_81^* rtimes Gal(F_81/F_3) -> 189,540 orbit u-codes UNSAT@8, lifting F3: Cneg8 >= 17, C10 >= 19, Cneg10 >= 20 via pure Lean DirectSumMatroid), Group_S3_F3 = 12 (2-step J^2 Ladder -> 729 complements -> 5 isotopy orbits ALL UNSAT@9), Group_Q8_F2 = 20 EXACT (3-step I^3 Ladder -> 24,576 pairs -> 148 isotopy orbits -> 421,652 4D@15 lifts -> 132 SAT@15 -> 840,576 5D@16 lifts -> 0 SAT), Group_D4_F2 = 20 EXACT (3-step I^3 Ladder + 512-element Aut_alg(F_2[D_4]) single-orbit collapse -> 1 canonical orbit -> 31 exact Fraction 4D B&B nodes (0 gap) -> 85,955 survivors UNSAT in 7.37s (77.0s total) via standalone 128-unit vs3_sym.cc + 200/200 vanilla vs3 UNSAT, 0 ABORT), Group_C4xC2_F2 in [20, 21] (3-step I^3 Ladder -> 1 orbit, full |Stab|=8 -> 716 canonical UNSAT@16 in 3.30s solve / 25.42s total via vs3_sym + 60/60 vanilla vs3 UNSAT, 0 ABORT), Group_C2xC2xC2_F2 in [19, 21] (3-step zI Ladder -> 1 orbit, |Stab|=384 -> 0 feasible codes@15 + verified rank-16 witness on V_5), MatMul_2x3x3_F2=15, MatMul_2x3x3_F3>=14 (exact Fraction Farkas 440/39, 45/4, 100/9 on Orbits 2,3,6; 110,473 direct 3D codes; 133 R=11 UNSAT on Orbit 5), and MatMul_3x3x3_F3>=15 (3 GL_3 x GL_3 orbits: rk2/rk3 exact Fraction MacWilliams >= 14; rk1-only 13 row-cuts from Tier-3 <2,3,3>_3 >= 14), backed by pure Lean 4 symmetry/ladder/matroid reductions, independent solver cross-checks, and positive/negative controls."
+  - "All 105 polynomial schemes (53 exact: 25/49 F_2, 28/56 F_3), 3 extra F2 schemes (T12..T14), and 31 generalized tensor schemes (21 exact, 7 open intervals, 3 compositions) are independently verified by exact tensor recomputation (verify.py --selftest, 2,502/2,502 mutants rejected); all 13 characteristic-0 lifted schemes (7 exact Z, 5 dyadic Z[1/2], 1 Z[1/5] in schemes/lifted_Z/) are independently verified over exact Q by upper_bounds/verify_lifted_Z.py --selftest (234/234 mutants rejected)."

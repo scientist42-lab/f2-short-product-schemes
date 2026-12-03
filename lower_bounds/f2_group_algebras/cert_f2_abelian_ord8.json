@@ -1,0 +1,191 @@
+{
+  "Group_C4xC2_F2": {
+    "problem": "Group_C4xC2_F2",
+    "field": 2,
+    "dims": [
+      8,
+      8,
+      8
+    ],
+    "proved_lb": 20,
+    "verified_ub": 21,
+    "status": "open",
+    "K3_dim": 3,
+    "K3_basis_masks": [
+      15,
+      85,
+      255
+    ],
+    "verified_aut_generators": 11,
+    "total_normalized_5d_complements": 4096,
+    "n_5d_orbits": 1,
+    "target_5d_unsat_rank": 16,
+    "total_raw_codes": 3991,
+    "total_after_3dsat": 3991,
+    "total_unsat": 716,
+    "total_sat": 0,
+    "total_abort": 0,
+    "total_nodes": 801908,
+    "elapsed_sec": 25.42,
+    "orbits": [
+      {
+        "orbit_id": 0,
+        "orbit_size": 4096,
+        "rep_basis_masks": [
+          1,
+          2,
+          4,
+          16,
+          32
+        ],
+        "stab_v5_order": 8,
+        "n_3d_orbits": 21,
+        "n_3d_aborts": 227,
+        "raw_codes": 3991,
+        "kept_after_3dsat": 3991,
+        "stab_canon_codes": 716,
+        "unsat": 716,
+        "sat": 0,
+        "abort": 0,
+        "nodes": 801908,
+        "solve_sec": 3.3,
+        "vanilla_crosscheck": {
+          "checked": 60,
+          "sat": 0,
+          "unsat": 60,
+          "abort": 0
+        },
+        "positive_control": {
+          "mapped_rank": 18,
+          "vs3_sat": true,
+          "vs3_sym_sat": true,
+          "all_128_right_units_verified": true
+        },
+        "sharpness_witness_v5": null
+      }
+    ]
+  },
+  "Group_C2xC2xC2_F2": {
+    "problem": "Group_C2xC2xC2_F2",
+    "field": 2,
+    "dims": [
+      8,
+      8,
+      8
+    ],
+    "proved_lb": 19,
+    "verified_ub": 21,
+    "status": "open",
+    "K3_dim": 3,
+    "K3_basis_masks": [
+      51,
+      85,
+      255
+    ],
+    "verified_aut_generators": 16,
+    "total_normalized_5d_complements": 4096,
+    "n_5d_orbits": 1,
+    "target_5d_unsat_rank": 15,
+    "total_raw_codes": 0,
+    "total_after_3dsat": 0,
+    "total_unsat": 0,
+    "total_sat": 0,
+    "total_abort": 0,
+    "total_nodes": 0,
+    "elapsed_sec": 35.08,
+    "orbits": [
+      {
+        "orbit_id": 0,
+        "orbit_size": 4096,
+        "rep_basis_masks": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "stab_v5_order": 384,
+        "n_3d_orbits": 9,
+        "n_3d_aborts": 19,
+        "raw_codes": 0,
+        "kept_after_3dsat": 0,
+        "stab_canon_codes": 0,
+        "unsat": 0,
+        "sat": 0,
+        "abort": 0,
+        "nodes": 0,
+        "solve_sec": 0.0,
+        "vanilla_crosscheck": {
+          "checked": 0,
+          "sat": 0,
+          "unsat": 0,
+          "abort": 0
+        },
+        "positive_control": {
+          "mapped_rank": 18,
+          "vs3_sat": true,
+          "vs3_sym_sat": true,
+          "all_128_right_units_verified": true
+        },
+        "sharpness_witness_v5": {
+          "rank": 16,
+          "u_masks": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            10,
+            12,
+            17,
+            19,
+            21,
+            22,
+            25,
+            26,
+            28,
+            31,
+            31
+          ],
+          "v_masks": [
+            15,
+            5,
+            39,
+            153,
+            105,
+            43,
+            204,
+            240,
+            51,
+            129,
+            150,
+            102,
+            125,
+            198,
+            217,
+            255
+          ],
+          "w_masks": [
+            15,
+            60,
+            165,
+            209,
+            221,
+            85,
+            9,
+            240,
+            58,
+            170,
+            75,
+            183,
+            90,
+            195,
+            255,
+            37
+          ],
+          "all_5x8x8_verified": true
+        }
+      }
+    ]
+  }
+}

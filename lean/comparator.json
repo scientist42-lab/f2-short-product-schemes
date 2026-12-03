@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "F2Schemata.P4_no_scheme_8",
+    "F2Schemata.P5_no_scheme_12",
+    "F2Schemata.P6_no_scheme_16",
+    "F2Schemata.P6_r17_exists",
+    "F2Schemata.P7_no_scheme_19",
+    "F2Schemata.P7_r22_exists",
+    "F2Schemata.F3_P6_no_scheme_14",
+    "F2Schemata.F3_P6_r15_exists",
+    "F2Schemata.M56_no_scheme_11",
+    "F2Schemata.M56_r12_exists",
+    "F2Schemata.T6_no_scheme_13",
+    "F2Schemata.T6_r14_exists",
+    "F2Schemata.T_rank_ge_M_add_two_isScheme",
+    "F2Schemata.M67_reduce_to_TH_isScheme",
+    "F2Schemata.M67_r16_exists",
+    "F2Schemata.T7_r18_exists"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

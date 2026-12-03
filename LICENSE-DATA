@@ -1,0 +1,5 @@
+The scheme files under schemes/, table.json, TABLE.md, and the JSON certificate files under lower_bounds/ are dedicated to the public domain under Creative Commons CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Exception (third-party provenance):
+schemes/tensors/MatMul_4x4x4_F2_r47.json is derived from the DeepMind AlphaTensor release (https://github.com/google-deepmind/alphatensor) and remains subject to the Apache License, Version 2.0 (see LICENSE-APACHE-2.0 in the repository root).

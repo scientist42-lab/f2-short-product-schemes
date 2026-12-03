@@ -1,0 +1,30 @@
+{
+  "title": "Certified Bilinear Rank Bounds and Multiplication Schemes for Small Polynomial Products, Matrices, and Tensors over F2 and F3",
+  "upload_type": "software",
+  "description": "Explicit bilinear multiplication schemes (105 polynomial products over F2 and F3, 3 extra F2 schemes, 31 generalized matrix/field/quotient/group-algebra tensors, and 13 characteristic-0 lifted schemes over Z, Z[1/2], and Z[1/5]), 60 comparator-audited headline theorems (16 frozen in Challenge.lean plus 44 in ChallengeExtensions.lean) across 26 Lake targets backed by 1,033 public auxiliary extension theorems (1,764 public / 2,279 total proof-module declarations; Lean v4.36.0, zero Mathlib, zero native_decide, audited by lake comparator and leanchecker), exact rational LP and dual-checked LRAT certificates, scalar int64_t C99 benchmarks, a one-click Colab verifier notebook, and the accompanying LaTeX manuscript.",
+  "creators": [
+    {
+      "name": "Scientist42"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "bilinear complexity",
+    "tensor rank",
+    "polynomial multiplication",
+    "matrix multiplication",
+    "finite fields",
+    "Lean 4",
+    "formal verification",
+    "Farkas certificates",
+    "flip graphs",
+    "Hensel lifting"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/scientist42-lab/f2-short-product-schemes",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
